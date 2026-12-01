@@ -485,15 +485,13 @@
       "hook": "Which builder would you hire for your home?",
       "metricool_id": 413656487,
       "scheduled": "2026-11-02T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "ab",
       "slug": "tattoo",
       "brand": "Black Needle",
       "industry": "tattoo studio",
-      "status": "todo",
+      "status": "posted",
       "palette": "midnight",
       "accent": "#D9A441",
       "dark": "#0E0D0C",
@@ -513,8 +511,14 @@
       "mode": "light",
       "music": "house",
       "seo_h1": "Tattoo studio in Woodstock, Cape Town",
-      "hook": "Which card would make you book a tattoo?"
-    },
+      "hook": "Which card would make you book a tattoo?",
+      "post": "posts/2026-12-01-ab-tattoo",
+      "type": "reel",
+      "metricool_id": 449664590,
+      "scheduled": "2026-12-01T18:17:00+02:00"
+    }
+  ],
+  "queue": [
     {
       "format": "monitor",
       "slug": "safari-lodge",
