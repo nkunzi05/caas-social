@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tattoo Studio in Woodstock, Cape Town | Black Needle</title>
+<meta name="description" content="Custom fine-line, blackwork and cover-up tattoos in Woodstock, Cape Town. Free consults, small pieces from R900 and a free touch-up. Book on WhatsApp today.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: editorial-split · font: serif (Instrument Serif display + Schibsted body) · shape: soft · mode: light (bone paper page, ink-black hero stage)
+     Hero: boards 03 (subject floating on a matching dark ground, italic accent over a bold line with a full stop, 02/04 counter, outline arrows, dot pagination, logo letter + accent dot)
+         + 01 (floating glass pill nav with accent underline, glow behind the subject, toggle CTA with round WhatsApp knob, rotating-text badge, vertical indicators)
+         + 06 (duotone subject over a big brass circle, a smaller circle cut by the edge, 01 —— 03 progress line)
+     Sections: numbered style rows · long pull quote · typographic price list · process accordion · review cards · booking-bar CTA */
+  :root {
+    --ink: #16130F; --ink-2: #463F37; --ink-3: #685F55; --paper: #F1ECE3; --paper-2: #E8E1D5; --line: #D3C9BA;
+    --acc: #D9A441; --acc-ink: #1A1205; --acc-deep: #7A5414; --acc-soft: #F3E3BF;
+    --dark: #0E0D0C; --dark-2: #1B1916; --dark-3: #26231F; --on-dark: #F4EFE6; --on-dark-2: #C2B8AA; --dark-line: #3A352E;
+    --glass: rgba(27,25,22,0.66); --glass-line: rgba(244,239,230,0.16); --glass-hi: rgba(244,239,230,0.08);
+    --glow: radial-gradient(closest-side, rgba(217,164,65,0.42), rgba(217,164,65,0.10) 60%, rgba(217,164,65,0) 100%);
+    --fade-l: linear-gradient(90deg, rgba(14,13,12,1) 0%, rgba(14,13,12,0) 30%);
+    --fade-b: linear-gradient(180deg, rgba(14,13,12,0) 62%, rgba(14,13,12,1) 100%);
+    --shade-card: linear-gradient(180deg, rgba(14,13,12,0.2) 0%, rgba(14,13,12,0.92) 100%);
+    --sh: rgba(14,13,12,0.45); --sh-soft: rgba(22,19,15,0.12);
+    --wa: #25D366; --wa-ink: #072B14; --star: #D9A441; --white: #FFFFFF;
+    --r: 14px; --r-sm: 10px; --g: 56px;
+  }
+  * { box-sizing: border-box; } html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); font-family: "Schibsted Grotesk", sans-serif; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+  .photo { background-size: cover; background-position: center; }
+  .serif { font-family: "Instrument Serif", serif; font-weight: 400; }
+  svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .wa { width: 52px; height: 52px; border-radius: 50%; background: var(--wa); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  .wa svg { width: 26px; height: 26px; fill: var(--wa-ink); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; font-size: 17px; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .btn.ink { background: var(--ink); color: var(--paper); }
+  .label { font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc-deep); }
+
+  /* ---------- HERO (dark stage) ---------- */
+  .hero { position: relative; height: 920px; background: var(--dark); color: var(--on-dark); overflow: hidden; }
+  .nav { position: absolute; z-index: 5; top: 28px; left: var(--g); right: var(--g); height: 72px; border-radius: 999px; background: var(--glass); border: 1px solid var(--glass-line);
+         backdrop-filter: blur(14px); display: flex; align-items: center; padding: 0 10px 0 28px; }
+  .logo { font-family: "Instrument Serif", serif; font-size: 30px; letter-spacing: -0.01em; display: flex; align-items: center; min-height: 48px; gap: 2px; }
+  .logo i { margin-top: 12px; width: 9px; height: 9px; border-radius: 50%; background: var(--acc); display: inline-block; }
+  .nav ul { list-style: none; margin: 0 auto; padding: 0; display: flex; gap: 34px; font-size: 16px; color: var(--on-dark-2); }
+  .nav li { position: relative; padding: 6px 0; }
+  .nav li.on { color: var(--on-dark); }
+  .nav li.on::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 22px; height: 2px; background: var(--acc); border-radius: 2px; }
+  .nav .btn { height: 52px; background: var(--on-dark); color: var(--ink); font-size: 16px; }
+
+  .stage { position: absolute; right: 0; top: 0; width: 700px; height: 920px; }
+  .circle { position: absolute; width: 560px; height: 560px; border-radius: 50%; background: var(--acc); right: 70px; top: 170px; }
+  .circle.sm { width: 220px; height: 220px; right: 520px; top: 800px; background: var(--acc-deep); }
+  .glow { position: absolute; width: 820px; height: 820px; right: -60px; top: 40px; background: var(--glow); }
+  .subject { position: absolute; right: 0; top: 0; width: 640px; height: 920px; background-image: url('../../stock/tattoo/ink-time.jpg'); background-size: cover; background-position: 50% 30%;
+             filter: grayscale(1) contrast(1.15) brightness(0.95); mix-blend-mode: luminosity;
+             -webkit-mask-image: radial-gradient(ellipse 62% 58% at 58% 52%, #000 55%, transparent 100%); mask-image: radial-gradient(ellipse 62% 58% at 58% 52%, #000 55%, transparent 100%); }
+  .badge { position: absolute; z-index: 3; right: 70px; top: 150px; width: 150px; height: 150px; border-radius: 50%; background: var(--dark); display: flex; align-items: center; justify-content: center; }
+  .badge svg.ring { position: absolute; inset: 0; width: 150px; height: 150px; }
+  .badge svg.ring text { fill: var(--on-dark); font: 600 13.5px "Schibsted Grotesk", sans-serif; letter-spacing: 2.2px; }
+  .badge .arr { width: 46px; height: 46px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: flex; align-items: center; justify-content: center; }
+  .vind { position: absolute; z-index: 3; right: 26px; top: 360px; display: flex; flex-direction: column; gap: 10px; }
+  .vind i { width: 3px; height: 26px; border-radius: 2px; background: var(--dark-line); display: block; } .vind i.on { background: var(--acc); height: 52px; }
+
+  .copy { position: absolute; z-index: 4; left: var(--g); top: 172px; width: 640px; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--on-dark-2); display: flex; align-items: center; gap: 12px; }
+  .eyebrow .ct { color: var(--acc); letter-spacing: 0.08em; }
+  .accent { margin: 30px 0 0; font-family: "Instrument Serif", serif; font-style: italic; font-size: 64px; line-height: 1; color: var(--acc); }
+  h1 { margin: 6px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 94px; line-height: 0.96; letter-spacing: -0.02em; }
+  .sub { margin: 26px 0 0; font-size: 20px; line-height: 1.5; color: var(--on-dark-2); max-width: 500px; }
+  .toggle { margin-top: 34px; display: inline-flex; align-items: center; gap: 18px; height: 64px; padding: 0 6px 0 30px; border-radius: 999px; background: var(--dark-3); border: 1px solid var(--dark-line); font-size: 18px; font-weight: 700; }
+  .toggle .knob { width: 52px; height: 52px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: flex; align-items: center; justify-content: center; }
+  .wa-line { margin-top: 18px; display: flex; align-items: center; gap: 12px; font-size: 16px; color: var(--on-dark-2); }
+  .wa-line .wa { width: 44px; height: 44px; } .wa-line .wa svg { width: 22px; height: 22px; }
+  .wa-line b { color: var(--on-dark); }
+
+  /* Version B booking card (from the slide) */
+  .bcard { position: absolute; z-index: 4; left: 650px; top: 520px; width: 330px; border-radius: 20px; overflow: hidden; background: var(--dark-2); border: 1px solid var(--glass-line); box-shadow: 0 30px 70px var(--sh); }
+  .bcard .ph { height: 150px; background-image: url('../../stock/tattoo/black-grey.jpg'); background-position: 50% 62%; position: relative; }
+  .chip { position: absolute; left: 14px; top: 14px; height: 30px; padding: 0 12px; border-radius: 999px; background: var(--acc); color: var(--acc-ink); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; display: inline-flex; align-items: center; }
+  .bcard .body { padding: 18px 20px 20px; }
+  .bcard .t { font-family: "Instrument Serif", serif; font-size: 28px; line-height: 1.05; }
+  .bcard .row { margin-top: 10px; display: flex; justify-content: space-between; align-items: baseline; }
+  .bcard .pr { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; } .bcard .pr span { font-size: 15px; font-weight: 500; color: var(--on-dark-2); letter-spacing: 0; }
+  .bcard .st { color: var(--acc); } .bcard .rt { font-size: 15px; color: var(--on-dark-2); } .bcard .rt b { color: var(--on-dark); }
+  .bcard .feat { margin-top: 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 10px; font-size: 14px; color: var(--on-dark-2); }
+  .bcard .feat div { display: flex; gap: 7px; align-items: center; } .bcard .feat svg.i { width: 16px; height: 16px; color: var(--acc); }
+  .bcard .go { margin-top: 16px; display: flex; gap: 10px; } .bcard .go .btn { flex: 1; height: 52px; font-size: 16px; }
+
+  .hero-foot { position: absolute; z-index: 4; left: var(--g); right: var(--g); bottom: 36px; display: flex; align-items: center; justify-content: space-between; }
+  .prog { display: flex; align-items: center; gap: 14px; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: var(--on-dark-2); }
+  .prog b { color: var(--acc); } .prog i { width: 90px; height: 1px; background: var(--dark-line); display: block; position: relative; }
+  .prog i::before { content: ""; position: absolute; left: 0; top: -1px; width: 30px; height: 3px; background: var(--acc); }
+  .dots { display: flex; gap: 10px; } .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--dark-line); display: block; } .dots i.on { background: var(--acc); width: 26px; border-radius: 6px; }
+  .arrows { display: flex; gap: 12px; align-items: center; } .arrows .dots { margin-right: 18px; }
+  .arrows a { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--dark-line); display: flex; align-items: center; justify-content: center; color: var(--on-dark); }
+
+  /* ---------- sections (paper) ---------- */
+  section { padding: 112px var(--g); }
+  .sh { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: end; margin-bottom: 56px; }
+  h2 { margin: 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 64px; line-height: 1; letter-spacing: -0.015em; }
+  h2 em { color: var(--acc-deep); }
+  .lead { margin: 16px 0 0; font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 560px; }
+
+  /* numbered style rows */
+  .rows { border-top: 1px solid var(--ink); }
+  .r { display: grid; grid-template-columns: 90px 170px 1fr 220px 170px; gap: 28px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .r .n { font-family: "Instrument Serif", serif; font-size: 40px; color: var(--acc-deep); }
+  .r .th { width: 170px; height: 116px; border-radius: var(--r-sm); }
+  .r h3 { margin: 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 38px; line-height: 1; }
+  .r p { margin: 8px 0 0; font-size: 16px; color: var(--ink-2); line-height: 1.45; }
+  .r .p { font-size: 15px; color: var(--ink-3); } .r .p b { display: block; font-size: 26px; color: var(--ink); letter-spacing: -0.01em; }
+  .r .btn { height: 48px; border: 1px solid var(--ink); font-size: 15px; padding: 0 20px; justify-self: end; }
+  .r.open { background: var(--paper-2); margin: 0 calc(var(--g) * -0.5); padding: 26px calc(var(--g) * 0.5); border-radius: var(--r); border-bottom-color: transparent; }
+  .r.open .btn { background: var(--ink); color: var(--paper); }
+
+  /* pull quote */
+  .quote { background: var(--paper-2); display: grid; grid-template-columns: 420px 1fr; gap: 72px; align-items: center; }
+  .quote .ph { height: 560px; border-radius: var(--r); background-image: url('../../stock/tattoo/studio-arm.jpg'); background-position: 50% 60%; }
+  .quote blockquote { margin: 0; font-family: "Instrument Serif", serif; font-size: 54px; line-height: 1.08; letter-spacing: -0.01em; }
+  .quote blockquote em { color: var(--acc-deep); }
+  .quote .who { margin-top: 32px; display: flex; align-items: center; gap: 16px; font-size: 16px; color: var(--ink-2); }
+  .quote .who i { width: 40px; height: 1px; background: var(--ink); display: block; }
+  .quote .who b { color: var(--ink); }
+
+  /* typographic price list */
+  .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 0 72px; border-top: 1px solid var(--ink); }
+  .li { display: flex; align-items: baseline; gap: 14px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+  .li .nm { font-family: "Instrument Serif", serif; font-size: 32px; white-space: nowrap; }
+  .li .nm small { display: block; font-family: "Schibsted Grotesk", sans-serif; font-size: 15px; color: var(--ink-3); margin-top: 4px; }
+  .li .lead-dots { flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-8px); }
+  .li .am { font-size: 26px; font-weight: 800; white-space: nowrap; letter-spacing: -0.01em; } .li .am span { font-size: 15px; font-weight: 500; color: var(--ink-3); letter-spacing: 0; }
+  .note { margin-top: 28px; display: flex; align-items: center; gap: 14px; font-size: 16px; color: var(--ink-2); }
+  .note .tag { height: 34px; padding: 0 14px; border-radius: 999px; background: var(--acc-soft); color: var(--acc-ink); font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; }
+
+  /* process accordion */
+  .proc { background: var(--dark); color: var(--on-dark); display: grid; grid-template-columns: 1fr 480px; gap: 80px; }
+  .proc h2 em { color: var(--acc); }
+  .proc .label { color: var(--acc); }
+  .proc .lead { color: var(--on-dark-2); }
+  .acc-list { margin-top: 48px; border-top: 1px solid var(--dark-line); }
+  .step { padding: 26px 0; border-bottom: 1px solid var(--dark-line); display: grid; grid-template-columns: 70px 1fr 40px; gap: 20px; align-items: start; }
+  .step .n { font-family: "Instrument Serif", serif; font-size: 34px; color: var(--acc); line-height: 1; }
+  .step h3 { margin: 0; font-size: 22px; font-weight: 700; } .step p { margin: 12px 0 0; font-size: 17px; line-height: 1.5; color: var(--on-dark-2); max-width: 520px; }
+  .step .pm { font-size: 30px; font-weight: 300; color: var(--on-dark-2); line-height: 0.8; text-align: right; }
+  .step.open .pm { color: var(--acc); }
+  .proc .ph { border-radius: var(--r); background-image: url('../../stock/tattoo/drawings.jpg'); background-position: 40% 50%; position: relative; overflow: hidden; }
+  .proc .ph .cap { position: absolute; left: 18px; right: 18px; bottom: 18px; padding: 16px 18px; border-radius: var(--r-sm); background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(10px); font-size: 15px; color: var(--on-dark); }
+  .proc .ph .cap b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 24px; }
+
+  /* reviews */
+  .revs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .rv { background: var(--white); border-radius: var(--r); padding: 30px; border: 1px solid var(--line); display: flex; flex-direction: column; }
+  .rv .st { color: var(--acc-deep); letter-spacing: 2px; font-size: 18px; }
+  .rv p { margin: 16px 0 0; font-family: "Instrument Serif", serif; font-size: 27px; line-height: 1.15; }
+  .rv .by { margin-top: auto; padding-top: 24px; display: flex; align-items: center; gap: 14px; font-size: 15px; color: var(--ink-3); }
+  .rv .by .th { width: 56px; height: 56px; border-radius: var(--r-sm); flex: none; }
+  .rv .by b { display: block; color: var(--ink); font-size: 16px; }
+  .score { display: flex; align-items: baseline; gap: 14px; justify-content: flex-end; }
+  .score b { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 72px; line-height: 1; } .score span { font-size: 16px; color: var(--ink-3); }
+
+  /* booking-bar CTA */
+  .cta { background: var(--dark); color: var(--on-dark); padding: 112px var(--g) 64px; }
+  .cta .top { display: flex; justify-content: space-between; align-items: end; gap: 40px; }
+  .cta h2 { font-size: 76px; max-width: 760px; } .cta h2 em { color: var(--acc); }
+  .cta .top p { margin: 0; font-size: 18px; line-height: 1.5; color: var(--on-dark-2); max-width: 340px; }
+  .bar { margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr 1fr auto auto; gap: 0; align-items: center; background: var(--dark-2); border: 1px solid var(--dark-line); border-radius: 999px; padding: 10px 10px 10px 34px; }
+  .fld { padding: 0 24px; border-right: 1px solid var(--dark-line); } .fld:first-child { padding-left: 0; }
+  .fld small { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-dark-2); }
+  .fld span { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 18px; color: var(--on-dark); }
+  .bar .btn { height: 64px; font-size: 18px; padding: 0 30px; margin-left: 16px; } .bar .wa { width: 64px; height: 64px; margin-left: 10px; }
+  .facts { margin-top: 28px; display: flex; gap: 36px; font-size: 16px; color: var(--on-dark-2); }
+  .facts div { display: flex; align-items: center; gap: 10px; } .facts svg.i { color: var(--acc); }
+  footer { margin-top: 88px; padding-top: 32px; border-top: 1px solid var(--dark-line); display: grid; grid-template-columns: 1.3fr 1fr 1fr 1fr; gap: 40px; font-size: 15px; color: var(--on-dark-2); line-height: 1.7; }
+  footer b { display: block; color: var(--on-dark); font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 8px; }
+  footer .logo { color: var(--on-dark); font-size: 40px; }
+  .legal { margin-top: 40px; display: flex; justify-content: space-between; font-size: 14px; color: var(--on-dark-2); }
+</style></head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a class="logo" href="#">black needle<i></i></a>
+    <ul><li class="on">Fine line</li><li>Blackwork</li><li>Cover-ups</li><li>Prices</li><li>Aftercare</li></ul>
+    <a class="btn" href="#">Book a free consult</a>
+  </nav>
+
+  <div class="stage" aria-hidden="true">
+    <div class="glow"></div>
+    <div class="circle"></div>
+    <div class="circle sm"></div>
+    <div class="subject"></div>
+  </div>
+  <div class="badge" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#c">BOOK A FREE CONSULT · WOODSTOCK · </textPath></text></svg>
+    <span class="arr"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+  </div>
+  <div class="vind" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div>
+
+  <div class="copy">
+    <div class="eyebrow"><span class="ct">02/04</span> Black Needle · Tattoo studio in Cape Town</div>
+    <p class="accent">fine line, drawn slow</p>
+    <h1>Tattoo studio<br>in Woodstock,<br>Cape Town.</h1>
+    <p class="sub">Custom fine-line, blackwork and cover-up tattoos by appointment. Free consults, small pieces from R900.</p>
+    <a class="toggle" href="#">Book a free consult <span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <div class="wa-line"><span class="wa" aria-label="WhatsApp Black Needle"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>Send us your idea on WhatsApp · <b>replies within the hour</b></div>
+  </div>
+
+  <div class="bcard">
+    <div class="ph photo"><span class="chip">Most booked</span></div>
+    <div class="body">
+      <div class="t">Palm-size fine-line tattoo</div>
+      <div class="row"><div class="pr">R1,500 <span>/piece</span></div><div class="rt"><span class="st">★</span> <b>4.9</b> (212)</div></div>
+      <div class="feat">
+        <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 hours</div>
+        <div><svg class="i" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg>Custom drawing</div>
+        <div><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Free touch-up</div>
+        <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Pick your artist</div>
+      </div>
+      <div class="go"><a class="btn acc" href="#">Book this piece</a><span class="wa" aria-label="WhatsApp Black Needle"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span></div>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <div class="prog"><b>01</b><i></i>03 · Fine line</div>
+    <div class="arrows"><div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div><a href="#" aria-label="Previous style"><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a><a href="#" aria-label="Next style"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</header>
+
+<section id="styles">
+  <div class="sh">
+    <div class="label">Styles</div>
+    <div><h2>Tattoo styles we book in <em>Cape Town</em></h2><p class="lead">Every piece is drawn for you. No flash copied off the wall.</p></div>
+  </div>
+  <div class="rows">
+    <div class="r open"><div class="n">01</div><div class="th photo" style="background-image:url('../../stock/tattoo/gloved.jpg'); background-position: 50% 40%"></div><div><h3>Fine line</h3><p>Single-needle script, florals and small symbols that heal crisp.</p></div><div class="p">from<b>R900 / piece</b></div><a class="btn" href="#">Book fine line</a></div>
+    <div class="r"><div class="n">02</div><div class="th photo" style="background-image:url('../../stock/tattoo/right-arm.jpg'); background-position: 30% 50%"></div><div><h3>Blackwork</h3><p>Bold solid black, ornamental bands and geometric pieces.</p></div><div class="p">from<b>R1,800 / piece</b></div><a class="btn" href="#">Book blackwork</a></div>
+    <div class="r"><div class="n">03</div><div class="th photo" style="background-image:url('../../stock/tattoo/black-grey.jpg'); background-position: 50% 70%"></div><div><h3>Black &amp; grey realism</h3><p>Soft shading for portraits, animals and full sleeves.</p></div><div class="p">from<b>R3,800 / session</b></div><a class="btn" href="#">Book realism</a></div>
+    <div class="r"><div class="n">04</div><div class="th photo" style="background-image:url('../../stock/tattoo/ink-time.jpg'); background-position: 50% 70%"></div><div><h3>Cover-ups &amp; rework</h3><p>We redraw old ink into something you'll want to show.</p></div><div class="p">from<b>R2,200 / piece</b></div><a class="btn" href="#">Book a cover-up</a></div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="ph photo" role="img" aria-label="Artist tattooing a client's arm in the Black Needle studio"></div>
+  <div>
+    <div class="label">From the chair</div>
+    <blockquote style="margin-top:24px">“I came in with a scribble on a napkin. Lerato redrew it three times until it <em>looked like my gran's handwriting.</em>”</blockquote>
+    <div class="who"><i></i><span><b>Zanele M.</b> · fine-line script, inner wrist</span></div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="sh">
+    <div class="label">Prices</div>
+    <div><h2>Tattoo prices in <em>Cape Town</em></h2><p class="lead">Quoted up front at your consult. The R500 deposit comes off your final price.</p></div>
+  </div>
+  <div class="prices">
+    <div class="li"><div class="nm">Small piece<small>up to 5 cm, one line or word</small></div><i class="lead-dots"></i><div class="am">R900 <span>/ piece</span></div></div>
+    <div class="li"><div class="nm">Half-day session<small>about 4 hours in the chair</small></div><i class="lead-dots"></i><div class="am">R3,800 <span>/ session</span></div></div>
+    <div class="li"><div class="nm">Palm size<small>fine line or blackwork</small></div><i class="lead-dots"></i><div class="am">R1,500 <span>/ piece</span></div></div>
+    <div class="li"><div class="nm">Full-day session<small>about 7 hours, sleeves and backs</small></div><i class="lead-dots"></i><div class="am">R6,500 <span>/ day</span></div></div>
+    <div class="li"><div class="nm">Consult<small>in studio or on WhatsApp</small></div><i class="lead-dots"></i><div class="am">Free</div></div>
+    <div class="li"><div class="nm">Touch-up<small>within 3 months of your session</small></div><i class="lead-dots"></i><div class="am">Free</div></div>
+  </div>
+  <div class="note"><span class="tag">Card, EFT or SnapScan</span>Prices include your custom drawing and aftercare film.</div>
+</section>
+
+<section class="proc">
+  <div>
+    <div class="label">How it works</div>
+    <h2 style="margin-top:20px">From idea to <em>healed</em> in four steps</h2>
+    <div class="acc-list">
+      <div class="step open"><div class="n">01</div><div><h3>Free consult</h3><p>15 minutes in the studio or on WhatsApp. Bring reference photos, the spot you want and a budget.</p></div><div class="pm">−</div></div>
+      <div class="step"><div class="n">02</div><div><h3>Drawing &amp; deposit</h3></div><div class="pm">+</div></div>
+      <div class="step"><div class="n">03</div><div><h3>Tattoo day</h3></div><div class="pm">+</div></div>
+      <div class="step"><div class="n">04</div><div><h3>Healing &amp; free touch-up</h3></div><div class="pm">+</div></div>
+    </div>
+  </div>
+  <div class="ph photo" role="img" aria-label="Pen-and-ink tattoo drawings laid out on a studio table"><div class="cap"><b>Your drawing, before the needle</b>Changes are free until you're happy with it.</div></div>
+</section>
+
+<section id="reviews">
+  <div class="sh" style="grid-template-columns: 1fr 360px">
+    <div><div class="label">Reviews</div><h2 style="margin-top:20px">What clients say after it <em>heals</em></h2></div>
+    <div class="score"><b>4.9</b><span>average from 212 Google reviews</span></div>
+  </div>
+  <div class="revs">
+    <div class="rv"><div class="st">★★★★★</div><p>“Clean studio, new needles opened in front of me, and the lines healed perfectly.”</p><div class="by"><div class="th photo" style="background-image:url('../../stock/tattoo/gloved.jpg')"></div><span><b>Kayla P.</b>fine-line florals, forearm</span></div></div>
+    <div class="rv"><div class="st">★★★★★</div><p>“They turned a 2009 tribal into a blackwork piece I actually show off now.”</p><div class="by"><div class="th photo" style="background-image:url('../../stock/tattoo/right-arm.jpg')"></div><span><b>Thabo N.</b>cover-up, upper arm</span></div></div>
+    <div class="rv"><div class="st">★★★★★</div><p>“Two full days for my sleeve. Breaks, snacks, and a price that never moved.”</p><div class="by"><div class="th photo" style="background-image:url('../../stock/tattoo/black-grey.jpg')"></div><span><b>Ruan V.</b>black &amp; grey sleeve</span></div></div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="top">
+    <h2>Book a free tattoo consult in <em>Woodstock</em></h2>
+    <p>Tell us the idea, the spot and your budget. We'll reply with a date and a price.</p>
+  </div>
+  <div class="bar">
+    <div class="fld"><small>Style</small><span>Fine line <svg class="i" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></div>
+    <div class="fld"><small>Size</small><span>Palm size <svg class="i" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></div>
+    <div class="fld"><small>Day</small><span>Sat 12 Dec <svg class="i" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span></div>
+    <a class="btn acc" href="#">Book a free consult</a>
+    <span class="wa" aria-label="WhatsApp Black Needle"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>
+  </div>
+  <div class="facts">
+    <div><svg class="i" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Single-use needles, every client</div>
+    <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Tue–Sat, 10:00–19:00</div>
+    <div><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Albert Road, Woodstock</div>
+  </div>
+  <footer>
+    <div><span class="logo">black needle<i></i></span><div style="margin-top:12px">Custom tattoos by appointment in Woodstock, Cape Town.</div></div>
+    <div><b>Styles</b>Fine line<br>Blackwork<br>Black &amp; grey realism<br>Cover-ups</div>
+    <div><b>Studio</b>Albert Road, Woodstock<br>Cape Town, 7925<br>Tue–Sat 10:00–19:00</div>
+    <div><b>Contact</b>WhatsApp 021 447 3190<br>hello@blackneedle.co.za<br>Aftercare guide</div>
+  </footer>
+  <div class="legal"><span>© 2026 Black Needle · An invented business</span><span>Concept by CAAS Studios</span></div>
+</div>
+
+</body></html>

@@ -493,7 +493,27 @@
       "slug": "tattoo",
       "brand": "Black Needle",
       "industry": "tattoo studio",
-      "status": "todo"
+      "status": "todo",
+      "palette": "midnight",
+      "accent": "#D9A441",
+      "dark": "#0E0D0C",
+      "ui_ref": "03+01+06",
+      "ui_sections": [],
+      "layout": "editorial-split",
+      "sections": [
+        "numbered-rows",
+        "pull-quote",
+        "menu-list",
+        "process-accordion",
+        "review-cards",
+        "booking-bar-cta"
+      ],
+      "font": "serif",
+      "shape": "soft",
+      "mode": "light",
+      "music": "house",
+      "seo_h1": "Tattoo studio in Woodstock, Cape Town",
+      "hook": "Which card would make you book a tattoo?"
     },
     {
       "format": "monitor",
