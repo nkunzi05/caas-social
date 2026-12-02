@@ -160,3 +160,6 @@ safari-lodge/pool-deck.jpg | https://images.unsplash.com/photo-1667987566780-3b3
 safari-lodge/pool-sunset.jpg | https://images.unsplash.com/photo-1694771169926-abc9a56508c1 | https://unsplash.com/photos/the-sun-is-setting-over-a-pool-in-the-mountains-UQd8FzIyx8w
 safari-lodge/game-drive.jpg | https://images.unsplash.com/photo-1785094209983-5f4040c201bc | https://unsplash.com/photos/people-on-a-safari-game-drive-at-sunset-09vynThd8EI
 safari-lodge/giraffe.jpg | https://images.unsplash.com/photo-1520124442480-b5c60b0f80c2 | https://unsplash.com/photos/two-giraffes-standing-on-brown-plants-pU-9BYqjhyo
+safari-lodge/cutout-lion.jpg | https://images.unsplash.com/photo-1726340051943-b9bd0bdba776 | https://unsplash.com/photos/a-close-up-of-a-lions-face-on-a-black-background-7YjA2O7P72M
+safari-lodge/boma-dinner.jpg | https://images.unsplash.com/photo-1795659432292-bf6a932c9173 | https://unsplash.com/photos/people-eating-camp-dinner-at-night-G64UDcAPPPg
+safari-lodge/fire-pit.jpg | https://images.unsplash.com/photo-1794405567179-aab355bc7c12 | https://unsplash.com/photos/vegetables-and-meat-over-fire-pit-wXMb1VdlWKw
