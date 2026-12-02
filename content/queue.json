@@ -544,7 +544,11 @@
         "faq": "09"
       },
       "inspiration": "https://www.siteinspire.com/website/13657-chambres-damis (headline type mood only; no hospitality site listed this run)",
-      "music": "chill"
+      "music": "chill",
+      "type": "reel",
+      "hook": "Would you book a safari from this site?",
+      "metricool_id": 450589703,
+      "scheduled": "2026-12-02T10:30:00+02:00"
     }
   ],
   "queue": [
