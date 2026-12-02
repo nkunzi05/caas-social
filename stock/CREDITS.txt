@@ -154,3 +154,9 @@ tattoo/black-grey.jpg | https://images.unsplash.com/photo-1564426622559-5af68da6
 tattoo/bw-artist.jpg | https://images.unsplash.com/photo-1552627019-947c3789ffb5 | https://unsplash.com/photos/grayscale-photo-of-man-doing-tattoo-xyJZvUL4_TY
 tattoo/drawings.jpg | https://images.unsplash.com/photo-1769485016772-c5a4234a6be3 | https://unsplash.com/photos/collection-of-intricate-drawings-displayed-on-a-wall-rCiO-B8mCQk
 tattoo/right-arm.jpg | https://images.unsplash.com/photo-1565058379802-bbe93b2f703a | https://unsplash.com/photos/shallow-focus-photo-of-person-tattooing-persons-right-arm-zeT_i6av9rU
+safari-lodge/hero-savanna.jpg | https://images.unsplash.com/photo-1535940360221-641a69c43bac | https://unsplash.com/photos/acacia-trees-on-golden-savanna-92MgFhlWD-8
+safari-lodge/suite.jpg | https://images.unsplash.com/photo-1734362815901-24bdeb199da5 | https://unsplash.com/photos/a-living-room-with-two-chairs-and-a-bed-DtTSdhXNgko
+safari-lodge/pool-deck.jpg | https://images.unsplash.com/photo-1667987566780-3b31fa5485c8 | https://unsplash.com/photos/a-pool-with-a-patio-and-chairs-Ti9XCg6QOn4
+safari-lodge/pool-sunset.jpg | https://images.unsplash.com/photo-1694771169926-abc9a56508c1 | https://unsplash.com/photos/the-sun-is-setting-over-a-pool-in-the-mountains-UQd8FzIyx8w
+safari-lodge/game-drive.jpg | https://images.unsplash.com/photo-1785094209983-5f4040c201bc | https://unsplash.com/photos/people-on-a-safari-game-drive-at-sunset-09vynThd8EI
+safari-lodge/giraffe.jpg | https://images.unsplash.com/photo-1520124442480-b5c60b0f80c2 | https://unsplash.com/photos/two-giraffes-standing-on-brown-plants-pU-9BYqjhyo
