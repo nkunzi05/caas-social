@@ -516,16 +516,38 @@
       "type": "reel",
       "metricool_id": 449664590,
       "scheduled": "2026-12-01T18:17:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "monitor",
       "slug": "safari-lodge",
       "brand": "Thornveld Safari Lodge",
       "industry": "private game lodge",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-02-monitor-safari-lodge",
+      "layout": "centered-magazine",
+      "sections": [
+        "panorama-strip",
+        "zigzag-rows",
+        "horizontal-timeline",
+        "pricing-glass",
+        "testimonial-carousel",
+        "faq-glow",
+        "giant-type-cta"
+      ],
+      "font": "mixed",
+      "shape": "round",
+      "mode": "dark",
+      "accent": "#B9A2FF",
+      "ui_ref": "03+01+04",
+      "ui_sections": {
+        "pricing": "07",
+        "faq": "09"
+      },
+      "inspiration": "https://www.siteinspire.com/website/13657-chambres-damis (headline type mood only; no hospitality site listed this run)",
+      "music": "chill"
+    }
+  ],
+  "queue": [
     {
       "format": "landing",
       "slug": "real-estate",

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Private Game Lodge in the Greater Kruger | Thornveld</title>
+<meta name="description" content="Thornveld is a 12-guest private game lodge in the Greater Kruger: Big Five drives, kraal suites and boma dinners, all-inclusive from R8,200 pppn. Check dates.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: centered-magazine · font: mixed (bold Schibsted headlines with an Instrument Serif italic accent word) · shape: round · mode: dark (dusk plum-black throughout)
+     Hero: boards 03 (lion floating on a matching dark ground, italic accent over a bold line with a full stop, 02/04 counter, outline arrows, dot pagination, logo letter + accent dot)
+         + 01 (floating glass pill nav with accent underline, violet glow behind the subject, toggle CTA with a round knob, rotating-text badge, vertical indicators)
+         + 04 (giant word behind the subject, corner labels, floating glass feature card + stat card with avatar stack)
+     Then a 3-photo panorama strip (magazine). Sections: zig-zag rows · horizontal day timeline · pricing (board 07: giant word behind glass plan cards) · testimonial carousel · FAQ (board 09) · giant-type CTA */
+  :root {
+    --paper: #141017; --paper-2: #1C1620; --paper-3: #261F2C; --dark: #0B080D;
+    --ink: #F5F0EA; --ink-2: #D2C8D6; --ink-3: #A79DB0; --line: #3A3142;
+    --acc: #B9A2FF; --acc-ink: #1A1029; --acc-2: #F2B66D; --acc-2-ink: #2A1806;
+    --glass: rgba(28,22,32,0.62); --glass-2: rgba(38,31,44,0.58); --glass-line: rgba(245,240,234,0.16);
+    --ghost: rgba(245,240,234,0.12); --ghost-2: rgba(185,162,255,0.20);
+    --glow: radial-gradient(closest-side, rgba(185,162,255,0.55), rgba(185,162,255,0.16) 55%, rgba(185,162,255,0) 100%);
+    --glow-amber: radial-gradient(closest-side, rgba(242,182,109,0.30), rgba(242,182,109,0) 100%);
+    --glow-left: radial-gradient(ellipse 60% 140% at 0% 50%, rgba(185,162,255,0.30), rgba(185,162,255,0) 70%);
+    --shade-b: linear-gradient(180deg, rgba(11,8,13,0) 45%, rgba(11,8,13,0.9) 100%);
+    --sh: rgba(0,0,0,0.5); --mask: #000;
+    --shade-cta: linear-gradient(180deg, rgba(11,8,13,0.55), rgba(11,8,13,0.85));
+    --wa: #25D366; --wa-ink: #072B14;
+    --r: 28px; --r-sm: 20px; --g: 64px;
+  }
+  * { box-sizing: border-box; } html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); font-family: "Schibsted Grotesk", sans-serif; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+  .photo { background-size: cover; background-position: center; }
+  em.it { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; color: var(--acc); letter-spacing: -0.01em; }
+  svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .wa { width: 56px; height: 56px; border-radius: 50%; background: var(--wa); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  .wa svg { width: 28px; height: 28px; fill: var(--wa-ink); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; font-size: 17px; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .btn.line { border: 1px solid var(--glass-line); color: var(--ink); }
+  .label { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--acc); }
+
+  /* ---------- HERO (dark stage, centred) ---------- */
+  .hero { position: relative; height: 960px; background: var(--dark); overflow: hidden; }
+  .nav { position: absolute; z-index: 6; top: 28px; left: var(--g); right: var(--g); height: 72px; border-radius: 999px; background: var(--glass); border: 1px solid var(--glass-line);
+         backdrop-filter: blur(14px); display: flex; align-items: center; padding: 0 10px 0 28px; }
+  .logo { font-size: 26px; font-weight: 800; letter-spacing: -0.03em; display: flex; align-items: center; min-height: 48px; gap: 3px; }
+  .logo i { margin-top: 10px; width: 9px; height: 9px; border-radius: 50%; background: var(--acc); display: inline-block; }
+  .nav ul { list-style: none; margin: 0 auto; padding: 0; display: flex; gap: 34px; font-size: 16px; color: var(--ink-2); }
+  .nav li { position: relative; padding: 6px 0; } .nav li.on { color: var(--ink); }
+  .nav li.on::after { content: ""; position: absolute; left: 0; bottom: -4px; width: 22px; height: 2px; background: var(--acc); border-radius: 2px; }
+  .nav .btn { height: 52px; background: var(--ink); color: var(--acc-ink); font-size: 16px; }
+
+  .corner { position: absolute; z-index: 4; font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-3); line-height: 1.6; }
+  .corner.l { left: var(--g); top: 140px; } .corner.r { right: var(--g); top: 140px; text-align: right; }
+
+  .copy { position: absolute; z-index: 5; left: 0; right: 0; top: 138px; text-align: center; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-2); display: inline-flex; align-items: center; gap: 12px; }
+  .eyebrow .ct { color: var(--acc); letter-spacing: 0.08em; }
+  .accent { margin: 18px 0 0; font-family: "Instrument Serif", serif; font-style: italic; font-size: 48px; line-height: 1; color: var(--acc); }
+  h1 { margin: 6px auto 0; font-size: 72px; font-weight: 800; line-height: 0.98; letter-spacing: -0.045em; max-width: 980px; }
+  .sub { margin: 18px auto 0; font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 640px; }
+
+  .giant { position: absolute; z-index: 1; left: 0; right: 0; top: 470px; text-align: center; font-family: "Anton", sans-serif; font-size: 300px; line-height: 1; letter-spacing: 0.01em; color: var(--ghost); white-space: nowrap; }
+  .glow { position: absolute; z-index: 1; width: 860px; height: 760px; left: 210px; top: 380px; background: var(--glow); }
+  .subject { position: absolute; z-index: 2; left: 375px; top: 400px; width: 530px; height: 560px; background-image: url('../../stock/safari-lodge/cutout-lion.jpg'); background-size: 560px auto; background-position: 50% 3%;
+             -webkit-mask-image: radial-gradient(ellipse 46% 52% at 50% 44%, var(--mask) 58%, transparent 100%); mask-image: radial-gradient(ellipse 46% 52% at 50% 44%, var(--mask) 58%, transparent 100%); }
+
+  .ctas { position: absolute; z-index: 5; left: 0; right: 0; top: 870px; display: flex; justify-content: center; gap: 14px; }
+  .toggle { display: inline-flex; align-items: center; gap: 18px; height: 64px; padding: 0 6px 0 30px; border-radius: 999px; background: var(--ink); color: var(--acc-ink); font-size: 18px; font-weight: 700; box-shadow: 0 20px 50px var(--sh); }
+  .toggle .knob { width: 52px; height: 52px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: flex; align-items: center; justify-content: center; }
+  .wa-pill { display: inline-flex; align-items: center; gap: 12px; height: 64px; padding: 0 24px 0 4px; border-radius: 999px; background: var(--glass-2); border: 1px solid var(--glass-line); font-size: 17px; font-weight: 700; backdrop-filter: blur(10px); }
+
+  /* board 04 glass cards */
+  .gcard { position: absolute; z-index: 4; border-radius: var(--r-sm); background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(16px); box-shadow: 0 30px 60px var(--sh); }
+  .feat { left: var(--g); top: 540px; width: 300px; padding: 12px; }
+  .feat .ph { height: 150px; border-radius: 14px; background-image: url('../../stock/safari-lodge/suite.jpg'); background-position: 50% 60%; }
+  .feat .b { padding: 14px 8px 6px; }
+  .feat .t { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; } .feat .t em.it { font-size: 23px; }
+  .feat .pr { margin-top: 6px; font-size: 15px; color: var(--ink-2); } .feat .pr b { font-size: 22px; color: var(--ink); letter-spacing: -0.01em; }
+  .stat { right: var(--g); top: 580px; width: 250px; padding: 22px 22px 20px; }
+  .stat .n { font-size: 54px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; } .stat .n span { color: var(--acc-2); font-size: 34px; }
+  .stat p { margin: 8px 0 14px; font-size: 15px; color: var(--ink-2); line-height: 1.4; }
+  .av { display: flex; align-items: center; } .av i { width: 38px; height: 38px; border-radius: 50%; border: 2px solid var(--paper-3); margin-left: -10px; display: flex; align-items: center; justify-content: center; font-style: normal; font-size: 13px; font-weight: 800; color: var(--acc-ink); background: var(--acc); }
+  .av i:first-child { margin-left: 0; } .av i:nth-child(2) { background: var(--acc-2); color: var(--acc-2-ink); } .av i:nth-child(3) { background: var(--ink-2); }
+  .av b { margin-left: 12px; font-size: 14px; color: var(--ink-2); font-weight: 600; }
+
+  .badge { position: absolute; z-index: 5; right: 340px; top: 480px; width: 140px; height: 140px; border-radius: 50%; background: var(--paper-3); display: flex; align-items: center; justify-content: center; }
+  .badge svg.ring { position: absolute; inset: 0; width: 140px; height: 140px; }
+  .badge svg.ring text { fill: var(--ink); font: 600 13px "Schibsted Grotesk", sans-serif; letter-spacing: 2.1px; }
+  .badge .arr { width: 44px; height: 44px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: flex; align-items: center; justify-content: center; }
+  .vind { position: absolute; z-index: 4; right: 26px; top: 420px; display: flex; flex-direction: column; gap: 10px; }
+  .vind i { width: 3px; height: 26px; border-radius: 2px; background: var(--line); display: block; } .vind i.on { background: var(--acc); height: 52px; }
+
+  .hero-foot { position: absolute; z-index: 4; left: var(--g); right: var(--g); bottom: 40px; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
+  .count { font-size: 15px; font-weight: 700; letter-spacing: 0.1em; color: var(--ink-3); } .count b { color: var(--acc); font-size: 22px; }
+  .arrows { display: flex; gap: 12px; align-items: center; }
+  .dots { display: flex; gap: 10px; margin-right: 18px; } .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); display: block; } .dots i.on { background: var(--acc); width: 26px; border-radius: 6px; }
+  .arrows a { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--ink); }
+
+  /* ---------- panorama strip ---------- */
+  .strip { padding: 24px var(--g) 0; display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 16px; }
+  .strip .p { height: 360px; border-radius: var(--r); position: relative; overflow: hidden; }
+  .strip .p::after { content: ""; position: absolute; inset: 0; background: var(--shade-b); }
+  .strip .cap { position: absolute; z-index: 2; left: 24px; bottom: 22px; right: 24px; font-size: 15px; color: var(--ink-2); }
+  .strip .cap b { display: block; font-size: 22px; color: var(--ink); letter-spacing: -0.02em; margin-bottom: 2px; }
+
+  /* ---------- sections ---------- */
+  section { padding: 120px var(--g); }
+  .center { text-align: center; }
+  h2 { margin: 14px 0 0; font-size: 58px; font-weight: 800; line-height: 1.02; letter-spacing: -0.04em; }
+  h2 em.it { font-size: 66px; }
+  .lead { margin: 18px auto 0; font-size: 19px; line-height: 1.5; color: var(--ink-2); max-width: 640px; }
+
+  /* zig-zag rows */
+  .zz { margin-top: 72px; display: flex; flex-direction: column; gap: 88px; }
+  .z { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+  .z.flip .zp { order: 2; }
+  .zp { height: 470px; border-radius: var(--r); }
+  .z .num { font-family: "Instrument Serif", serif; font-style: italic; font-size: 30px; color: var(--acc); }
+  .z h3 { margin: 10px 0 0; font-size: 42px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+  .z p { margin: 16px 0 0; font-size: 18px; line-height: 1.55; color: var(--ink-2); max-width: 470px; }
+  .z ul { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .z li { height: 40px; padding: 0 16px; border-radius: 999px; background: var(--paper-3); font-size: 14px; font-weight: 600; color: var(--ink-2); display: inline-flex; align-items: center; }
+  .z .act { margin-top: 28px; display: flex; align-items: center; gap: 22px; }
+  .z .from { font-size: 15px; color: var(--ink-3); } .z .from b { font-size: 26px; color: var(--ink); letter-spacing: -0.02em; }
+
+  /* day timeline */
+  .day { background: var(--paper-2); }
+  .tl { margin-top: 72px; position: relative; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+  .tl::before { content: ""; position: absolute; left: 0; right: 0; top: 23px; height: 1px; background: var(--line); }
+  .st { position: relative; }
+  .st .dot { width: 48px; height: 48px; border-radius: 50%; background: var(--paper-3); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--acc); }
+  .st.hi .dot { background: var(--acc); color: var(--acc-ink); border-color: var(--acc); }
+  .st .tm { margin-top: 22px; font-size: 28px; font-weight: 800; letter-spacing: -0.03em; }
+  .st h4 { margin: 6px 0 0; font-size: 18px; font-weight: 700; }
+  .st p { margin: 6px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink-3); }
+
+  /* pricing (board 07) */
+  .rates { position: relative; overflow: hidden; }
+  .rates .bgword { position: absolute; z-index: 0; left: 0; right: 0; top: 300px; text-align: center; font-family: "Anton", sans-serif; font-size: 330px; line-height: 1; color: var(--ghost-2); }
+  .rates .bgword::before { content: "RATES"; }
+  .rates > *:not(.bgword) { position: relative; z-index: 1; }
+  .seg { margin: 34px auto 0; display: inline-flex; padding: 5px; border-radius: 999px; background: var(--paper-3); border: 1px solid var(--line); }
+  .seg span { height: 46px; padding: 0 24px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 700; color: var(--ink-2); }
+  .seg span.on { background: var(--acc); color: var(--acc-ink); }
+  .plans { margin-top: 56px; display: grid; grid-template-columns: 1fr 1.08fr 1fr; gap: 22px; align-items: center; text-align: left; }
+  .plan { border-radius: var(--r); padding: 34px 32px 32px; background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(18px); }
+  .plan.ft { padding: 44px 34px 38px; border-color: var(--acc); box-shadow: 0 30px 80px var(--sh); }
+  .plan .tag { display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--acc-2); color: var(--acc-2-ink); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+  .plan h3 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+  .plan .sm { margin-top: 6px; font-size: 15px; color: var(--ink-3); }
+  .plan .pr { margin-top: 22px; font-size: 52px; font-weight: 800; letter-spacing: -0.045em; line-height: 1; } .plan .pr span { display: block; margin-top: 8px; font-size: 15px; font-weight: 500; letter-spacing: 0; color: var(--ink-3); }
+  .plan ul { list-style: none; padding: 0; margin: 24px 0 28px; display: flex; flex-direction: column; gap: 12px; font-size: 15px; color: var(--ink-2); }
+  .plan li { display: flex; gap: 10px; align-items: center; } .plan li svg.i { width: 18px; height: 18px; color: var(--acc); }
+  .plan .btn { width: 100%; }
+  .fine { margin-top: 30px; font-size: 15px; color: var(--ink-3); }
+
+  /* testimonial carousel */
+  .rev { background: var(--paper-2); }
+  .rev blockquote { margin: 30px auto 0; max-width: 960px; font-size: 44px; font-weight: 700; line-height: 1.18; letter-spacing: -0.03em; }
+  .rev blockquote em.it { font-size: 50px; }
+  .rev .who { margin-top: 30px; font-size: 16px; color: var(--ink-3); } .rev .who b { color: var(--ink); }
+  .rev .stars { color: var(--acc-2); font-size: 22px; letter-spacing: 4px; }
+  .rev .ctrl { margin-top: 38px; display: flex; justify-content: center; align-items: center; gap: 14px; }
+  .rev .ctrl a { width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+  .rev .ctrl .dots { margin: 0 14px; }
+
+  /* FAQ (board 09) */
+  .faq { display: grid; grid-template-columns: 400px 1fr; gap: 64px; }
+  .faq h2 { font-size: 52px; }
+  .qs { display: flex; flex-direction: column; gap: 12px; }
+  .q { border-radius: var(--r-sm); background: var(--paper-2); border: 1px solid var(--line); padding: 24px 28px; }
+  .q.open { background-color: var(--paper-3); background-image: var(--glow-left); border-color: var(--acc); }
+  .q .h { display: flex; justify-content: space-between; align-items: center; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+  .q .pm { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--ink-2); flex: none; }
+  .q.open .pm { color: var(--acc); border-color: var(--acc); }
+  .q p { margin: 14px 0 0; font-size: 16px; line-height: 1.55; color: var(--ink-2); max-width: 640px; }
+
+  /* giant CTA */
+  .cta { position: relative; overflow: hidden; text-align: center; padding: 120px var(--g) 110px; background: var(--dark); }
+  .cta .ph { position: absolute; inset: 0; background-image: url('../../stock/safari-lodge/pool-sunset.jpg'); background-position: 50% 55%; opacity: 0.35; }
+  .cta::after { content: ""; position: absolute; inset: 0; background: var(--shade-cta); }
+  .cta > *:not(.ph) { position: relative; z-index: 2; }
+  .cta .big { font-family: "Anton", sans-serif; font-size: 150px; line-height: 0.95; letter-spacing: 0.005em; margin: 20px 0 0; text-transform: uppercase; font-weight: 400; }
+  .cta .big em.it { font-size: 158px; text-transform: none; }
+  .cta .lead { color: var(--ink-2); }
+  .cta .row { margin-top: 40px; display: flex; justify-content: center; gap: 14px; }
+
+  footer { padding: 40px var(--g); display: flex; justify-content: space-between; align-items: center; font-size: 15px; color: var(--ink-3); border-top: 1px solid var(--line); }
+  footer .logo { font-size: 22px; color: var(--ink); }
+  footer b { color: var(--ink); }
+</style></head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a class="logo" href="#">thornveld<i></i></a>
+    <ul><li class="on">Suites</li><li>Game drives</li><li>Safari rates</li><li>Getting here</li></ul>
+    <a class="btn" href="#rates">Check your dates</a>
+  </nav>
+
+  <div class="corner l" aria-hidden="true">Est. 2009<br>Timbavati edge</div>
+  <div class="corner r" aria-hidden="true">4,200 ha<br>Big Five reserve</div>
+
+  <div class="copy">
+    <div class="eyebrow">Thornveld Safari Lodge <span class="ct">·</span> Private game lodge, Greater Kruger</div>
+    <p class="accent">Sleep where the lions call.</p>
+    <h1>Private game lodge in the <em class="it">Greater&nbsp;Kruger</em>.</h1>
+    <p class="sub">Big Five game drives, glass-walled suites and boma dinners for 12 guests. All-inclusive from R8,200 per person per night.</p>
+  </div>
+
+  <div class="giant" aria-hidden="true">THORNVELD</div>
+  <div class="glow"></div>
+  <div class="subject" role="img" aria-label="Male lion looking into the camera at dusk"></div>
+
+  <div class="gcard feat">
+    <div class="ph photo"></div>
+    <div class="b">
+      <div class="t">Kraal <em class="it">Suite</em></div>
+      <div class="pr"><b>R11,400</b> / person / night</div>
+    </div>
+  </div>
+  <div class="gcard stat">
+    <div class="n">4.9<span>★</span></div>
+    <p>from 312 guest reviews after their stay</p>
+    <div class="av"><i>NM</i><i>JK</i><i>AS</i><b>+309</b></div>
+  </div>
+
+  <div class="badge" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 140 140"><defs><path id="c" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#c">GREATER KRUGER · BIG FIVE · 12 GUESTS · </textPath></text></svg>
+    <span class="arr"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+  </div>
+  <div class="vind" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div>
+
+  <div class="ctas">
+    <a class="toggle" href="#rates">Check your dates <span class="knob"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg></span></a>
+    <a class="wa-pill" href="#"><span class="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>WhatsApp the lodge</a>
+  </div>
+
+  <div class="hero-foot">
+    <div class="count"><b>02</b> / 04</div>
+    <div class="arrows"><div class="dots"><i></i><i class="on"></i><i></i><i></i></div>
+      <a aria-label="Previous"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a>
+      <a aria-label="Next"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="p photo" style="background-image:url('../../stock/safari-lodge/hero-savanna.jpg'); background-position: 50% 55%"><div class="cap"><b>4,200 ha of open bushveld</b>Unfenced into the Greater Kruger</div></div>
+  <div class="p photo" style="background-image:url('../../stock/safari-lodge/game-drive.jpg'); background-position: 50% 0%; background-size: 170% auto"><div class="cap"><b>Two drives a day</b>Open vehicles, 6 guests each</div></div>
+  <div class="p photo" style="background-image:url('../../stock/safari-lodge/pool-sunset.jpg'); background-position: 40% 50%"><div class="cap"><b>Sundowners at the pool</b>Facing the escarpment at dusk</div></div>
+</div>
+
+<section class="center">
+  <div class="label">Suites &amp; days</div>
+  <h2>A safari lodge in the Greater Kruger,<br>built for <em class="it">twelve guests</em>.</h2>
+  <p class="lead">Four suites, one villa, one fire and one ranger per vehicle.</p>
+  <div class="zz" style="text-align:left">
+    <div class="z">
+      <div class="zp photo" style="background-image:url('../../stock/safari-lodge/suite.jpg'); background-position: 50% 60%"></div>
+      <div><div class="num">01</div><h3>Suites that open onto the bush</h3>
+        <p>A king bed under the net, an outdoor shower and your own deck.</p>
+        <ul><li>65 m² suite</li><li>Outdoor shower</li><li>Private deck</li></ul>
+        <div class="act"><a class="btn acc" href="#rates">See suite rates</a><div class="from">from <b>R8,200</b> / person / night</div></div></div>
+    </div>
+    <div class="z flip">
+      <div class="zp photo" style="background-image:url('../../stock/safari-lodge/giraffe.jpg'); background-position: 50% 62%"></div>
+      <div><div class="num">02</div><h3>Big Five game drives at dawn and dusk</h3>
+        <p>Three hours each, with a tracker up front and a coffee or G&amp;T stop.</p>
+        <ul><li>Max 6 per vehicle</li><li>Walking safaris</li><li>Night drives</li></ul>
+        <div class="act"><a class="btn line" href="#day">Plan your game drives</a></div></div>
+    </div>
+    <div class="z">
+      <div class="zp photo" style="background-image:url('../../stock/safari-lodge/fire-pit.jpg'); background-position: 50% 45%"></div>
+      <div><div class="num">03</div><h3>Boma dinners around the fire</h3>
+        <p>Potjie, braai and Cape wines under the stars, cooked over the lodge fire.</p>
+        <ul><li>All meals included</li><li>Local wines</li><li>Dietary menus</li></ul>
+        <div class="act"><a class="btn line" href="#rates">See what's included</a></div></div>
+    </div>
+    <div class="z flip">
+      <div class="zp photo" style="background-image:url('../../stock/safari-lodge/pool-deck.jpg'); background-position: 50% 60%"></div>
+      <div><div class="num">04</div><h3>An infinity pool over the bush</h3>
+        <p>Spend the hot hours here while elephants drink at the waterhole below.</p>
+        <ul><li>Sun deck</li><li>Spa treatments</li><li>Wi-Fi in the lounge</li></ul>
+        <div class="act"><a class="btn line" href="#rates">Check your dates</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="day center" id="day">
+  <div class="label">Daily rhythm</div>
+  <h2>Your safari day, <em class="it">hour by hour</em>.</h2>
+  <div class="tl" style="text-align:left">
+    <div class="st"><div class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M5 11h12v3a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5zM17 12h1.5a2.5 2.5 0 0 1 0 5H17M9 4v3M13 4v3"/></svg></div><div class="tm">05:30</div><h4>Coffee &amp; rusks</h4><p>A wake-up knock and coffee on your deck.</p></div>
+    <div class="st hi"><div class="dot"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></div><div class="tm">06:00</div><h4>Morning drive</h4><p>Tracking lion and leopard while it's cool.</p></div>
+    <div class="st"><div class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M4 11h16M6 11a6 6 0 0 0 12 0M12 5v2"/></svg></div><div class="tm">10:00</div><h4>Brunch</h4><p>Cooked to order on the main deck.</p></div>
+    <div class="st"><div class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M3 18c3-2 6-2 9 0s6 2 9 0M3 13c3-2 6-2 9 0s6 2 9 0"/></svg></div><div class="tm">12:00</div><h4>Pool or spa</h4><p>Siesta hours by the waterhole.</p></div>
+    <div class="st hi"><div class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M3 17h18M6 17a6 6 0 0 1 12 0M12 7v2M5 10l1.5 1.5M19 10l-1.5 1.5"/></svg></div><div class="tm">16:00</div><h4>Sundowner drive</h4><p>Drinks on a koppie as the sun goes.</p></div>
+    <div class="st"><div class="dot"><svg class="i" viewBox="0 0 24 24"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg></div><div class="tm">19:30</div><h4>Boma dinner</h4><p>Fire, stars and the day's sightings.</p></div>
+  </div>
+</section>
+
+<section class="rates center" id="rates">
+  <div class="bgword" aria-hidden="true"></div>
+  <div class="label">Safari rates</div>
+  <h2>Safari lodge rates in the <em class="it">Greater Kruger</em>.</h2>
+  <p class="lead">All-inclusive: suite, every meal, two game drives a day and local drinks.</p>
+  <div class="seg"><span class="on">Green season · Jan–Apr</span><span>Peak season · May–Dec</span></div>
+  <div class="plans">
+    <div class="plan"><h3>Tented Suite</h3><div class="sm">Sleeps 2 · garden view</div>
+      <div class="pr">R8,200 <span>/ person / night</span></div>
+      <ul><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Two game drives a day</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>All meals and local drinks</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Outdoor shower</li></ul>
+      <a class="btn line" href="#">Check Tented dates</a></div>
+    <div class="plan ft"><span class="tag">Most booked</span><h3>Kraal Suite</h3><div class="sm">Sleeps 2 · waterhole deck</div>
+      <div class="pr">R11,400 <span>/ person / night</span></div>
+      <ul><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Everything in Tented</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Private plunge pool</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>One spa treatment per stay</li></ul>
+      <a class="btn acc" href="#">Check Kraal dates</a></div>
+    <div class="plan"><h3>Family Villa</h3><div class="sm">Sleeps 4 · own vehicle</div>
+      <div class="pr">R36,000 <span>/ villa / night</span></div>
+      <ul><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Private ranger and vehicle</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Kids 6+ on game drives</li><li><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Two bedrooms, one deck</li></ul>
+      <a class="btn line" href="#">Check Villa dates</a></div>
+  </div>
+  <p class="fine">Conservation levy R420 / person / night, paid at the lodge. Two-night minimum stay.</p>
+</section>
+
+<section class="rev center">
+  <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+  <blockquote>“Two lionesses walked past our deck at breakfast. Then the ranger found us a leopard. <em class="it">Best three nights</em> we've had.”</blockquote>
+  <div class="who"><b>Naledi &amp; Sipho</b> · Johannesburg · Kraal Suite, October</div>
+  <div class="ctrl"><a aria-label="Previous review"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></a><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i></div><a aria-label="Next review"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></a></div>
+</section>
+
+<section class="faq">
+  <div><div class="label">Before you fly</div><h2>Questions about <em class="it">your safari</em>.</h2><p class="lead" style="margin-left:0">Still unsure? Our reservations team answers on WhatsApp within the hour.</p></div>
+  <div class="qs">
+    <div class="q open"><div class="h">How do we get to the lodge?<span class="pm"><svg class="i" viewBox="0 0 24 24"><path d="M6 12h12"/></svg></span></div>
+      <p>Fly into Hoedspruit (HDS) from Johannesburg or Cape Town. Our transfer takes 50 minutes and costs R1,600 per vehicle, each way.</p></div>
+    <div class="q"><div class="h">What's included in the rate?<span class="pm"><svg class="i" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span></div></div>
+    <div class="q"><div class="h">Can children come on game drives?<span class="pm"><svg class="i" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span></div></div>
+    <div class="q"><div class="h">When is the best time to see the Big Five?<span class="pm"><svg class="i" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span></div></div>
+    <div class="q"><div class="h">Can we self-drive to Thornveld?<span class="pm"><svg class="i" viewBox="0 0 24 24"><path d="M12 6v12M6 12h12"/></svg></span></div></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="ph photo"></div>
+  <div class="label">Book your stay</div>
+  <p class="big" aria-hidden="true">Your <em class="it">bushveld</em><br>is waiting</p>
+  <p class="lead">Four suites and a villa in the Greater Kruger, so dates go fast.</p>
+  <div class="row">
+    <a class="btn acc" href="#rates" style="height:64px;padding:0 34px;font-size:18px">Check your dates</a>
+    <a class="wa-pill" href="#"><span class="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></span>WhatsApp the lodge</a>
+  </div>
+</section>
+
+<footer>
+  <span class="logo">thornveld<i></i></span>
+  <span>Greater Kruger, Limpopo · reservations@thornveld.co.za</span>
+  <span>Concept by <b>CAAS Studios</b> · invented business</span>
+</footer>
+</body></html>
