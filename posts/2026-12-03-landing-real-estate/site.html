@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Estate agents in Cape Town | Keyline Properties</title>
+<meta name="description" content="Keyline Properties sells and rents homes in Cape Town's Southern Suburbs. Free valuation in 48 hours, sole mandates from 5% + VAT. Book your valuation today.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: split-screen · font: condensed (Anton caps display + Schibsted body) · shape: sharp (0–3px, hairlines) · mode: tinted (pale coral paper)
+     Hero: boards 03 (italic accent over a bold line with a full stop, 02/04 counter, outline arrows, dot pagination, logo letter + accent dot, photo blended into a dark ground)
+         + 01 (floating glass nav with an accent underline, coral glow behind the focal photo, toggle CTA with a knob, rotating-text badge, vertical indicators)
+         + 05 (violet → coral gradient ground, stepped condensed caps, 01/07 progress pill)
+     Sections: listings tabs · horizontal selling timeline · fees (board 07: giant word behind glass plan cards) · photo + facts · review cards · map + hours · split form CTA */
+  :root {
+    --paper: #F7EEE8; --paper-2: #F0E2D8; --white: #FFFBF8;
+    --ink: #1B1411; --ink-2: #4A3C35; --ink-3: #6E5D54; --line: #DCCABD;
+    --acc: #E2603A; --acc-ink: #1B0C06; --acc-deep: #B23E1C; --acc-2: #7B4DE0;
+    --dark: #18120F; --dark-2: #241B17; --on-dark: #F7EEE8; --on-dark-2: #CDBDB2; --on-dark-line: rgba(247,238,232,0.22);
+    --glass: rgba(30,22,19,0.72); --glass-line: rgba(247,238,232,0.18); --ghost: rgba(247,238,232,0.08);
+    --shade: linear-gradient(180deg, rgba(24,18,15,0) 30%, rgba(24,18,15,0.88) 100%);
+    --grad: radial-gradient(70% 60% at 0% 100%, rgba(123,77,224,0.55), rgba(123,77,224,0) 70%), radial-gradient(60% 55% at 45% 105%, rgba(226,96,58,0.55), rgba(226,96,58,0) 70%);
+    --glow: radial-gradient(closest-side, rgba(226,96,58,0.5), rgba(226,96,58,0.12) 60%, rgba(226,96,58,0) 100%);
+    --r: 3px; --acc-soft: rgba(226,96,58,0.28);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", sans-serif; }
+  a { color: inherit; text-decoration: none; }
+  svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  .wrap { padding: 0 64px; }
+  .label { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc-deep); display: flex; align-items: center; gap: 12px; }
+  .label::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+  h2 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 64px; line-height: 0.98; letter-spacing: 0.005em; margin: 18px 0 0; }
+  h2 em { font-family: "Instrument Serif", serif; font-style: italic; text-transform: none; color: var(--acc-deep); font-size: 1.08em; letter-spacing: 0; }
+  .btn { display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 22px; border-radius: var(--r); font-size: 16px; font-weight: 700; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .btn.ink { background: var(--ink); color: var(--paper); }
+  .btn.line { border: 1.5px solid var(--ink); color: var(--ink); }
+  .btn.ghost { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); }
+
+  /* ---------- HERO (split-screen) ---------- */
+  .hero { position: relative; height: 840px; display: grid; grid-template-columns: 680px 600px; grid-template-rows: 840px; background: var(--dark); color: var(--on-dark); overflow: hidden; }
+  .hero .left { position: relative; padding: 148px 48px 56px 64px; background: var(--grad), var(--dark); }
+  .hero .right { position: relative; }
+  nav { position: absolute; z-index: 5; left: 40px; right: 40px; top: 28px; height: 72px; display: flex; align-items: center; gap: 34px; padding: 0 12px 0 24px;
+        background: var(--glass); border: 1px solid var(--glass-line); border-radius: var(--r); backdrop-filter: blur(16px); }
+  .logo { display: flex; align-items: baseline; gap: 10px; font-weight: 800; font-size: 21px; letter-spacing: -0.02em; }
+  .logo b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 34px; line-height: 1; }
+  .logo b i { color: var(--acc); font-style: normal; }
+  .logo small { display: block; font-size: 13px; font-weight: 500; color: var(--on-dark-2); letter-spacing: 0; }
+  nav .links { display: flex; gap: 28px; font-size: 15px; font-weight: 500; color: var(--on-dark); margin-left: auto; }
+  nav .links span.on { color: var(--on-dark); position: relative; }
+  nav .links span.on::after { content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 2px; background: var(--acc); }
+  nav .tel { min-height: 44px; font-size: 15px; font-weight: 600; color: var(--on-dark); display: flex; align-items: center; gap: 8px; margin-left: 8px; }
+  nav .btn { min-height: 48px; font-size: 15px; }
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.06em; color: var(--on-dark-2); display: flex; align-items: center; gap: 10px; }
+  .eyebrow i { width: 8px; height: 8px; background: var(--acc); display: inline-block; }
+  .hero .script { font-family: "Instrument Serif", serif; font-style: italic; font-size: 44px; color: var(--acc); margin: 26px 0 0; line-height: 1; }
+  .hero h1 { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 84px; line-height: 0.94; letter-spacing: 0.005em; margin: 10px 0 0; }
+  .hero h1 span { display: block; color: var(--acc); }
+  .hero h1 span::before { content: ""; }
+  .hero h1 span::after { content: "."; color: var(--on-dark); }
+  .hero .sub { font-size: 18px; line-height: 1.5; color: var(--on-dark-2); margin: 22px 0 0; max-width: 540px; }
+  .hero .ctas { display: flex; gap: 12px; margin-top: 30px; }
+  .toggle { display: inline-flex; align-items: center; gap: 16px; min-height: 58px; padding: 6px 6px 6px 22px; background: var(--acc); color: var(--acc-ink); font-weight: 700; font-size: 17px; border-radius: var(--r); }
+  .toggle .knob { width: 46px; height: 46px; background: var(--dark); color: var(--on-dark); display: grid; place-items: center; border-radius: var(--r); }
+  .hero .ghost { min-height: 58px; }
+  .hero .meta { position: absolute; left: 64px; right: 56px; bottom: 44px; display: flex; align-items: center; gap: 22px; font-size: 14px; color: var(--on-dark-2); }
+  .hero .meta .count { font-weight: 700; color: var(--acc); font-size: 15px; letter-spacing: 0.06em; }
+  .hero .meta .count b { color: var(--on-dark); }
+  .arrows { display: flex; gap: 8px; }
+  .arrows i { width: 44px; height: 44px; border: 1px solid var(--on-dark-line); display: grid; place-items: center; color: var(--on-dark); border-radius: var(--r); }
+  .dots { display: flex; gap: 8px; margin-left: auto; }
+  .dots i { width: 22px; height: 3px; background: var(--on-dark-line); }
+  .dots i.on { background: var(--acc); width: 40px; }
+  .rating { display: flex; align-items: center; gap: 10px; margin-top: 26px; font-size: 14px; color: var(--on-dark-2); }
+  .rating b { color: var(--on-dark); font-size: 16px; }
+  .rating .st { color: var(--acc); letter-spacing: 2px; }
+
+  .right .glow { position: absolute; width: 760px; height: 760px; left: -60px; top: 60px; background: var(--glow); }
+  .right .main { position: absolute; left: 0; top: 0; right: 0; height: 540px; background: url('../../stock/estate-agency/villa-pool.jpg') 60% 50%/cover;
+                 -webkit-mask-image: linear-gradient(90deg, transparent 0%, var(--ink) 22%, var(--ink) 100%), linear-gradient(0deg, transparent 0%, var(--ink) 30%);
+                 -webkit-mask-composite: source-in; mask-composite: intersect; }
+  .right .thumbs { position: absolute; left: 60px; right: 64px; bottom: 44px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .right .thumbs div { height: 170px; background-size: cover; background-position: center; border-radius: var(--r); position: relative; outline: 1px solid var(--glass-line); }
+  .right .thumbs div span { position: absolute; left: 10px; bottom: 10px; font-size: 13px; font-weight: 600; background: var(--glass); padding: 6px 10px; border-radius: var(--r); backdrop-filter: blur(8px); }
+  .listing { position: absolute; right: 64px; top: 330px; width: 290px; padding: 16px 18px; background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(16px); border-radius: var(--r); }
+  .listing small { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acc); }
+  .listing b { display: block; font-size: 22px; margin-top: 6px; }
+  .listing p { margin: 4px 0 12px; font-size: 14px; color: var(--on-dark-2); }
+  .listing a { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px; border: 1px solid var(--on-dark-line); font-size: 14px; font-weight: 700; border-radius: var(--r); }
+  .progress { position: absolute; right: 22px; top: 140px; width: 28px; padding: 12px 0; display: flex; flex-direction: column; align-items: center; gap: 8px;
+              background: var(--glass); border: 1px solid var(--glass-line); border-radius: var(--r); font-size: 13px; font-weight: 700; }
+  .progress i { width: 2px; height: 70px; background: var(--on-dark-line); position: relative; }
+  .progress i::before { content: ""; position: absolute; left: 0; top: 0; width: 2px; height: 14px; background: var(--acc); }
+  .badge { position: absolute; z-index: 4; left: 608px; top: 470px; width: 144px; height: 144px; border-radius: 50%; background: var(--dark); border: 1px solid var(--on-dark-line); display: grid; place-items: center; }
+  .badge svg.ring { position: absolute; inset: 0; width: 144px; height: 144px; }
+  .badge text { font-size: 13.5px; font-weight: 700; letter-spacing: 3.6px; fill: var(--on-dark); font-family: "Schibsted Grotesk", sans-serif; }
+  .badge .core { width: 56px; height: 56px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; }
+
+  /* ---------- LISTINGS (tabs) ---------- */
+  .listings { padding: 112px 64px 104px; }
+  .listings .top { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+  .listings h2 { font-size: 60px; }
+  .tabs { display: flex; border: 1px solid var(--ink); border-radius: var(--r); }
+  .tabs span { white-space: nowrap; min-height: 48px; padding: 0 20px; display: grid; place-items: center; font-size: 15px; font-weight: 700; }
+  .tabs span.on { background: var(--ink); color: var(--paper); }
+  .tabs span + span { border-left: 1px solid var(--ink); }
+  .lgrid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; margin-top: 48px; }
+  .feature { position: relative; height: 560px; background: url('../../stock/estate-agency/garden-house.jpg') 40% 50%/cover; border-radius: var(--r); color: var(--on-dark); }
+  .feature::before { content: ""; position: absolute; inset: 0; background: var(--shade); border-radius: var(--r); }
+  .feature .chip { position: absolute; left: 20px; top: 20px; background: var(--acc); color: var(--acc-ink); font-size: 13px; font-weight: 700; padding: 8px 12px; border-radius: var(--r); }
+  .feature .info { position: absolute; left: 28px; right: 28px; bottom: 26px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .feature .info > div:first-child { max-width: 360px; }
+  .feature .info small { font-size: 14px; font-weight: 600; color: var(--on-dark); }
+  .feature .info h3 { margin: 6px 0 0; font-size: 32px; letter-spacing: -0.02em; }
+  .feature .info p { margin: 8px 0 0; font-size: 15px; color: var(--on-dark-2); }
+  .feature .info .price { font-family: "Anton", sans-serif; font-size: 40px; text-align: right; }
+  .feature .info .btn { margin-top: 12px; }
+  .stack { display: grid; grid-template-rows: 1fr 1fr; gap: 24px; }
+  .row { display: grid; grid-template-columns: 180px 1fr; background: var(--white); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+  .row .ph { background-size: cover; background-position: center; }
+  .row .tx { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .row small { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc-deep); }
+  .row h3 { margin: 8px 0 0; font-size: 22px; letter-spacing: -0.02em; }
+  .row .specs { margin: 8px 0 0; font-size: 14px; color: var(--ink-3); }
+  .row .bottom { margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
+  .row .price { font-family: "Anton", sans-serif; font-size: 26px; }
+  .row .btn { min-height: 44px; font-size: 14px; padding: 0 14px; white-space: nowrap; }
+
+  /* ---------- PROCESS (horizontal timeline) ---------- */
+  .process { background: var(--paper-2); padding: 104px 0 108px; }
+  .process .top { display: grid; grid-template-columns: 1fr 380px; align-items: end; gap: 40px; }
+  .process .top p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-2); }
+  .tl { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 64px; }
+  .tl::before { content: ""; position: absolute; left: 0; right: 0; top: 23px; height: 1px; background: var(--ink); }
+  .tl div { position: relative; padding-right: 26px; }
+  .tl b { width: 46px; height: 46px; display: grid; place-items: center; background: var(--paper-2); border: 1px solid var(--ink); font-family: "Anton", sans-serif; font-weight: 400; font-size: 18px; border-radius: var(--r); position: relative; }
+  .tl div:first-child b { background: var(--acc); border-color: var(--acc); color: var(--acc-ink); }
+  .tl .when { display: block; margin-top: 26px; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acc-deep); }
+  .tl h3 { margin: 8px 0 0; font-size: 22px; letter-spacing: -0.02em; }
+  .tl p { margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-3); }
+
+  /* ---------- FEES (board 07: giant word behind glass cards) ---------- */
+  .fees { position: relative; background: var(--dark); color: var(--on-dark); padding: 104px 0 112px; overflow: hidden; }
+  .fees .giant { position: absolute; left: 0; right: 0; top: 300px; text-align: right; padding-right: 40px; font-family: "Anton", sans-serif; font-size: 360px; line-height: 1; color: var(--ghost); letter-spacing: 0.02em; }
+  .fees .glowb { position: absolute; width: 900px; height: 420px; left: -200px; top: 380px; background: var(--glow); }
+  .fees .label { color: var(--acc); }
+  .fees .top { position: relative; display: flex; justify-content: space-between; align-items: flex-end; }
+  .fees .top p { margin: 0; max-width: 360px; font-size: 16px; line-height: 1.5; color: var(--on-dark-2); }
+  .ftable { position: relative; margin-top: 56px; background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(18px); border-radius: var(--r); }
+  .frow { display: grid; grid-template-columns: 220px 170px 1fr 220px; gap: 24px; align-items: center; padding: 30px 32px; }
+  .frow + .frow { border-top: 1px solid var(--on-dark-line); }
+  .frow.feat { background: linear-gradient(90deg, var(--acc-soft), transparent 70%); box-shadow: inset 3px 0 0 var(--acc); }
+  .frow h3 { margin: 0; font-size: 22px; }
+  .frow .tag { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; padding: 6px 10px; background: var(--acc); color: var(--acc-ink); border-radius: var(--r); }
+  .frow .sm { display: block; margin-top: 8px; font-size: 14px; color: var(--on-dark-2); }
+  .frow .p { font-family: "Anton", sans-serif; font-size: 58px; line-height: 1; }
+  .frow .p small { font-family: "Schibsted Grotesk", sans-serif; font-size: 15px; color: var(--on-dark-2); margin-left: 6px; }
+  .frow ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; font-size: 15px; }
+  .frow li { display: flex; gap: 10px; align-items: center; }
+  .frow li svg { color: var(--acc); }
+  .frow .btn { justify-content: center; }
+  .fees .note { position: relative; margin: 20px 0 0; font-size: 14px; color: var(--on-dark-2); }
+
+  /* ---------- ABOUT (photo + facts) ---------- */
+  .about { padding: 112px 64px; display: grid; grid-template-columns: 520px 1fr; gap: 72px; align-items: center; }
+  .about .ph { height: 600px; background: url('../../stock/estate-agency/keys-door.jpg') 55% 50%/cover; border-radius: var(--r); position: relative; }
+  .about .ph span { position: absolute; left: 18px; bottom: 18px; background: var(--dark); color: var(--on-dark); font-size: 14px; font-weight: 600; padding: 10px 14px; border-radius: var(--r); }
+  .about p.lead { margin: 22px 0 0; font-size: 19px; line-height: 1.55; color: var(--ink-2); max-width: 560px; }
+  .facts { margin-top: 36px; border-top: 1px solid var(--ink); }
+  .facts div { display: grid; grid-template-columns: 170px 1fr; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .facts b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 38px; }
+  .facts span { font-size: 16px; color: var(--ink-2); }
+
+  /* ---------- REVIEWS ---------- */
+  .reviews { background: var(--white); padding: 104px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .reviews .top { display: flex; justify-content: space-between; align-items: flex-end; }
+  .score { text-align: right; }
+  .score b { font-family: "Anton", sans-serif; font-size: 64px; font-weight: 400; line-height: 1; }
+  .score span { display: block; font-size: 14px; color: var(--ink-3); margin-top: 6px; }
+  .rv { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 48px; border-top: 1px solid var(--ink); }
+  .rv div { padding: 30px 32px 6px 0; }
+  .rv div + div { padding-left: 32px; border-left: 1px solid var(--line); }
+  .rv .st { color: var(--acc-deep); letter-spacing: 3px; font-size: 16px; }
+  .rv q { display: block; margin-top: 14px; font-size: 19px; line-height: 1.5; quotes: none; }
+  .rv cite { display: block; margin-top: 18px; font-style: normal; font-size: 14px; color: var(--ink-3); }
+  .rv cite b { color: var(--ink); }
+
+  /* ---------- MAP + HOURS ---------- */
+  .visit { padding: 112px 64px; display: grid; grid-template-columns: 1fr 440px; gap: 56px; }
+  .map { position: relative; height: 480px; background: var(--paper-2); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+  .map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .pin { position: absolute; left: 47%; top: 44%; display: flex; flex-direction: column; align-items: center; }
+  .pin span { background: var(--dark); color: var(--on-dark); font-size: 14px; font-weight: 700; padding: 10px 14px; border-radius: var(--r); white-space: nowrap; }
+  .pin i { width: 18px; height: 18px; background: var(--acc); border: 3px solid var(--white); border-radius: 50%; margin-top: 8px; box-shadow: 0 0 0 8px var(--acc-soft); }
+  .map .area { position: absolute; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); }
+  .hours { margin-top: 30px; border-top: 1px solid var(--ink); }
+  .hours div { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .hours div span:last-child { font-weight: 600; }
+  .addr { margin: 22px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  .visit .btns { display: flex; gap: 12px; margin-top: 26px; }
+
+  /* ---------- CTA (split form) ---------- */
+  .cta { display: grid; grid-template-columns: 1fr 1fr; background: var(--dark); color: var(--on-dark); }
+  .cta .l { position: relative; padding: 96px 64px; background: var(--grad), var(--dark); }
+  .cta .l .label { color: var(--acc); }
+  .cta h2 { font-size: 74px; }
+  .cta h2 em { color: var(--acc); }
+  .cta .l p { margin: 22px 0 0; font-size: 18px; line-height: 1.5; color: var(--on-dark-2); max-width: 440px; }
+  .cta .l .wa { margin-top: 30px; }
+  .cta form { padding: 96px 64px; background: var(--dark-2); display: grid; gap: 16px; align-content: center; }
+  .cta form h3 { margin: 0 0 8px; font-size: 24px; }
+  .field { display: grid; gap: 8px; }
+  .field label { font-size: 14px; font-weight: 600; color: var(--on-dark-2); }
+  .field input { min-height: 54px; padding: 0 16px; border: 1px solid var(--on-dark-line); border-radius: var(--r); font: inherit; font-size: 16px; color: var(--on-dark); background: transparent; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .cta form .btn { justify-content: center; min-height: 58px; font-size: 17px; margin-top: 8px; }
+  .cta form small { font-size: 13px; color: var(--on-dark-2); }
+
+  footer { background: var(--dark); color: var(--on-dark-2); border-top: 1px solid var(--on-dark-line); padding: 44px 64px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; }
+  footer .logo { color: var(--on-dark); }
+  footer .links { display: flex; gap: 24px; }
+  footer b { color: var(--on-dark); }
+</style></head>
+<body>
+
+<header class="hero">
+  <nav>
+    <a class="logo" href="#"><b>k<i>.</i></b><span>Keyline<small>Properties</small></span></a>
+    <div class="links"><span class="on">Homes for sale</span><span>Homes to rent</span><span>Sell your home</span><span>Agent fees</span></div>
+    <a class="tel" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>021 674 2210</a>
+    <a class="btn acc" href="#">Book a valuation</a>
+  </nav>
+  <div class="left">
+    <div class="eyebrow"><i></i>Keyline Properties · Estate agency in Cape Town</div>
+    <p class="script">keys in hand,</p>
+    <h1>Estate agents <span>in Cape Town</span></h1>
+    <p class="sub">Homes for sale and to rent in Cape Town's Southern Suburbs. Free valuation in 48 hours, commission from 5% + VAT.</p>
+    <div class="ctas">
+      <a class="toggle" href="#">Book a free valuation <span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn ghost" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z"/></svg>WhatsApp us</a>
+    </div>
+    <div class="rating"><b>4.9</b><span class="st">★★★★★</span><span>312 Google reviews · 640 homes sold</span></div>
+    <div class="meta" aria-hidden="true">
+      <span class="count"><b>02</b> / 04</span>
+      <div class="arrows"><i><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></i><i><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div>
+      <div class="dots"><i></i><i class="on"></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="glow"></div>
+    <div class="main" role="img" aria-label="White modern house with a pool in Constantia"></div>
+    <div class="listing"><small>Just listed · Constantia</small><b>R6,950,000</b><p>4 bed · 3 bath · pool · 820 m² stand</p><a href="#">Book a viewing <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="progress"><span>01</span><i></i><span>07</span></div>
+    <div class="thumbs">
+      <div style="background-image:url('../../stock/estate-agency/living-airy.jpg')"><span>Lounge</span></div>
+      <div style="background-image:url('../../stock/estate-agency/kitchen-wood.jpg')"><span>Kitchen</span></div>
+      <div style="background-image:url('../../stock/estate-agency/pool-deck.jpg')"><span>Patio</span></div>
+    </div>
+  </div>
+  <div class="badge" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 144 144"><defs><path id="c" d="M72,72 m-54,0 a54,54 0 1,1 108,0 a54,54 0 1,1 -108,0"/></defs><text><textPath href="#c">FREE VALUATION · 48 HOURS · </textPath></text></svg>
+    <span class="core"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+  </div>
+</header>
+
+<section class="listings wrap" id="listings">
+  <div class="top">
+    <div><div class="label">Listings</div><h2>Homes for sale <em>in</em> Cape Town</h2></div>
+    <div class="tabs"><span class="on">For sale · 42</span><span>To rent · 18</span><span>Recently sold</span></div>
+  </div>
+  <div class="lgrid">
+    <div class="feature">
+      <span class="chip">New this week</span>
+      <div class="info">
+        <div><small>Bishopscourt · House</small><h3>Garden house with glass living wing</h3><p>5 bed · 4 bath · 1,240 m² stand · staff suite</p></div>
+        <div><div class="price">R8,450,000</div><a class="btn acc" href="#">Book a viewing</a></div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="row"><div class="ph" style="background-image:url('../../stock/estate-agency/living-modern.jpg')"></div>
+        <div class="tx"><small>Claremont · Apartment</small><h3>Two-bed flat near Cavendish</h3><p class="specs">2 bed · 2 bath · 98 m² · secure parking</p>
+          <div class="bottom"><span class="price">R3,295,000</span><a class="btn line" href="#">Book a viewing</a></div></div></div>
+      <div class="row"><div class="ph" style="background-image:url('../../stock/estate-agency/kitchen-sun.jpg')"></div>
+        <div class="tx"><small>Rondebosch · Townhouse</small><h3>Sunny townhouse, walk to UCT</h3><p class="specs">3 bed · 2 bath · 146 m² · small garden</p>
+          <div class="bottom"><span class="price">R4,150,000</span><a class="btn line" href="#">Book a viewing</a></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="selling">
+  <div class="wrap">
+    <div class="top">
+      <div><div class="label">Selling</div><h2>How we sell your home <em>in</em> 90 days</h2></div>
+      <p>One agent runs your sale, with a Friday update on viewings and offers.</p>
+    </div>
+    <div class="tl">
+      <div><b>01</b><span class="when">Within 48 hours</span><h3>Free valuation</h3><p>A walk-through and a written price based on recent sales on your street.</p></div>
+      <div><b>02</b><span class="when">Day 3</span><h3>Photos and floor plan</h3><p>Professional photos, drone shots and a measured plan, paid by us.</p></div>
+      <div><b>03</b><span class="when">Day 5</span><h3>Listed everywhere</h3><p>Live on the major portals and sent to 2,300 buyers on our list.</p></div>
+      <div><b>04</b><span class="when">Weeks 2–6</span><h3>Viewings and show days</h3><p>Private viewings with pre-approved buyers only. Saturday show days.</p></div>
+      <div><b>05</b><span class="when">About day 90</span><h3>Offer and transfer</h3><p>We negotiate the offer and work with the conveyancer until you're paid.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="fees" id="fees">
+  <div class="giant" aria-hidden="true">FEES</div>
+  <div class="glowb"></div>
+  <div class="wrap">
+    <div class="top">
+      <div><div class="label">Agent fees</div><h2>Estate agent fees <em>in</em> Cape Town</h2></div>
+      <p>Compare our three mandates. Every one starts with a free valuation in 48 hours.</p>
+    </div>
+    <div class="ftable">
+      <div class="frow"><div><h3>Open mandate</h3><span class="sm">Use other agents too</span></div><div><div class="p">7%<small>+ VAT</small></div><span class="sm">of the selling price</span></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Free valuation</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Listed on the portals</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Show days on request</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Monthly report</li></ul><a class="btn ghost" href="#">Book a valuation</a></div>
+      <div class="frow feat"><div><h3>Sole mandate</h3><span class="tag">Most chosen</span></div><div><div class="p">5%<small>+ VAT</small></div><span class="sm">of the selling price · 90 days</span></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Photos, drone and floor plan</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Sent to 2,300 buyers</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Weekly Friday report</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Saturday show days</li></ul><a class="btn acc" href="#">Book a free valuation</a></div>
+      <div class="frow"><div><h3>Rental management</h3><span class="sm">For landlords</span></div><div><div class="p">10%<small>+ VAT</small></div><span class="sm">of the monthly rent</span></div><ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Tenant checks and lease</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Rent paid by the 3rd</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Inspections twice a year</li><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Deposit held in trust</li></ul><a class="btn ghost" href="#">Let your home</a></div>
+    </div>
+    <p class="note">No listing fee, no marketing fee. Commission is paid on transfer or when a lease is signed.</p>
+  </div>
+</section>
+
+<section class="about wrap" id="about">
+  <div class="ph" role="img" aria-label="Agent holding house keys at a front door"><span>PPRA-registered agents</span></div>
+  <div>
+    <div class="label">About Keyline</div>
+    <h2>Southern Suburbs agents <em>since</em> 2009</h2>
+    <p class="lead">Six agents who live in the suburbs they sell, and take fewer listings.</p>
+    <div class="facts">
+      <div><b>640</b><span>homes sold in Claremont, Rondebosch, Newlands and Constantia</span></div>
+      <div><b>41 days</b><span>average time from listing to accepted offer in 2026</span></div>
+      <div><b>97%</b><span>of the asking price achieved, on average</span></div>
+      <div><b>48 h</b><span>from your call to a written valuation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="top">
+      <div><div class="label">Reviews</div><h2>Sellers <em>on</em> Keyline</h2></div>
+      <div class="score"><b>4.9 / 5</b><span>312 Google reviews</span></div>
+    </div>
+    <div class="rv">
+      <div><span class="st">★★★★★</span><q>Sold in 26 days, R80,000 over the valuation. The Friday reports meant I never had to chase anyone.</q><cite><b>Nadia K.</b> · sold in Rondebosch</cite></div>
+      <div><span class="st">★★★★★</span><q>They told us honestly what the flat was worth, not what we wanted to hear. It sold at that price.</q><cite><b>Pieter &amp; Lize</b> · sold in Claremont</cite></div>
+      <div><span class="st">★★★★★</span><q>Our tenants are checked, the rent lands on the 3rd, and I get photos after every inspection.</q><cite><b>Sipho M.</b> · rental client, Newlands</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit wrap" id="visit">
+  <div class="map" role="img" aria-label="Map showing the Keyline office in Claremont">
+    <svg viewBox="0 0 700 480" preserveAspectRatio="none" aria-hidden="true">
+      <g style="stroke:var(--line)" stroke-width="2" fill="none">
+        <path d="M0 120 L700 90"/><path d="M0 300 L700 330"/><path d="M0 420 L700 400"/><path d="M160 0 L200 480"/><path d="M420 0 L380 480"/><path d="M580 0 L620 480"/>
+        <path d="M0 210 Q 260 180 380 230 T 700 220"/>
+      </g>
+      <path d="M40 0 Q 120 220 60 480" style="stroke:var(--acc);stroke-opacity:0.45" stroke-width="10" fill="none"/>
+    </svg>
+    <span class="area" style="left:60px;top:150px">Newlands</span>
+    <span class="area" style="left:470px;top:120px">Rondebosch</span>
+    <span class="area" style="left:440px;top:370px">Kenilworth</span>
+    <span class="area" style="left:220px;top:380px">Wynberg</span>
+    <div class="pin"><span>Keyline · Claremont</span><i></i></div>
+  </div>
+  <div>
+    <div class="label">Visit us</div>
+    <h2>Our Claremont <em>office</em></h2>
+    <p class="addr">14 Vineyard Road, Claremont, Cape Town 7708<br>Free parking behind the building</p>
+    <div class="hours">
+      <div><span>Monday to Friday</span><span>08:00 – 17:30</span></div>
+      <div><span>Saturday (show days)</span><span>09:00 – 15:00</span></div>
+      <div><span>Sunday</span><span>Viewings by appointment</span></div>
+    </div>
+    <div class="btns"><a class="btn ink" href="#">Get directions</a><a class="btn line" href="#">Call 021 674 2210</a></div>
+  </div>
+</section>
+
+<section class="cta" id="valuation">
+  <div class="l">
+    <div class="label">Free valuation</div>
+    <h2>What is your home <em>worth</em> today?</h2>
+    <p>An agent visits within 48 hours and sends you a written price.</p>
+    <a class="btn ghost wa" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 .8a4 4 0 0 1-1.7-1.7l.8-1-1-2z"/></svg>WhatsApp 072 418 3390</a>
+  </div>
+  <form aria-label="Book your free valuation">
+    <h3>Book your free valuation</h3>
+    <div class="field"><label for="f1">Property address</label><input id="f1" value="e.g. 8 Oak Avenue, Rondebosch"></div>
+    <div class="two"><div class="field"><label for="f2">Bedrooms</label><input id="f2" value="3"></div><div class="field"><label for="f3">Selling or letting?</label><input id="f3" value="Selling"></div></div>
+    <div class="field"><label for="f4">Mobile number</label><input id="f4" value="082 000 0000"></div>
+    <button class="btn acc" type="button" style="border:0;font:inherit;font-weight:700;font-size:17px">Book my free valuation</button>
+    <small>We reply within one working hour. No obligation to list.</small>
+  </form>
+</section>
+
+<footer>
+  <a class="logo" href="#"><b>k<i>.</i></b><span>Keyline<small>Properties</small></span></a>
+  <div class="links"><span>Homes for sale</span><span>Homes to rent</span><span>Sell your home</span><span>Agent fees</span></div>
+  <span>© 2026 Keyline Properties · <b>Concept by CAAS Studios</b></span>
+</footer>
+</body></html>

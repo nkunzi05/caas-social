@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Keyline Properties concept slide</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .post { padding: 56px 48px 48px; }
+  .m { --ink: #1B1411; --ink-2: #4A3C35; --ink-3: #6E5D54; --paper: #F7EEE8; --line: #DCCABD;
+       --acc: #E2603A; --acc-ink: #1B0C06; --acc-deep: #B23E1C; --dark: #18120F; --on-dark: #F7EEE8; --on-dark-2: #CDBDB2; --on-dark-line: rgba(247,238,232,0.4);
+       --shade: linear-gradient(180deg, rgba(24,18,15,0.9) 0%, rgba(24,18,15,0.45) 45%, rgba(24,18,15,0.94) 100%);
+       color: var(--ink); }
+  .head { width: 100%; display: flex; justify-content: space-between; align-items: baseline; padding: 0 16px; }
+  .head .eyebrow { letter-spacing: 0.2em; color: var(--ink-2); }
+  .page { width: 984px; height: 1120px; margin-top: 28px; border-radius: 6px; background: var(--paper); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { width: 984px; height: 646px; flex-shrink: 0; overflow: hidden; position: relative; }
+  .shot iframe { width: 1280px; height: 840px; border: 0; transform: scale(0.76875); transform-origin: 0 0; pointer-events: none; }
+  svg.i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .lower { flex-grow: 1; display: grid; grid-template-columns: 318px 1fr 1fr; gap: 16px; padding: 28px 28px 28px 50px; }
+  .about { display: flex; flex-direction: column; }
+  .lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc-deep); display: flex; align-items: center; gap: 10px; }
+  .lab::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+  .about h3 { margin: 14px 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 46px; line-height: 0.98; }
+  .about h3 em { font-family: "Instrument Serif", serif; text-transform: none; color: var(--acc-deep); font-size: 1.08em; }
+  .about p { margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 18px; border-radius: 3px; font-size: 15px; font-weight: 700; text-decoration: none; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .facts { display: flex; gap: 0; margin-top: 20px; border-top: 1px solid var(--ink); }
+  .facts div { flex: 1; padding-top: 12px; }
+  .facts div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+  .facts b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 34px; line-height: 1; }
+  .facts span { font-size: 13px; color: var(--ink-3); }
+  .about .btn { margin-top: auto; align-self: flex-start; }
+  .tile { position: relative; border-radius: 3px; overflow: hidden; color: var(--on-dark); background-size: cover; background-position: center; }
+  .tile::before { content: ""; position: absolute; inset: 0; background: var(--shade); }
+  .tile .tt { position: absolute; left: 20px; right: 20px; top: 20px; }
+  .tile small { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc); }
+  .tile h4 { margin: 8px 0 0; font-size: 30px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+  .tile .bt { position: absolute; left: 20px; right: 20px; bottom: 20px; }
+  .tile .bt p { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: var(--on-dark-2); }
+  .tile .btn { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); font-size: 14px; min-height: 44px; padding: 0 14px; }
+</style></head>
+<body><div class="post pal-sand">
+  <div class="head"><span class="eyebrow">Concept 07 &mdash; Estate agency website</span><span class="eyebrow">Keyline Properties</span></div>
+  <div class="page m shadow">
+    <div class="shot"><iframe src="site.html" scrolling="no" title="Keyline Properties homepage hero"></iframe></div>
+    <div class="lower">
+      <div class="about">
+        <div class="lab">Sell your home</div>
+        <h3>Sold in 41 days, <em>on average</em></h3>
+        <p>One local agent from valuation to transfer, with an update every Friday.</p>
+        <div class="facts"><div><b>97%</b><span>of asking price</span></div><div><b>640</b><span>homes sold</span></div></div>
+        <a class="btn acc" href="#">Book a free valuation <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/estate-agency/garden-house.jpg'); background-position: 30% 50%">
+        <div class="tt"><small>For sale · 42</small><h4>Homes for sale</h4></div>
+        <div class="bt"><p>Claremont, Rondebosch, Newlands and Constantia, from R2.1m.</p><a class="btn" href="#">See homes for sale <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/estate-agency/living-airy.jpg'); background-position: 50% 50%">
+        <div class="tt"><small>To rent · 18</small><h4>Homes to rent</h4></div>
+        <div class="bt"><p>Checked tenants, rent paid by the 3rd. From R14,500 / month.</p><a class="btn" href="#">See rentals <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept site &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>
