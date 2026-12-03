@@ -581,7 +581,9 @@
       "seo_h1": "Estate agents in Cape Town",
       "stock": "estate-agency",
       "type": "reel",
-      "hook": "Would you sell your home with this agent?"
+      "hook": "Would you sell your home with this agent?",
+      "metricool_id": 452227056,
+      "scheduled": "2026-12-03T11:27:00+02:00"
     }
   ],
   "queue": [
