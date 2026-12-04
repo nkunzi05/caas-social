@@ -584,16 +584,39 @@
       "hook": "Would you sell your home with this agent?",
       "metricool_id": 452227056,
       "scheduled": "2026-12-03T11:27:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "before-after",
       "slug": "guest-house",
       "brand": "Stillwater Lodge",
       "industry": "guest house & B&B",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-04-before-after-guest-house",
+      "palette": "forest",
+      "accent": "#3CC4B2",
+      "dark": "#0A1D1E",
+      "ui_ref": "03+01+06",
+      "ui_sections": {
+        "pricing": "08"
+      },
+      "layout": "inset-card",
+      "sections": [
+        "trust-strip",
+        "room-cards",
+        "gallery-masonry",
+        "founder-quote",
+        "faq-list",
+        "booking-form"
+      ],
+      "font": "serif",
+      "shape": "soft",
+      "mode": "light",
+      "music": "chill",
+      "seo_h1": "Guest house in Franschhoek",
+      "stock": "guesthouse"
+    }
+  ],
+  "queue": [
     {
       "format": "ab",
       "slug": "car-rental",

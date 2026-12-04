@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Stillwater Lodge before and after</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .q { font-size: 66px; }
+  .pair { display: flex; gap: 36px; margin-top: 52px; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .phone { width: 452px; height: 880px; border-radius: 48px; background: #0E1220; padding: 12px; }
+  .screen { width: 100%; height: 100%; border-radius: 37px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+  .tag { color: var(--frame-ink); font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 12px; }
+  .tag .dot { width: 14px; height: 14px; border-radius: 50%; }
+
+  /* BEFORE: an average guest-house template site, plausible but forgettable */
+  .old { background: #fff; font-family: Georgia, "Times New Roman", serif; color: #333; }
+  .old .top { display: flex; justify-content: space-between; align-items: center; padding: 40px 20px 14px; border-bottom: 1px solid #ddd; }
+  .old .logo { font-size: 18px; font-weight: bold; color: #6b4f2a; line-height: 1.15; }
+  .old .logo small { display: block; font-size: 13px; font-weight: normal; color: #666; font-style: italic; }
+  .old .burger { width: 26px; display: flex; flex-direction: column; gap: 5px; }
+  .old .burger i { height: 3px; background: #666; display: block; }
+  .old .hero { height: 220px; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .old .hero .bgp { position: absolute; inset: 0; background-size: cover; background-position: 50% 50%; filter: saturate(0.55) brightness(0.6); }
+  .old .hero h3 { position: relative; color: #fff; font-size: 22px; font-weight: normal; margin: 0; padding: 0 28px; line-height: 1.3; font-style: italic; }
+  .old .body { padding: 18px 20px 0; font-size: 15px; line-height: 1.5; color: #555; font-family: Arial, Helvetica, sans-serif; }
+  .old .body h4 { font-size: 18px; color: #6b4f2a; margin: 0 0 8px; text-align: center; font-family: Georgia, serif; }
+  .old .body p { margin: 0 0 14px; }
+  .old .svc { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; font-size: 14px; }
+  .old .svc div { background: #f3f0ea; padding: 10px; text-align: center; }
+  .old .svc b { display: block; color: #333; }
+  .old .contact { margin: 16px 20px 0; font-size: 13px; color: #6b6b6b; text-align: center; line-height: 1.5; font-family: Arial, sans-serif; }
+  .old .contact a { color: #6b4f2a; text-decoration: underline; }
+  .old .more { margin: 14px auto 0; font-size: 13px; color: #fff; background: #75644d; padding: 8px 18px; border-radius: 3px; font-family: Arial, sans-serif; }
+  .old .foot { margin-top: auto; background: #4a3c2c; color: #d8cfc2; font-size: 12px; text-align: center; padding: 16px 12px 34px; line-height: 1.6; font-family: Arial, sans-serif; }
+
+  /* AFTER: the CAAS redesign (inset-card, serif, soft; mobile) */
+  .new { --p: #F4F1EA; --d: #0A1D1E; --d3: #1B3637; --i: #F2F5F1; --i2: #B9C9C5; --ln: rgba(242,245,241,0.22); --acc: #3CC4B2; --acc-ink: #06201C; --ink: #14201F; --ink3: #5C6866;
+         background: var(--p); color: var(--i); padding: 0 12px 16px; font-family: "Schibsted Grotesk", sans-serif; }
+  .new .card { margin-top: 34px; flex: 1; border-radius: 22px; background: var(--d); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 0 20px 20px; }
+  .new .nav { margin-top: 12px; height: 54px; border-radius: 999px; background: rgba(10,29,30,0.62); border: 1px solid var(--ln); display: flex; justify-content: space-between; align-items: center; padding: 0 5px 0 12px; position: relative; z-index: 3; margin-left: -8px; margin-right: -8px; backdrop-filter: blur(10px); }
+  .new .logo { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 700; }
+  .new .logo b { width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid var(--ln); display: grid; place-items: center; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 19px; position: relative; }
+  .new .logo b::after { content: ""; position: absolute; right: 0; bottom: 2px; width: 6px; height: 6px; border-radius: 50%; background: var(--acc); }
+  .new .menu { width: 44px; height: 44px; border-radius: 50%; background: var(--d3); display: flex; align-items: center; justify-content: center; }
+  .new .stage { position: relative; height: 330px; margin: -40px -20px 0; }
+  .new .glow { position: absolute; inset: -40px -60px -20px; background: radial-gradient(closest-side, rgba(60,196,178,0.5), rgba(60,196,178,0) 100%); }
+  .new .big { position: absolute; width: 290px; height: 290px; border-radius: 50%; right: 18px; top: 58px; background: var(--acc); }
+  .new .small { position: absolute; width: 120px; height: 120px; border-radius: 50%; left: -40px; top: 230px; background: var(--d3); }
+  .new .subj { position: absolute; width: 250px; height: 300px; right: 38px; top: 40px; border-radius: 125px 125px 16px 16px; background-size: cover; background-position: 50% 62%;
+               -webkit-mask-image: linear-gradient(180deg, #000 68%, transparent 100%); }
+  .new .chip { position: absolute; left: 22px; top: 160px; z-index: 2; background: rgba(10,29,30,0.7); border: 1px solid var(--ln); border-radius: 14px; padding: 9px 12px; font-size: 13px; color: var(--i2); backdrop-filter: blur(10px); line-height: 1.3; }
+  .new .chip b { display: block; color: var(--i); font-size: 15px; }
+  .new .chip em { font-style: normal; color: var(--acc); font-weight: 700; }
+  .new .accw { font-family: "Instrument Serif", serif; font-style: italic; font-size: 28px; line-height: 1; color: var(--acc); margin-top: 26px; position: relative; }
+  .new h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 50px; line-height: 0.96; margin: 6px 0 0; letter-spacing: -0.01em; position: relative; }
+  .new p { margin: 12px 0 0; font-size: 15px; line-height: 1.42; color: var(--i2); position: relative; }
+  .new .prog { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; color: var(--i); margin-top: 14px; letter-spacing: 0.06em; }
+  .new .prog i { width: 70px; height: 2px; background: var(--ln); position: relative; }
+  .new .prog i::before { content: ""; position: absolute; left: 0; top: 0; width: 24px; height: 2px; background: var(--acc); }
+  .new .prog span { color: var(--i2); }
+  .new .cta { display: flex; gap: 10px; margin-top: auto; }
+  .new .toggle { flex: 1; height: 60px; border-radius: 999px; background: var(--i); color: var(--ink); display: flex; align-items: center; justify-content: space-between; padding: 5px 5px 5px 20px; font-size: 17px; font-weight: 700; }
+  .new .knob { width: 50px; height: 50px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: flex; align-items: center; justify-content: center; }
+  .new .wa { width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; }
+  .new .wa svg { width: 28px; height: 28px; fill: #0B1F12; }
+  .new .strip { display: flex; gap: 8px; margin-top: 12px; color: var(--ink); }
+  .new .strip div { flex: 1; background: #fff; border: 1px solid #D9D3C6; border-radius: 14px; padding: 9px 12px; font-size: 13px; color: var(--ink3); }
+  .new .strip b { display: block; font-size: 17px; color: var(--ink); }
+  svg.a { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+</style></head>
+<body><div class="post pal-forest">
+  <div class="eyebrow">Same guest house</div>
+  <h1 class="q">Which one would you book?</h1>
+  <div class="pair">
+    <div class="col">
+      <div class="phone shadow"><div class="screen old">
+        <div class="top"><div class="logo">Stillwater Lodge<small>Guest House &amp; B&amp;B</small></div><div class="burger"><i></i><i></i><i></i></div></div>
+        <div class="hero"><div class="bgp" style="background-image: url('../../stock/guesthouse/pool-hero.jpg')"></div><h3>Welcome to Stillwater Lodge Guest House</h3></div>
+        <div class="body">
+          <h4>About Us</h4>
+          <p>Stillwater Lodge is a family-run guest house in the Western Cape. We offer comfortable accommodation in a peaceful setting and look forward to welcoming you.</p>
+          <div class="svc">
+            <div><b>Standard Room</b>Rates on request</div>
+            <div><b>Luxury Room</b>Rates on request</div>
+            <div><b>Family Unit</b>Rates on request</div>
+            <div><b>Breakfast</b>Available</div>
+          </div>
+        </div>
+        <div class="contact">For bookings and availability please <a>contact us</a><br>Reception 8am&ndash;5pm</div>
+        <div class="more">Read More</div>
+        <div class="foot">Home | Rooms | Gallery | Rates | Contact<br>&copy; 2018 Stillwater Lodge Guest House</div>
+      </div></div>
+      <div class="tag"><span class="dot" style="background: #8DA196"></span>Before</div>
+    </div>
+    <div class="col">
+      <div class="phone shadow"><div class="screen new">
+        <div class="card">
+          <div class="nav"><div class="logo"><b>s</b>Stillwater Lodge</div><div class="menu"><svg class="a" viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"/></svg></div></div>
+          <div class="stage">
+            <div class="glow"></div><div class="big"></div><div class="small"></div>
+            <div class="subj photo" style="background-image: url('../../stock/guesthouse/pool-trees.jpg')"></div>
+            <div class="chip">Tonight · 1 left<b>Pool Suite</b><em>R2,450 / night</em></div>
+          </div>
+          <div class="accw">Slow mornings, cold pool,</div>
+          <h2>Guest house in Franschhoek.</h2>
+          <p>Six garden rooms with breakfast, from R1,850 / night.</p>
+          <div class="prog">01 <i></i><span>03</span></div>
+          <div class="cta" style="margin-top: 16px">
+            <div class="toggle">Check your dates<span class="knob"><svg class="a" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+            <div class="wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></div>
+          </div>
+        </div>
+        <div class="strip">
+          <div><b>9.6</b>guest score</div>
+          <div><b>10% less</b>booking direct</div>
+        </div>
+      </div></div>
+      <div class="tag"><span class="dot" style="background: #3CC4B2; box-shadow: 0 0 0 4px rgba(60,196,178,0.35)"></span>After &middot; by CAAS</div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept redesign &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>
