@@ -613,7 +613,11 @@
       "mode": "light",
       "music": "chill",
       "seo_h1": "Guest house in Franschhoek",
-      "stock": "guesthouse"
+      "stock": "guesthouse",
+      "type": "reel",
+      "hook": "Which guest house would you book?",
+      "metricool_id": 453717089,
+      "scheduled": "2026-12-04T10:30:00+02:00"
     }
   ],
   "queue": [
