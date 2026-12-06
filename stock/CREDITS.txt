@@ -163,3 +163,10 @@ safari-lodge/giraffe.jpg | https://images.unsplash.com/photo-1520124442480-b5c60
 safari-lodge/cutout-lion.jpg | https://images.unsplash.com/photo-1726340051943-b9bd0bdba776 | https://unsplash.com/photos/a-close-up-of-a-lions-face-on-a-black-background-7YjA2O7P72M
 safari-lodge/boma-dinner.jpg | https://images.unsplash.com/photo-1795659432292-bf6a932c9173 | https://unsplash.com/photos/people-eating-camp-dinner-at-night-G64UDcAPPPg
 safari-lodge/fire-pit.jpg | https://images.unsplash.com/photo-1794405567179-aab355bc7c12 | https://unsplash.com/photos/vegetables-and-meat-over-fire-pit-wXMb1VdlWKw
+car-rental/coast-hero.jpg | https://images.unsplash.com/photo-1792708167296-31f954974022 | https://unsplash.com/photos/car-driving-on-coastal-road-nqlSF5rHHF0
+car-rental/ocean-road.jpg | https://images.unsplash.com/photo-1723375383253-7171af1d398f | https://unsplash.com/photos/a-car-driving-down-a-road-next-to-the-ocean-p9uN_1sNyTM
+car-rental/dusk-bay.jpg | https://images.unsplash.com/photo-1708794761248-f94815a40320 | https://unsplash.com/photos/a-car-driving-on-a-road-next-to-the-ocean-TAljtVhOZZ0
+car-rental/friends-trip.jpg | https://images.unsplash.com/photo-1657222214001-2819cece6490 | https://unsplash.com/photos/people-in-a-car-Y5F1JAbo6IU
+car-rental/coast-highway.jpg | https://images.unsplash.com/photo-1776142519474-9edba6839e5c | https://unsplash.com/photos/cars-drive-along-a-coastal-highway-next-to-the-ocean-HV9ZxC241cc
+car-rental/key-handover.jpg | https://images.unsplash.com/photo-1761014586544-53fe5e1f1e25 | https://unsplash.com/photos/hands-exchanging-a-car-key-against-a-light-background-iDSsOlqFa8w
+car-rental/key-hand.jpg | https://images.unsplash.com/photo-1653565217811-85b41bcd1edb | https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0
