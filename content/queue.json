@@ -682,7 +682,11 @@
       },
       "music": "lofi",
       "seo_h1": "Flower delivery in Cape Town",
-      "stock": "florist"
+      "stock": "florist",
+      "type": "reel",
+      "hook": "Would you order flowers from this site?",
+      "metricool_id": 459402551,
+      "scheduled": "2026-12-08T16:41:00+02:00"
     }
   ],
   "queue": [
