@@ -653,16 +653,39 @@
       "hook": "Which car hire card gets more bookings?",
       "metricool_id": 456153329,
       "scheduled": "2026-12-06T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "landing",
       "slug": "florist",
       "brand": "Petal & Stem",
       "industry": "florist",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-08-landing-florist",
+      "layout": "editorial-split",
+      "sections": [
+        "numbered-rows",
+        "photo-facts",
+        "one-big-testimonial",
+        "menu-price-list",
+        "gallery-coverflow",
+        "split-form"
+      ],
+      "font": "serif",
+      "shape": "soft",
+      "mode": "light",
+      "palette": "blush",
+      "accent": "#A3245A",
+      "dark": "#170B10",
+      "ui_ref": "03+01+06",
+      "ui_sections": {
+        "gallery": "10"
+      },
+      "music": "lofi",
+      "seo_h1": "Flower delivery in Cape Town",
+      "stock": "florist"
+    }
+  ],
+  "queue": [
     {
       "format": "landing",
       "slug": "roofing",

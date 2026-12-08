@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Petal &amp; Stem concept slide</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .post { padding: 56px 48px 48px; }
+  .m { --ink: #2A1614; --ink-2: #5E4743; --ink-3: #6F5752; --paper: #FBF5F2; --line: #E3D0CB;
+       --acc: #A3245A; --acc-ink: #FFF6F8; --acc-2: #F08CB4; --dark: #170B10; --on-dark: #F7ECEF; --on-dark-2: #E2D0D5; --on-dark-line: rgba(247,236,239,0.45);
+       --shade: linear-gradient(180deg, rgba(23,11,16,0.86) 0%, rgba(23,11,16,0.3) 42%, rgba(23,11,16,0.94) 100%);
+       color: var(--ink); }
+  .head { width: 100%; display: flex; justify-content: space-between; align-items: baseline; padding: 0 16px; }
+  .head .eyebrow { letter-spacing: 0.2em; color: var(--ink-2); }
+  .page { width: 984px; height: 1120px; margin-top: 28px; border-radius: 14px; background: var(--paper); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { width: 984px; height: 630px; flex-shrink: 0; overflow: hidden; position: relative; }
+  .shot iframe { width: 1280px; height: 820px; border: 0; transform: scale(0.76875); transform-origin: 0 0; pointer-events: none; }
+  svg.i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .lower { flex-grow: 1; display: grid; grid-template-columns: 330px 1fr 1fr; gap: 16px; padding: 28px 28px 28px 50px; border-top: 1px solid var(--line); }
+  .about { display: flex; flex-direction: column; }
+  .lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc); display: flex; align-items: center; gap: 10px; }
+  .lab::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+  .about h3 { margin: 14px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 50px; line-height: 0.98; letter-spacing: -0.01em; }
+  .about h3 em { color: var(--acc); }
+  .about p { margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-size: 15px; font-weight: 700; text-decoration: none; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .facts { display: flex; margin-top: 20px; border-top: 1px solid var(--ink); }
+  .facts div { flex: 1; padding-top: 12px; }
+  .facts div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+  .facts b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 38px; line-height: 1; }
+  .facts span { font-size: 13px; color: var(--ink-3); }
+  .about .btn { margin-top: auto; align-self: flex-start; }
+  .tile { position: relative; border-radius: 12px; overflow: hidden; color: var(--on-dark); background-size: cover; background-position: center; }
+  .tile::before { content: ""; position: absolute; inset: 0; background: var(--shade); }
+  .tile .tt { position: absolute; left: 20px; right: 20px; top: 20px; }
+  .tile small { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc-2); }
+  .tile h4 { margin: 8px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 36px; line-height: 1.05; }
+  .tile .bt { position: absolute; left: 20px; right: 20px; bottom: 20px; }
+  .tile .bt p { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: var(--on-dark-2); }
+  .tile .btn { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); font-size: 14px; min-height: 44px; padding: 0 16px; }
+</style></head>
+<body><div class="post pal-blush">
+  <div class="head"><span class="eyebrow">Concept 08 &mdash; Florist website</span><span class="eyebrow">Petal &amp; Stem</span></div>
+  <div class="page m shadow">
+    <div class="shot"><iframe src="site.html" scrolling="no" title="Petal &amp; Stem homepage hero"></iframe></div>
+    <div class="lower">
+      <div class="about">
+        <div class="lab">Same-day delivery</div>
+        <h3>Delivered <em>today</em></h3>
+        <p>Order by 1pm. Bought at the flower market at 5am, tied the same morning.</p>
+        <div class="facts"><div><b>R450</b><span>bouquets from</span></div><div><b>R95</b><span>delivery from</span></div></div>
+        <a class="btn acc" href="#">Order a bouquet <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/florist/peony-bucket.jpg'); background-position: 60% 50%">
+        <div class="tt"><small>Bouquets · 4 styles</small><h4>A dozen roses</h4></div>
+        <div class="bt"><p>Long-stem roses in red, blush or white. From R690.</p><a class="btn" href="#">Order roses <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/florist/white-bouquet.jpg'); background-position: 50% 60%">
+        <div class="tt"><small>Weddings</small><h4>Bridal flowers</h4></div>
+        <div class="bt"><p>Bridal bouquets from R1,850. 4 weddings a month.</p><a class="btn" href="#">Book a consultation <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept site &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>
