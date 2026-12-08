@@ -170,3 +170,11 @@ car-rental/friends-trip.jpg | https://images.unsplash.com/photo-1657222214001-28
 car-rental/coast-highway.jpg | https://images.unsplash.com/photo-1776142519474-9edba6839e5c | https://unsplash.com/photos/cars-drive-along-a-coastal-highway-next-to-the-ocean-HV9ZxC241cc
 car-rental/key-handover.jpg | https://images.unsplash.com/photo-1761014586544-53fe5e1f1e25 | https://unsplash.com/photos/hands-exchanging-a-car-key-against-a-light-background-iDSsOlqFa8w
 car-rental/key-hand.jpg | https://images.unsplash.com/photo-1653565217811-85b41bcd1edb | https://unsplash.com/photos/a-person-holding-a-car-key-in-their-hand-RL5ThSy5LR0
+florist/hand-bouquet.jpg | https://images.unsplash.com/photo-1780892057871-a58ab617718f | https://unsplash.com/photos/a-hand-holds-a-vibrant-bouquet-of-colorful-flowers-doqf_X6QkXU
+florist/arranging.jpg | https://images.unsplash.com/photo-1709294728779-6be509d45255 | https://unsplash.com/photos/a-woman-arranging-flowers-in-a-flower-shop-3DyfEiITFz4
+florist/shopfront.jpg | https://images.unsplash.com/photo-1777138203981-8513ee875cd4 | https://unsplash.com/photos/colorful-flowers-displayed-outside-a-charming-shop-entrance-PMqwvyNjvOA
+florist/pink-bucket.jpg | https://images.unsplash.com/photo-1589244159943-460088ed5c92 | https://unsplash.com/photos/pink-flowers-in-gray-steel-bucket-D4Blldtly00
+florist/shop-interior.jpg | https://images.unsplash.com/photo-1639696194673-67b86204b885 | https://unsplash.com/photos/a-flower-shop-filled-with-lots-of-different-types-of-flowers-dz1JMcL5qNA
+florist/dark-vase.jpg | https://images.unsplash.com/photo-1608656218680-e8be81ce71d7 | https://unsplash.com/photos/white-and-purple-flowers-in-black-vase-PTLBXS2zM0o
+florist/white-bouquet.jpg | https://images.unsplash.com/photo-1718568698986-eb9045432622 | https://unsplash.com/photos/a-woman-holding-a-bouquet-of-white-flowers-j9FK_ATSe2I
+florist/peony-bucket.jpg | https://images.unsplash.com/photo-1589243853654-393fcf7c870b | https://unsplash.com/photos/pink-roses-and-peony-buds-in-a-rustic-metal-bucket-AiTE9NFQZ3I
