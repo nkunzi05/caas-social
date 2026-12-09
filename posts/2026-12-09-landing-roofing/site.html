@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Roof Repairs in Cape Town | Summit Roofing</title>
+<meta name="description" content="Summit Roofing repairs roof leaks and waterproofs flat roofs in Cape Town. Free roof inspection in 48 hours, torch-on from R185/m². Book a free inspection.">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+:root {
+  --ink: #10161F; --ink-2: #3B4452; --ink-3: #555E6B; --paper: #F1F5E3; --paper-2: #E4EBCB; --card: #FBFCF6; --line: #CDD5B4;
+  --acc: #C6F432; --acc-ink: #10161F; --acc-text: #3F5E00; --acc-2: #3D63FF; --acc-3: #8A5BFF;
+  --dark: #0B1220; --dark-2: #152036; --dark-3: #1C2A46;
+  --on-dark: #F2F6EA; --on-dark-2: #B8C2D3; --on-dark-line: rgba(242,246,234,0.2);
+  --glass: rgba(11,18,32,0.72); --glass-light: rgba(242,246,234,0.1); --glow: rgba(61,99,255,0.55); --glow-acc: rgba(198,244,50,0.35);
+  --scrim: linear-gradient(180deg, rgba(11,18,32,0.62) 0%, rgba(11,18,32,0.18) 32%, rgba(11,18,32,0.3) 50%, rgba(11,18,32,0.94) 100%);
+  --stage: radial-gradient(90% 80% at 78% 40%, #3D63FF 0%, #2B2F8F 38%, #0B1220 78%);
+  --r: 28px; --r-sm: 20px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: 1280px; overflow-x: hidden; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", sans-serif; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; border: 0; cursor: pointer; }
+svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.wrap { padding: 0 56px; }
+.disp { font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; letter-spacing: 0.005em; }
+.it { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; }
+.lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc-text); display: inline-flex; align-items: center; gap: 10px; }
+.lab::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 0 3px var(--paper-2); }
+h2 { margin: 16px 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 68px; line-height: 0.98; letter-spacing: 0.005em; }
+h2 .it { color: var(--acc-text); font-size: 1.02em; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; font-size: 16px; font-weight: 700; }
+.btn.acc { background: var(--acc); color: var(--acc-ink); }
+.btn.dark { background: var(--dark); color: var(--on-dark); }
+.btn.line { border: 1.5px solid var(--ink); color: var(--ink); }
+.btn.line-d { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); }
+
+/* ---------- NAV: floating glass pill (board 01) ---------- */
+.nav { position: absolute; top: 22px; left: 56px; right: 56px; height: 68px; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 10px 0 24px; border-radius: 999px; background: var(--dark); color: var(--on-dark); box-shadow: 0 14px 40px var(--glow); }
+.logo { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; }
+.logo .mk { width: 36px; height: 36px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; font-family: "Anton", sans-serif; font-size: 19px; position: relative; }
+.logo .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--acc); display: inline-block; margin-left: -6px; align-self: flex-end; margin-bottom: 13px; }
+.nav ul { list-style: none; display: flex; gap: 26px; white-space: nowrap; margin: 0; padding: 0; font-size: 15px; font-weight: 600; }
+.nav li a { display: inline-flex; min-height: 44px; align-items: center; position: relative; color: var(--on-dark-2); }
+.nav li.on a { color: var(--on-dark); }
+.nav li.on a::after { content: ""; position: absolute; left: 0; bottom: 5px; width: 20px; height: 3px; border-radius: 3px; background: var(--acc); }
+.nav .r { white-space: nowrap; display: flex; align-items: center; gap: 8px; }
+.nav .tel { font-size: 15px; font-weight: 700; padding: 0 14px; min-height: 48px; display: inline-flex; align-items: center; gap: 8px; color: var(--on-dark); }
+.nav .navcta { min-height: 48px; }
+
+/* ---------- HERO: bento grid with a dark gradient stage ---------- */
+.hero { position: relative; padding: 108px 56px 0; }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); grid-template-rows: 352px 308px; gap: 16px; }
+.t { border-radius: var(--r); position: relative; overflow: hidden; }
+.stage { grid-column: 1 / 9; grid-row: 1 / 3; background: var(--stage); color: var(--on-dark); }
+.stage .ph { position: absolute; right: 0; top: 0; bottom: 0; width: 380px; background: url('../../stock/roofing/yellow.jpg') 84% 50% / cover no-repeat;
+  -webkit-mask-image: radial-gradient(ellipse 60% 62% at 60% 52%, var(--dark) 40%, transparent 100%); }
+.stage .halo { position: absolute; right: 60px; top: 120px; width: 360px; height: 360px; border-radius: 50%; background: var(--glow); filter: blur(60px); }
+.stage .copy { position: absolute; left: 44px; top: 40px; width: 450px; z-index: 2; }
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--on-dark-2); display: inline-flex; align-items: center; gap: 10px;
+  padding: 8px 14px; border-radius: 999px; background: var(--glass); border: 1px solid var(--on-dark-line); }
+.eyebrow i { width: 8px; height: 8px; border-radius: 50%; background: var(--acc); }
+.kick { display: block; margin-top: 26px; font-family: "Instrument Serif", serif; font-style: italic; font-size: 46px; line-height: 1; color: var(--acc); }
+h1 { margin: 6px 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 62px; line-height: 0.98; letter-spacing: 0.005em; }
+h1 span { display: block; }
+h1 span.in { padding-left: 40px; }
+.sub { margin: 20px 0 0; font-size: 18px; line-height: 1.5; color: var(--on-dark-2); max-width: 400px; }
+.sub b { color: var(--on-dark); }
+.stage .acts { position: absolute; left: 44px; bottom: 40px; display: flex; gap: 10px; z-index: 3; align-items: center; }
+.toggle { display: inline-flex; align-items: center; gap: 14px; min-height: 58px; padding: 0 6px 0 26px; border-radius: 999px; background: var(--acc); color: var(--acc-ink); font-weight: 700; font-size: 17px; box-shadow: 0 10px 30px var(--glow-acc); }
+.toggle span { width: 46px; height: 46px; border-radius: 50%; background: var(--acc-ink); color: var(--acc); display: grid; place-items: center; }
+.wa { display: inline-flex; align-items: center; gap: 10px; min-height: 58px; padding: 0 22px; border-radius: 999px; background: var(--glass); border: 1.5px solid var(--on-dark-line); color: var(--on-dark); font-weight: 700; font-size: 16px; }
+.prog { position: absolute; right: 18px; top: 50%; transform: translateY(-50%); z-index: 3; display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 14px 8px; border-radius: 999px; background: var(--glass); border: 1px solid var(--on-dark-line); font-size: 13px; font-weight: 700; color: var(--on-dark); }
+.prog i { width: 3px; height: 54px; border-radius: 3px; background: var(--on-dark-line); position: relative; }
+.prog i::before { content: ""; position: absolute; left: 0; top: 0; width: 3px; height: 18px; border-radius: 3px; background: var(--acc); }
+.prog .dim { color: var(--on-dark-2); }
+
+.rate { grid-column: 9 / 13; grid-row: 1; background: var(--card); border: 1px solid var(--line); padding: 30px; display: flex; flex-direction: column; }
+.rate .big { font-family: "Anton", sans-serif; font-size: 96px; line-height: 0.9; }
+.rate .top { display: flex; justify-content: space-between; align-items: flex-start; }
+.rate .src { display: inline-flex; min-height: 34px; align-items: center; padding: 0 12px; border-radius: 999px; background: var(--paper-2); font-size: 13px; font-weight: 700; color: var(--ink-2); }
+.rate .stars { display: flex; gap: 3px; margin-top: 10px; color: var(--ink); }
+.rate .stars svg { width: 20px; height: 20px; fill: currentColor; }
+.rate p { margin: 12px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink-2); }
+.bars { margin-top: 16px; display: grid; gap: 8px; font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.bars div { display: grid; grid-template-columns: 52px 1fr 34px; gap: 10px; align-items: center; }
+.bars i { height: 8px; border-radius: 8px; background: var(--paper-2); position: relative; overflow: hidden; }
+.bars b { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 8px; background: var(--ink); }
+.avs { display: flex; margin-top: auto; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-2); font-weight: 600; }
+.avs span { display: flex; }
+.avs span i { width: 38px; height: 38px; border-radius: 50%; border: 3px solid var(--card); background-size: cover; background-position: center; margin-left: -10px; }
+.avs span i:first-child { margin-left: 0; }
+
+.badge { grid-column: 9 / 11; grid-row: 2; background: var(--acc); color: var(--acc-ink); display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 22px 16px 22px; text-align: center; }
+.badge p { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.3; }
+.badge p b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 40px; line-height: 1; margin-bottom: 4px; }
+.ring { width: 150px; height: 150px; position: relative; }
+.ring svg.txt { width: 150px; height: 150px; position: absolute; inset: 0; }
+.ring text { font-size: 13px; font-weight: 800; letter-spacing: 0.1em; fill: var(--acc-ink); text-transform: uppercase; }
+.ring .core { position: absolute; left: 50%; top: 50%; width: 66px; height: 66px; margin: -33px 0 0 -33px; border-radius: 50%; background: var(--dark); color: var(--acc); display: grid; place-items: center; }
+.ring .core svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.slot { grid-column: 11 / 13; grid-row: 2; background: url('../../stock/roofing/drill.jpg') 66% 50% / cover; color: var(--on-dark); }
+.slot::before { content: ""; position: absolute; inset: 0; background: var(--scrim); }
+.slot .cap { position: absolute; left: 12px; right: 12px; bottom: 12px; padding: 14px; border-radius: var(--r-sm); background: var(--glass); border: 1px solid var(--on-dark-line); }
+.slot .cap small { display: block; font-size: 13px; color: var(--on-dark-2); }
+.slot .cap b { display: block; margin-top: 2px; font-size: 17px; }
+.slot .lbl { position: absolute; left: 18px; top: 18px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc); }
+
+/* ---------- TRUST STRIP ---------- */
+.trust { margin: 40px 56px 0; padding: 22px 0; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, 1fr); }
+.trust div { display: flex; gap: 14px; align-items: center; padding: 0 18px; font-size: 15px; color: var(--ink-2); line-height: 1.35; }
+.trust div + div { border-left: 1px solid var(--line); }
+.trust div:first-child { padding-left: 0; }
+.trust .ic { width: 46px; height: 46px; flex-shrink: 0; border-radius: 50%; background: var(--dark); color: var(--acc); display: grid; place-items: center; }
+.trust b { color: var(--ink); display: block; font-size: 16px; }
+
+/* ---------- SERVICES: bento ---------- */
+.sec { padding: 110px 56px; }
+.shead { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; }
+.shead p { margin: 0; max-width: 380px; font-size: 17px; line-height: 1.5; color: var(--ink-2); }
+.sbento { margin-top: 44px; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 300px 260px; gap: 16px; }
+.sv { border-radius: var(--r); position: relative; overflow: hidden; padding: 26px; display: flex; flex-direction: column; }
+.sv.photo { color: var(--on-dark); background-size: cover; background-position: center; }
+.sv.photo::before { content: ""; position: absolute; inset: 0; background: var(--scrim); }
+.sv > * { position: relative; }
+.sv .no { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; }
+.sv h3 { margin: auto 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 36px; line-height: 1; }
+.sv p { margin: 10px 0 0; font-size: 15px; line-height: 1.45; }
+.sv.photo p { color: var(--on-dark-2); }
+.sv .pr { margin-top: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.sv .pr b { font-size: 17px; }
+.chipp { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font-size: 14px; font-weight: 700; gap: 8px; }
+.sv.photo .chipp { background: var(--acc); color: var(--acc-ink); }
+.s1 { grid-column: 1 / 3; grid-row: 1 / 3; background-image: url('../../stock/roofing/team.jpg'); background-position: 55% 30%; }
+.s1 h3 { font-size: 54px; }
+.s2 { grid-column: 3 / 4; grid-row: 1; background: var(--acc); color: var(--acc-ink); }
+.s2 .big { font-family: "Anton", sans-serif; font-size: 72px; line-height: 0.9; margin-top: auto; }
+.s2 .big small { font-family: "Schibsted Grotesk", sans-serif; font-size: 16px; font-weight: 700; }
+.s2 h3 { margin-top: 10px; font-size: 28px; }
+.s3 { grid-column: 4 / 5; grid-row: 1; background-image: url('../../stock/roofing/tiles-brown.jpg'); background-position: 40% 50%; }
+.s4 { grid-column: 3 / 4; grid-row: 2; background-image: url('../../stock/roofing/shingles.jpg'); background-position: 40% 40%; }
+.s5 { grid-column: 4 / 5; grid-row: 2; background: var(--dark); color: var(--on-dark); }
+.s5 h3 { font-size: 30px; }
+.s5 p { color: var(--on-dark-2); }
+.s5 .chipp { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); margin-top: 14px; align-self: flex-start; }
+
+/* ---------- PRICING: board 08, glow featured card ---------- */
+.pricing { background: var(--dark); color: var(--on-dark); padding: 110px 56px 120px; position: relative; overflow: hidden; text-align: center; }
+.pricing::after { content: ""; position: absolute; left: 50%; bottom: -520px; width: 1400px; height: 700px; margin-left: -700px; border-radius: 50%; border-top: 2px solid var(--acc-2); box-shadow: 0 -30px 120px var(--glow); }
+.pricing > * { position: relative; z-index: 1; }
+.rpill { display: inline-flex; align-items: center; gap: 10px; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--glass-light); border: 1px solid var(--on-dark-line); font-size: 14px; font-weight: 600; color: var(--on-dark-2); }
+.rpill b { color: var(--acc); }
+.pricing h2 { color: var(--on-dark); }
+.pricing h2 .it { color: var(--acc); }
+.seg { margin: 28px auto 0; display: inline-flex; padding: 5px; border-radius: 999px; background: var(--dark-2); border: 1px solid var(--on-dark-line); }
+.seg span { min-height: 44px; padding: 0 22px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 700; color: var(--on-dark-2); }
+.seg span.on { background: var(--acc); color: var(--acc-ink); box-shadow: 0 0 24px var(--glow-acc); }
+.plans { margin-top: 48px; display: grid; grid-template-columns: 1fr 1.08fr 1fr; gap: 18px; align-items: center; text-align: left; }
+.plan { border-radius: var(--r); background: var(--dark-2); border: 1px solid var(--on-dark-line); padding: 32px; }
+.plan.feat { background: radial-gradient(120% 70% at 50% 110%, var(--dark-3) 0%, var(--dark-2) 60%); border: 1.5px solid var(--acc); box-shadow: 0 0 60px var(--glow-acc); padding: 40px 32px; }
+.plan .tag { display: inline-flex; min-height: 32px; align-items: center; padding: 0 12px; border-radius: 999px; background: var(--acc); color: var(--acc-ink); font-size: 13px; font-weight: 700; }
+.plan h3 { margin: 14px 0 0; font-size: 22px; font-weight: 800; }
+.plan .p { margin-top: 16px; display: flex; align-items: baseline; gap: 8px; }
+.plan .p b { font-family: "Anton", sans-serif; font-weight: 400; font-size: 60px; line-height: 1; }
+.plan .p span { font-size: 15px; color: var(--on-dark-2); }
+.plan ul { list-style: none; margin: 20px 0 0; padding: 18px 0 0; border-top: 1px solid var(--on-dark-line); display: grid; gap: 11px; font-size: 15px; color: var(--on-dark-2); }
+.plan li { display: flex; gap: 10px; align-items: center; }
+.plan li svg { color: var(--acc); flex-shrink: 0; }
+.plan .btn { margin-top: 24px; width: 100%; justify-content: center; }
+
+/* ---------- PROCESS: 3 big numbers ---------- */
+.steps { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.st { border-radius: var(--r); background: var(--card); border: 1px solid var(--line); padding: 30px; position: relative; overflow: hidden; min-height: 300px; display: flex; flex-direction: column; }
+.st .n::before { content: attr(data-n); }
+.st .n { font-family: "Anton", sans-serif; font-size: 150px; line-height: 0.8; color: var(--paper-2); position: absolute; right: 20px; top: 22px; }
+.st .when { position: relative; align-self: flex-start; display: inline-flex; min-height: 34px; align-items: center; padding: 0 14px; border-radius: 999px; background: var(--dark); color: var(--acc); font-size: 13px; font-weight: 700; }
+.st h3 { position: relative; margin: auto 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 36px; line-height: 1; }
+.st p { position: relative; margin: 12px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+.st.hl { background: var(--dark); border-color: var(--dark); color: var(--on-dark); }
+.st.hl .n { color: var(--dark-3); }
+.st.hl .when { background: var(--acc); color: var(--acc-ink); }
+.st.hl p { color: var(--on-dark-2); }
+
+/* ---------- REVIEWS ---------- */
+.revs { padding-top: 0; }
+.rgrid { margin-top: 44px; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; }
+.rv { border-radius: var(--r); background: var(--card); border: 1px solid var(--line); padding: 30px; display: flex; flex-direction: column; }
+.rv .stars { display: flex; gap: 3px; }
+.rv .stars svg { width: 18px; height: 18px; fill: var(--ink); }
+.rv q { display: block; margin-top: 16px; font-size: 19px; line-height: 1.45; quotes: none; }
+.rv.big { background: var(--acc); border-color: var(--acc); }
+.rv.big q { font-family: "Instrument Serif", serif; font-size: 34px; line-height: 1.12; }
+.rv .who { margin-top: auto; padding-top: 22px; display: flex; align-items: center; gap: 12px; font-size: 15px; }
+.rv .who i { width: 44px; height: 44px; border-radius: 50%; background: var(--dark); color: var(--acc); display: grid; place-items: center; font-style: normal; font-weight: 800; }
+.rv .who span { color: var(--ink-3); display: block; font-size: 14px; }
+.rv.big .who span { color: var(--ink-2); }
+
+/* ---------- FAQ: board 09 glow rows ---------- */
+.faq { background: var(--dark); color: var(--on-dark); padding: 110px 56px; display: grid; grid-template-columns: 400px 1fr; gap: 64px; }
+.faq h2 { color: var(--on-dark); }
+.faq h2 .it { color: var(--acc); }
+.faq .lab { color: var(--acc); }
+.faq .lab::before { box-shadow: none; }
+.faq .side p { margin: 20px 0 0; font-size: 17px; line-height: 1.5; color: var(--on-dark-2); }
+.faq .side .btn { margin-top: 26px; }
+.rows { display: grid; gap: 12px; }
+.row { border-radius: var(--r-sm); background: radial-gradient(60% 140% at 0% 50%, var(--dark-3) 0%, var(--dark-2) 55%); border: 1px solid var(--on-dark-line); padding: 22px 26px; }
+.row.open { background: radial-gradient(70% 160% at 0% 50%, var(--glow) 0%, var(--dark-2) 60%); }
+.row .qq { width: 100%; background: none; color: inherit; text-align: left; padding: 0; display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: 19px; font-weight: 700; min-height: 44px; }
+.row .pm { width: 44px; height: 44px; flex-shrink: 0; border-radius: 50%; border: 1px solid var(--on-dark-line); display: grid; place-items: center; color: var(--on-dark); }
+.row p { margin: 10px 60px 4px 0; font-size: 16px; line-height: 1.55; color: var(--on-dark-2); }
+
+/* ---------- CTA: split with a short form ---------- */
+.cta { padding: 110px 56px 96px; display: grid; grid-template-columns: 1fr 520px; gap: 16px; }
+.cta .lft { border-radius: var(--r); background: url('../../stock/roofing/tiles-grey.jpg') 50% 50% / cover; position: relative; overflow: hidden; padding: 44px; color: var(--on-dark); display: flex; flex-direction: column; min-height: 560px; }
+.cta .lft::before { content: ""; position: absolute; inset: 0; background: var(--scrim); }
+.cta .lft > * { position: relative; }
+.cta .lft h2 { margin-top: auto; color: var(--on-dark); font-size: 64px; }
+.cta .lft h2 .it { color: var(--acc); }
+.cta .lft p { margin: 16px 0 0; font-size: 17px; line-height: 1.5; color: var(--on-dark-2); max-width: 480px; }
+.cta .lft .acts { margin-top: 24px; display: flex; gap: 10px; }
+.cta .lft .tagl { align-self: flex-start; display: inline-flex; min-height: 40px; align-items: center; padding: 0 16px; border-radius: 999px; background: var(--glass); border: 1px solid var(--on-dark-line); font-size: 14px; font-weight: 700; }
+.form { border-radius: var(--r); background: var(--card); border: 1px solid var(--line); padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+.form h3 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.01em; }
+.form .hint { margin: -6px 0 4px; font-size: 15px; color: var(--ink-3); }
+.form label { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 700; color: var(--ink-2); }
+.form .in { min-height: 52px; border-radius: 16px; border: 1.5px solid var(--line); background: var(--paper); padding: 0 16px; display: flex; align-items: center; font-size: 16px; font-weight: 500; color: var(--ink-3); }
+.form .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.form .chips span { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--line); display: inline-flex; align-items: center; font-size: 14px; font-weight: 600; color: var(--ink-2); }
+.form .chips span.on { background: var(--dark); border-color: var(--dark); color: var(--on-dark); }
+.form .btn { justify-content: center; min-height: 58px; font-size: 17px; margin-top: 4px; }
+.form small { font-size: 13px; color: var(--ink-3); text-align: center; }
+
+/* ---------- FOOTER ---------- */
+footer { background: var(--dark); color: var(--on-dark-2); padding: 56px 56px 40px; }
+footer .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid var(--on-dark-line); }
+footer .logo { color: var(--on-dark); }
+footer .cols { display: flex; gap: 64px; font-size: 15px; line-height: 1.9; }
+footer .cols b { color: var(--on-dark); display: block; margin-bottom: 4px; }
+footer .bot { display: flex; justify-content: space-between; padding-top: 24px; font-size: 14px; }
+footer .bot b { color: var(--acc); }
+</style></head>
+<body>
+
+<header class="hero">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#"><span class="mk">S</span>summit<i class="dot" aria-hidden="true"></i></a>
+    <ul>
+      <li class="on"><a href="#">Roof repairs</a></li>
+      <li><a href="#">Waterproofing</a></li>
+      <li><a href="#">Tile roofs</a></li>
+      <li><a href="#">Prices</a></li>
+    </ul>
+    <div class="r">
+      <a class="tel" href="#">Storm line 24/7</a>
+      <a class="btn acc navcta" href="#">Book a free inspection</a>
+    </div>
+  </nav>
+
+  <div class="bento">
+    <div class="t stage">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="ph" role="img" aria-label="Roofer in a hi-vis shirt sealing a roof"></div>
+      <div class="copy">
+        <span class="eyebrow"><i></i>Summit Roofing · Roofer in Cape Town</span>
+        <span class="kick">Dry before winter.</span>
+        <h1><span>Roof repairs &amp;</span><span class="in">waterproofing</span><span>in Cape Town.</span></h1>
+        <p class="sub">Roof leaks found and fixed, flat roofs sealed with torch-on. <b>Free roof inspection in 48 hours.</b></p>
+      </div>
+      <div class="acts">
+        <a class="toggle" href="#">Book a free inspection <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="wa" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1 0-2.5-1.5-2.5-2.5l1-1-1-2z"/></svg>WhatsApp us</a>
+      </div>
+      <div class="prog" aria-hidden="true"><span>01</span><i></i><span class="dim">07</span></div>
+    </div>
+
+    <div class="t rate">
+      <div class="top"><div class="big">4.9</div><span class="src">Google reviews</span></div>
+      <div class="stars" aria-label="4.9 out of 5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg></div>
+      <p>From 312 Google reviews by homeowners from Bellville to Muizenberg.</p>
+      <div class="bars" aria-label="94% of reviews are five stars"><div><span>5 stars</span><i><b style="width:94%"></b></i><span>94%</span></div><div><span>4 stars</span><i><b style="width:5%"></b></i><span>5%</span></div></div>
+      <div class="avs"><span aria-hidden="true"><i style="background-image:url('../../stock/roofing/team.jpg'); background-position: 70% 20%"></i><i style="background-image:url('../../stock/roofing/drill.jpg'); background-position: 60% 30%"></i><i style="background-image:url('../../stock/roofing/yellow.jpg'); background-position: 70% 30%"></i></span>2,400 roofs fixed</div>
+    </div>
+
+    <div class="t badge">
+      <div class="ring" aria-hidden="true">
+        <svg class="txt" viewBox="0 0 150 150"><defs><path id="c" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#c" textLength="352" lengthAdjust="spacing">10-year guarantee · new work ·</textPath></text></svg>
+        <div class="core"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+      </div>
+      <p><b>R0</b>roof inspection, report in 48 hours</p>
+    </div>
+
+    <div class="t slot" role="img" aria-label="Roofer sealing a roof joint">
+      <span class="lbl">Book online</span>
+      <div class="cap"><small>Next inspection slot</small><b>Thursday 08:00</b></div>
+    </div>
+  </div>
+</header>
+
+<section class="trust" aria-label="Why homeowners trust us">
+  <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg></span><p style="margin:0"><b>10-year guarantee</b>In writing, on new work</p></div>
+  <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><path d="M9 7V5h6v2"/></svg></span><p style="margin:0"><b>Insured to R5 million</b>Public liability cover</p></div>
+  <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><p style="margin:0"><b>24/7 storm call-outs</b>On site within 4 hours</p></div>
+  <div><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10l7-6 7 6v11"/></svg></span><p style="margin:0"><b>Since 2009</b>Family-run in Bellville</p></div>
+</section>
+
+<section class="sec" aria-labelledby="svc">
+  <div class="shead">
+    <div><span class="lab">What we fix</span><h2 id="svc">Roof repairs and <span class="it">waterproofing</span><br>in Cape Town</h2></div>
+    <p>Tile, slate, IBR and flat concrete roofs, fixed by one in-house team.</p>
+  </div>
+  <div class="sbento">
+    <div class="sv photo s1" role="img" aria-label="Two roofers in harnesses repairing a shingle roof">
+      <span class="no">01 · Most booked</span>
+      <h3>Leak detection &amp; repair</h3>
+      <p>We trace the leak to its source, not the stain. Fixed the same week.</p>
+      <div class="pr"><b>From R950 per leak</b><a class="chipp" href="#">Book a leak repair <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="sv s2">
+      <span class="no">02 · Flat roofs</span>
+      <div class="big">R185<small> / m²</small></div>
+      <h3>Torch-on waterproofing</h3>
+    </div>
+    <div class="sv photo s3" role="img" aria-label="Brown clay roof tiles">
+      <span class="no">03</span>
+      <h3>Tile &amp; slate roofs</h3>
+      <p>Cracked tiles replaced from R120 each.</p>
+    </div>
+    <div class="sv photo s4" role="img" aria-label="Roofer carrying shingle bundles across a roof">
+      <span class="no">04</span>
+      <h3>New roofs</h3>
+      <p>Full re-roofs from R680 / m².</p>
+    </div>
+    <div class="sv s5">
+      <span class="no">05</span>
+      <h3>Gutters &amp; flashing</h3>
+      <p>Seamless aluminium gutters from R240 / m, flashing resealed.</p>
+      <a class="chipp" href="#">See roofing prices</a>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" aria-labelledby="pr">
+  <span class="rpill"><b>★ 4.9</b> Fixed prices, no call-out fee</span>
+  <h2 id="pr">Roofing prices in <span class="it">Cape Town</span></h2>
+  <div class="seg" aria-hidden="true"><span class="on">Pitched roof</span><span>Flat roof</span></div>
+  <div class="plans">
+    <div class="plan">
+      <h3>Roof inspection</h3>
+      <div class="p"><b>R0</b><span>free, 48 hours</span></div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Drone + loft check</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Photo report by email</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Fixed written quote</li>
+      </ul>
+      <a class="btn line-d" href="#">Book a free inspection</a>
+    </div>
+    <div class="plan feat">
+      <span class="tag">Most booked</span>
+      <h3>Leak repair</h3>
+      <div class="p"><b>R950</b><span>from, per leak</span></div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Leak traced to the source</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Tiles, flashing and valleys resealed</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Hose test before we leave</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>2-year repair guarantee</li>
+      </ul>
+      <a class="btn acc" href="#">Book a leak repair</a>
+    </div>
+    <div class="plan">
+      <h3>Roof restoration</h3>
+      <div class="p"><b>R145</b><span>from, per m²</span></div>
+      <ul>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>High-pressure clean</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>Ridges re-bedded</li>
+        <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></svg>2 coats of roof paint</li>
+      </ul>
+      <a class="btn line-d" href="#">Get a restoration quote</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="how">
+  <div class="shead">
+    <div><span class="lab">How it works</span><h2 id="how">Three steps to a <span class="it">dry</span><br>roof in Cape Town</h2></div>
+    <p>A date, a price and a name before anyone climbs your roof.</p>
+  </div>
+  <div class="steps">
+    <div class="st"><span class="n" data-n="01" aria-hidden="true"></span><span class="when">Within 48 hours</span><h3>We inspect</h3><p>Drone photos and a loft check. You get the report by email, free.</p></div>
+    <div class="st hl"><span class="n" data-n="02" aria-hidden="true"></span><span class="when">Same day</span><h3>You get a fixed price</h3><p>One written quote per job. The price we quote is the price you pay.</p></div>
+    <div class="st"><span class="n" data-n="03" aria-hidden="true"></span><span class="when">Usually 1–3 days</span><h3>We fix &amp; guarantee</h3><p>Hose-tested before we leave, with a 10-year guarantee on new work.</p></div>
+  </div>
+</section>
+
+<section class="sec revs" aria-labelledby="rv">
+  <span class="lab">Reviews</span><h2 id="rv">Dry ceilings in <span class="it">Bellville</span> to Muizenberg</h2>
+  <div class="rgrid">
+    <div class="rv big"><div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg></div>
+      <q>Three roofers before them patched the same leak. Summit found the cracked valley in ten minutes. Bone dry all winter.</q>
+      <div class="who"><i>TN</i><div><b>Thandi N.</b><span>Leak repair · Durbanville</span></div></div></div>
+    <div class="rv"><div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg></div>
+      <q>The drone photos showed exactly what was wrong. Quote matched the invoice to the rand.</q>
+      <div class="who"><i>JM</i><div><b>Johan M.</b><span>Torch-on · Bellville</span></div></div></div>
+    <div class="rv"><div class="stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3 7 7 .6-5.3 4.6L18.4 22 12 18l-6.4 4 1.7-7.8L2 9.6 9 9z"/></svg></div>
+      <q>Storm took half our ridge tiles at 2am. They had it tarped by six.</q>
+      <div class="who"><i>AP</i><div><b>Aisha P.</b><span>Storm call-out · Muizenberg</span></div></div></div>
+  </div>
+</section>
+
+<section class="faq" aria-labelledby="fq">
+  <div class="side">
+    <span class="lab">Questions</span>
+    <h2 id="fq">Roof leak <span class="it">questions</span></h2>
+    <p>Still not sure what you need? Send us a photo of the stain.</p>
+    <a class="btn acc" href="#">Send a photo on WhatsApp</a>
+  </div>
+  <div class="rows">
+    <div class="row open"><button class="qq" aria-expanded="true">Is the inspection really free?<span class="pm" aria-hidden="true">−</span></button><p>Yes. The drone check, loft check and photo report cost nothing, and there is no call-out fee if you go ahead.</p></div>
+    <div class="row"><button class="qq" aria-expanded="false">Can you fix a leak during the rain?<span class="pm" aria-hidden="true">+</span></button></div>
+    <div class="row"><button class="qq" aria-expanded="false">How long does torch-on waterproofing last?<span class="pm" aria-hidden="true">+</span></button></div>
+    <div class="row"><button class="qq" aria-expanded="false">Do you work on sectional title and body corporate roofs?<span class="pm" aria-hidden="true">+</span></button></div>
+    <div class="row"><button class="qq" aria-expanded="false">Which areas of Cape Town do you cover?<span class="pm" aria-hidden="true">+</span></button></div>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="bk">
+  <div class="lft" role="img" aria-label="Dark grey tiled roof">
+    <span class="tagl">Next inspection slot: Thursday 08:00</span>
+    <h2 id="bk">Book a roof <span class="it">inspection</span><br>in Cape Town</h2>
+    <p>Send your suburb and roof type. We reply within the hour.</p>
+    <div class="acts"><a class="btn acc" href="#">Book a free inspection</a><a class="btn line-d" href="#">WhatsApp 021 555 0142</a></div>
+  </div>
+  <form class="form" onsubmit="return false">
+    <h3>Book a free inspection</h3>
+    <p class="hint">Takes 30 seconds. No call-out fee.</p>
+    <label>Your name<span class="in">Full name</span></label>
+    <label>Suburb<span class="in">e.g. Durbanville</span></label>
+    <label>Roof type<span class="chips"><span class="on">Tile</span><span>Flat / concrete</span><span>IBR sheeting</span><span>Slate</span></span></label>
+    <button class="btn acc" type="submit">Book a free inspection</button>
+    <small>We'll WhatsApp you a time within the hour.</small>
+  </form>
+</section>
+
+<footer>
+  <div class="top">
+    <div><a class="logo" href="#"><span class="mk">S</span>summit<i class="dot" aria-hidden="true"></i></a><p style="margin:14px 0 0; max-width:300px; line-height:1.5">Roof repairs, waterproofing and new roofs across Cape Town since 2009.</p></div>
+    <div class="cols">
+      <div><b>Services</b>Roof repairs<br>Waterproofing<br>Tile roofs<br>Gutters</div>
+      <div><b>Hours</b>Mon–Fri 07:00–17:00<br>Sat 08:00–13:00<br>Storm line 24/7</div>
+      <div><b>Contact</b>021 555 0142<br>Bellville, Cape Town</div>
+    </div>
+  </div>
+  <div class="bot"><span>© 2026 Summit Roofing (invented business)</span><span>Concept by <b>CAAS Studios</b></span></div>
+</footer>
+</body></html>

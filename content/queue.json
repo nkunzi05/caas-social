@@ -687,16 +687,41 @@
       "hook": "Would you order flowers from this site?",
       "metricool_id": 459402551,
       "scheduled": "2026-12-08T16:41:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "landing",
       "slug": "roofing",
       "brand": "Summit Roofing",
       "industry": "roofing & waterproofing",
-      "status": "todo"
-    },
+      "status": "posted",
+      "layout": "bento",
+      "sections": [
+        "trust-strip",
+        "bento-services",
+        "price-glow-cards",
+        "three-big-numbers",
+        "review-cards",
+        "faq-glow",
+        "split-form"
+      ],
+      "font": "condensed",
+      "shape": "round",
+      "mode": "tinted",
+      "palette": "midnight",
+      "accent": "#C6F432",
+      "dark": "#0B1220",
+      "ui_ref": "03+01+05",
+      "ui_sections": {
+        "pricing": "08",
+        "faq": "09"
+      },
+      "music": "upbeat",
+      "seo_h1": "Roof repairs & waterproofing in Cape Town",
+      "stock": "roofing",
+      "post": "posts/2026-12-09-landing-roofing"
+    }
+  ],
+  "queue": [
     {
       "format": "before-after",
       "slug": "restaurant",

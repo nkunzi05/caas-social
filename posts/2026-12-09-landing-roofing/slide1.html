@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Summit Roofing concept slide</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .post { padding: 56px 48px 48px; }
+  .m { --ink: #10161F; --ink-2: #3B4452; --ink-3: #555E6B; --paper: #F1F5E3; --paper-2: #E4EBCB; --line: #CDD5B4;
+       --acc: #C6F432; --acc-ink: #10161F; --acc-text: #3F5E00; --dark: #0B1220; --on-dark: #F2F6EA; --on-dark-2: #D3DAE5; --on-dark-line: rgba(242,246,234,0.45);
+       --shade: linear-gradient(180deg, rgba(11,18,32,0.86) 0%, rgba(11,18,32,0.25) 42%, rgba(11,18,32,0.94) 100%);
+       color: var(--ink); }
+  .head { width: 100%; display: flex; justify-content: space-between; align-items: baseline; padding: 0 16px; }
+  .head .eyebrow { letter-spacing: 0.2em; }
+  .page { width: 984px; height: 1120px; margin-top: 28px; border-radius: 28px; background: var(--paper); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { width: 984px; height: 630px; flex-shrink: 0; overflow: hidden; position: relative; }
+  .shot iframe { width: 1280px; height: 820px; border: 0; transform: scale(0.76875); transform-origin: 0 0; pointer-events: none; }
+  svg.i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .lower { flex-grow: 1; display: grid; grid-template-columns: 340px 1fr 1fr; gap: 14px; padding: 22px 30px 30px 44px; }
+  .about { display: flex; flex-direction: column; padding-top: 6px; }
+  .lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc-text); display: flex; align-items: center; gap: 10px; }
+  .lab::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--acc); }
+  .about h3 { margin: 12px 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 48px; line-height: 0.98; }
+  .about h3 em { font-family: "Instrument Serif", serif; text-transform: none; color: var(--acc-text); font-size: 1.04em; }
+  .about p { margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-size: 15px; font-weight: 700; text-decoration: none; }
+  .btn.acc { background: var(--dark); color: var(--on-dark); }
+  .facts { display: flex; margin-top: 16px; border-top: 1.5px solid var(--ink); }
+  .facts div { flex: 1; padding-top: 10px; }
+  .facts div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+  .facts b { display: block; font-family: "Anton", sans-serif; font-weight: 400; font-size: 36px; line-height: 1; }
+  .facts span { font-size: 13px; color: var(--ink-3); }
+  .about .btn { margin-top: auto; align-self: flex-start; }
+  .tile { position: relative; border-radius: 24px; overflow: hidden; color: var(--on-dark); background-size: cover; background-position: center; }
+  .tile::before { content: ""; position: absolute; inset: 0; background: var(--shade); }
+  .tile .tt { position: absolute; left: 20px; right: 20px; top: 20px; }
+  .tile small { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc); }
+  .tile h4 { margin: 8px 0 0; font-family: "Anton", sans-serif; font-weight: 400; text-transform: uppercase; font-size: 34px; line-height: 1; }
+  .tile .bt { position: absolute; left: 20px; right: 20px; bottom: 20px; }
+  .tile .bt p { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: var(--on-dark-2); }
+  .tile .btn { background: var(--acc); color: var(--acc-ink); font-size: 14px; min-height: 44px; padding: 0 16px; }
+</style></head>
+<body><div class="post pal-midnight">
+  <div class="head"><span class="eyebrow">Concept 09 &mdash; Roofing website</span><span class="eyebrow">Summit Roofing</span></div>
+  <div class="page m shadow">
+    <div class="shot"><iframe src="site.html" scrolling="no" title="Summit Roofing homepage hero"></iframe></div>
+    <div class="lower">
+      <div class="about">
+        <div class="lab">Leak repairs</div>
+        <h3>Fixed before the <em>next storm</em></h3>
+        <p>We trace the leak to its source and hose-test before we leave.</p>
+        <div class="facts"><div><b>R0</b><span>roof inspection</span></div><div><b>R950</b><span>leak repair, from</span></div></div>
+        <a class="btn acc" href="#">Book a free inspection <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/roofing/tiles-grey.jpg'); background-position: 50% 50%">
+        <div class="tt"><small>Waterproofing</small><h4>Torch-on flat roofs</h4></div>
+        <div class="bt"><p>Sealed in a day. From R185 / m².</p><a class="btn" href="#">Get a torch-on quote <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/roofing/team.jpg'); background-position: 60% 40%">
+        <div class="tt"><small>Storm damage</small><h4>24/7 call-outs</h4></div>
+        <div class="bt"><p>On site within 4 hours, anywhere in Cape Town.</p><a class="btn" href="#">Call the storm line <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept site &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>
