@@ -718,7 +718,11 @@
       "music": "upbeat",
       "seo_h1": "Roof repairs & waterproofing in Cape Town",
       "stock": "roofing",
-      "post": "posts/2026-12-09-landing-roofing"
+      "post": "posts/2026-12-09-landing-roofing",
+      "type": "reel",
+      "hook": "Would you hire this roofer from his site?",
+      "metricool_id": 460443630,
+      "scheduled": "2026-12-09T10:30:00+02:00"
     }
   ],
   "queue": [
