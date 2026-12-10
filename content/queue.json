@@ -752,7 +752,11 @@
       "mode": "dark",
       "music": "house",
       "seo_h1": "Braai restaurant in Cape Town",
-      "stock": "restaurant"
+      "stock": "restaurant",
+      "type": "reel",
+      "hook": "Which braai spot would you book?",
+      "metricool_id": 462004809,
+      "scheduled": "2026-12-10T10:30:00+02:00"
     }
   ],
   "queue": [
