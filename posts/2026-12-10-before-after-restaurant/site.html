@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Braai restaurant in Cape Town | Ember Kitchen</title>
+<meta name="description" content="Braai and grill restaurant in Woodstock, Cape Town. Steaks, boerewors and lamb cooked over real coals, mains from R165. Book a table or a group braai online.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: dark-mono · font: mixed (bold Schibsted headlines + Instrument Serif italic accent words) · shape: sharp (0–4px, hairlines) · mode: dark
+     Hero: boards 03 (subject floating on a matching dark ground, italic accent word over a bold line with a full stop, 02/04 counter, thin outline arrows, logo letter + accent dot)
+         + 01 (floating glass pill nav with accent underline, ember glow behind the focal photo, toggle CTA with round knob, rotating-text badge, vertical indicators)
+         + 04 (giant word EMBER behind the subject)
+     Sections: menu tabs (typographic price list) · group-braai outline cards · one big testimonial · gallery coverflow (board 10) · hours + map · giant-type CTA */
+  :root {
+    --paper: #120D0A; --dark: #0A0706; --panel: #1B1410; --panel-2: #241A14; --giant: #33251C;
+    --ink: #F6EEE6; --ink-2: #D2C4B6; --ink-3: #AE9C8B; --line: rgba(246,238,230,0.16); --line-2: rgba(246,238,230,0.34);
+    --acc: #FF6A2B; --acc-ink: #1A0A02; --acc-soft: rgba(255,106,43,0.18); --acc-glow: rgba(255,106,43,0.55); --acc-none: rgba(255,106,43,0);
+    --glass: rgba(18,13,10,0.62); --shade: rgba(10,7,6,0.78); --shade-0: rgba(10,7,6,0);
+    --wa: #25D366; --wa-ink: #08210F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { padding-left: 64px; padding-right: 64px; }
+  .photo { background-size: cover; background-position: center; }
+  em.s { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; color: var(--acc); letter-spacing: 0; }
+  .lbl { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .lbl::before { content: ""; width: 28px; height: 2px; background: var(--acc); }
+  h2 { margin: 18px 0 0; font-size: 60px; line-height: 1.0; font-weight: 800; letter-spacing: -0.035em; }
+  h2 em.s { font-size: 1.08em; }
+  .btn { display: inline-flex; align-items: center; gap: 12px; height: 56px; padding: 0 26px; font-size: 17px; font-weight: 700; border-radius: 2px; }
+  .btn.pri { background: var(--acc); color: var(--acc-ink); }
+  .btn.out { border: 1px solid var(--line-2); color: var(--ink); }
+  .btn.wa { background: var(--wa); color: var(--wa-ink); }
+  svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  svg.f { width: 22px; height: 22px; fill: currentColor; }
+
+  /* NAV (board 01 floating glass pill) */
+  .nav { position: absolute; top: 28px; left: 64px; right: 64px; height: 68px; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+         padding: 0 8px 0 18px; border-radius: 999px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); }
+  .logo { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 800; letter-spacing: -0.01em; min-height: 44px; }
+  .logo b { width: 40px; height: 40px; border: 1.5px solid var(--line-2); border-radius: 50%; display: grid; place-items: center; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 26px; position: relative; }
+  .logo b::after { content: ""; position: absolute; right: 1px; bottom: 3px; width: 8px; height: 8px; border-radius: 50%; background: var(--acc); }
+  .links { display: flex; gap: 34px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+  .links a { position: relative; min-height: 44px; display: inline-flex; align-items: center; }
+  .links a.on { color: var(--ink); }
+  .links a.on::after { content: ""; position: absolute; left: 0; right: 0; bottom: 2px; height: 2px; background: var(--acc); }
+  .nav .right { display: flex; gap: 8px; align-items: center; }
+  .nav .tel { font-size: 15px; color: var(--ink-2); padding: 0 12px; }
+  .nav .btn { height: 52px; border-radius: 999px; }
+
+  /* HERO (dark stage) */
+  .hero { position: relative; height: 900px; overflow: hidden; background: var(--dark); }
+  .giant { position: absolute; left: 0; right: 0; bottom: -96px; text-align: center; font-family: "Anton", sans-serif; font-size: 430px; line-height: 1; letter-spacing: 0.04em; color: var(--giant); user-select: none; }
+  .glow { position: absolute; width: 900px; height: 900px; right: -60px; top: 60px; background: radial-gradient(closest-side, var(--acc-glow), var(--acc-none)); }
+  .subj { position: absolute; right: 150px; top: 120px; width: 520px; height: 640px; background-position: 50% 55%;
+          -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, black 52%, transparent 100%); }
+  .badge { position: absolute; right: 120px; top: 150px; width: 150px; height: 150px; z-index: 3; }
+  .badge .ring { position: absolute; inset: 0; border-radius: 50%; background: var(--acc); }
+  .badge > svg { position: absolute; inset: 0; width: 150px; height: 150px; }
+  .badge text { font-size: 13.4px; font-weight: 800; letter-spacing: 0.2em; fill: var(--acc-ink); font-family: "Schibsted Grotesk", sans-serif; }
+  .badge .core { position: absolute; inset: 44px; border-radius: 50%; background: var(--acc-ink); color: var(--acc); display: grid; place-items: center; }
+  .copy { position: absolute; left: 64px; top: 170px; width: 610px; z-index: 4; }
+  .eyb { font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-2); }
+  .accl { font-family: "Instrument Serif", serif; font-style: italic; font-size: 50px; line-height: 1; color: var(--acc); margin-top: 30px; }
+  h1 { margin: 8px 0 0; font-size: 80px; line-height: 0.96; font-weight: 800; letter-spacing: -0.045em; }
+  .sub { margin: 26px 0 0; font-size: 20px; line-height: 1.5; color: var(--ink-2); max-width: 520px; }
+  .ctas { display: flex; gap: 12px; margin-top: 38px; align-items: center; }
+  .toggle { height: 64px; border-radius: 999px; background: var(--ink); color: var(--dark); display: inline-flex; align-items: center; gap: 22px; padding: 6px 6px 6px 28px; font-size: 18px; font-weight: 800; }
+  .knob { width: 52px; height: 52px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; }
+  .wa-r { width: 64px; height: 64px; border-radius: 50%; background: var(--wa); color: var(--wa-ink); display: grid; place-items: center; }
+  .rate { margin-top: 30px; display: flex; gap: 14px; align-items: center; font-size: 15px; color: var(--ink-2); }
+  .rate b { color: var(--ink); font-size: 18px; }
+  .stars { color: var(--acc); letter-spacing: 3px; font-size: 17px; }
+  .chip { position: absolute; right: 150px; top: 640px; z-index: 4; width: 280px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); padding: 18px 20px; border-radius: 4px; clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%); }
+  .chip small { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-3); }
+  .chip b { display: block; font-size: 22px; margin-top: 6px; }
+  .chip span { display: block; font-size: 15px; color: var(--acc); font-weight: 700; margin-top: 4px; }
+  .count { position: absolute; left: 64px; top: 760px; display: flex; align-items: center; gap: 18px; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; z-index: 4; }
+  .count i { width: 120px; height: 1px; background: var(--line-2); position: relative; }
+  .count i::before { content: ""; position: absolute; left: 0; top: -1px; width: 56px; height: 3px; background: var(--acc); }
+  .count span { color: var(--ink-3); }
+  .arrows { position: absolute; left: 330px; top: 746px; display: flex; gap: 10px; z-index: 4; }
+  .arrows div { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; color: var(--ink); }
+  .vind { position: absolute; right: 30px; top: 300px; display: flex; flex-direction: column; gap: 10px; z-index: 4; }
+  .vind i { width: 3px; height: 26px; background: var(--line-2); }
+  .vind i.on { background: var(--acc); height: 52px; }
+
+  /* MENU (tabs + typographic list) */
+  .menu { padding-top: 112px; padding-bottom: 112px; border-top: 1px solid var(--line); }
+  .menu .head { display: flex; justify-content: space-between; align-items: flex-end; }
+  .menu .head p { max-width: 360px; margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-2); }
+  .tabs { display: flex; gap: 0; margin-top: 46px; border-bottom: 1px solid var(--line); }
+  .tabs a { padding: 0 26px; height: 56px; display: flex; align-items: center; font-size: 16px; font-weight: 700; color: var(--ink-3); border-bottom: 3px solid transparent; margin-bottom: -1px; }
+  .tabs a.on { color: var(--ink); border-color: var(--acc); }
+  .mgrid { display: grid; grid-template-columns: 1fr 420px; gap: 64px; margin-top: 44px; }
+  .row { display: flex; align-items: baseline; gap: 16px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .row .n { font-size: 14px; font-weight: 700; color: var(--acc); width: 30px; }
+  .row h3 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
+  .row h3 em.s { font-size: 28px; }
+  .row .d { font-size: 15px; color: var(--ink-3); }
+  .row .lead { flex: 1; border-bottom: 1px dotted var(--line-2); transform: translateY(-6px); min-width: 40px; }
+  .row .p { font-size: 24px; font-weight: 800; white-space: nowrap; }
+  .row .p small { font-size: 14px; font-weight: 600; color: var(--ink-3); }
+  .mphoto { height: 100%; min-height: 520px; position: relative; }
+  .mphoto .cap { position: absolute; left: 16px; right: 16px; bottom: 16px; background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--line); padding: 16px 18px; font-size: 15px; color: var(--ink-2); border-radius: 2px; }
+  .mphoto .cap b { display: block; color: var(--ink); font-size: 18px; }
+  .note { margin-top: 26px; font-size: 15px; color: var(--ink-3); }
+
+  /* GROUP BRAAIS (outline cards) */
+  .groups { padding-top: 112px; padding-bottom: 112px; background: var(--dark); border-top: 1px solid var(--line); }
+  .gcards { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 0; margin-top: 54px; border: 1px solid var(--line); }
+  .gc { padding: 40px 36px; border-right: 1px solid var(--line); position: relative; display: flex; flex-direction: column; }
+  .gc:last-child { border-right: 0; }
+  .gc.feat { box-shadow: inset 0 0 0 2px var(--acc); background: radial-gradient(120% 90% at 0% 0%, var(--acc-soft), var(--acc-none) 60%); }
+  .gc .tag { align-self: flex-start; font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; background: var(--acc); color: var(--acc-ink); padding: 7px 12px; border-radius: 2px; margin-bottom: 20px; }
+  .gc .num { font-family: "Instrument Serif", serif; font-style: italic; font-size: 30px; color: var(--ink-3); margin-bottom: 18px; }
+  .gc h3 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.025em; }
+  .gc .pr { margin-top: 14px; font-size: 44px; font-weight: 800; letter-spacing: -0.03em; }
+  .gc .pr small { font-size: 16px; font-weight: 600; color: var(--ink-3); letter-spacing: 0; }
+  .gc ul { list-style: none; margin: 22px 0 30px; padding: 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+  .gc li { padding: 9px 0; border-top: 1px solid var(--line); display: flex; gap: 10px; }
+  .gc li::before { content: "—"; color: var(--acc); }
+  .gc .btn { margin-top: auto; justify-content: space-between; }
+
+  /* TESTIMONIAL */
+  .quote { display: grid; grid-template-columns: 500px 1fr; min-height: 640px; border-top: 1px solid var(--line); }
+  .quote .ph { position: relative; }
+  .quote .ph::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--shade-0) 60%, var(--paper)); }
+  .quote .txt { padding: 112px 64px 112px 56px; display: flex; flex-direction: column; justify-content: center; }
+  .quote blockquote { margin: 28px 0 0; font-family: "Instrument Serif", serif; font-size: 58px; line-height: 1.06; letter-spacing: -0.01em; }
+  .quote blockquote em { color: var(--acc); }
+  .who { margin-top: 36px; display: flex; gap: 18px; align-items: center; font-size: 16px; color: var(--ink-2); }
+  .who b { color: var(--ink); display: block; font-size: 18px; }
+  .who .sep { width: 1px; height: 44px; background: var(--line-2); }
+  .who .sc { font-size: 34px; font-weight: 800; color: var(--ink); }
+
+  /* GALLERY coverflow (board 10) */
+  .gal { padding-top: 112px; padding-bottom: 112px; border-top: 1px solid var(--line); overflow: hidden; text-align: center; }
+  .gal .lbl { justify-content: center; }
+  .flow { position: relative; height: 470px; margin-top: 56px; }
+  .flow .c { position: absolute; top: 50%; left: 50%; border-radius: 4px; box-shadow: 0 30px 60px var(--shade); }
+  .flow .c0 { width: 420px; height: 440px; transform: translate(-50%, -50%); z-index: 3; }
+  .flow .c1 { width: 330px; height: 360px; transform: translate(calc(-50% - 330px), -50%) perspective(900px) rotateY(22deg); z-index: 2; filter: brightness(0.6); }
+  .flow .c2 { width: 330px; height: 360px; transform: translate(calc(-50% + 330px), -50%) perspective(900px) rotateY(-22deg); z-index: 2; filter: brightness(0.6); }
+  .flow .c3 { width: 260px; height: 290px; transform: translate(calc(-50% - 580px), -50%) perspective(900px) rotateY(30deg); z-index: 1; filter: brightness(0.35); }
+  .flow .c4 { width: 260px; height: 290px; transform: translate(calc(-50% + 580px), -50%) perspective(900px) rotateY(-30deg); z-index: 1; filter: brightness(0.35); }
+  .gbar { margin: 30px auto 0; width: 560px; height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px 0 24px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(14px); border-radius: 999px; }
+  .gbar .t { font-size: 16px; font-weight: 700; text-align: left; }
+  .gbar .t span { color: var(--ink-3); font-weight: 600; margin-left: 10px; }
+  .gbar .ctl { display: flex; gap: 8px; align-items: center; }
+  .gbar .ctl div { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line-2); display: grid; place-items: center; }
+  .gbar .ctl .k { font-size: 14px; color: var(--ink-3); padding: 0 8px; width: auto; border: 0; }
+
+  /* HOURS + MAP */
+  .find { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; padding-top: 112px; padding-bottom: 112px; border-top: 1px solid var(--line); }
+  .hours { margin-top: 34px; border-top: 1px solid var(--line); }
+  .hours div { display: flex; justify-content: space-between; padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 18px; }
+  .hours div span { color: var(--ink-2); }
+  .hours div.today { color: var(--acc); font-weight: 700; }
+  .hours div.today span { color: var(--acc); }
+  .addr { margin-top: 26px; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+  .addr b { color: var(--ink); }
+  .map { position: relative; background: var(--panel); border: 1px solid var(--line); min-height: 520px; overflow: hidden;
+         background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px; }
+  .map .road { position: absolute; background: var(--panel-2); }
+  .map .r1 { left: -40px; right: -40px; top: 230px; height: 34px; transform: rotate(-12deg); }
+  .map .r2 { top: -40px; bottom: -40px; left: 300px; width: 26px; transform: rotate(8deg); }
+  .map .r3 { left: -40px; right: -40px; top: 410px; height: 20px; transform: rotate(4deg); }
+  .map .rn { position: absolute; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-3); }
+  .map .pin { position: absolute; left: 280px; top: 180px; width: 56px; height: 56px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: var(--acc); box-shadow: 0 0 0 14px var(--acc-soft), 0 0 80px var(--acc-glow); }
+  .map .pcard { position: absolute; left: 360px; top: 140px; background: var(--dark); border: 1px solid var(--line-2); padding: 14px 18px; font-size: 15px; color: var(--ink-2); border-radius: 2px; }
+  .map .pcard b { display: block; color: var(--ink); font-size: 17px; }
+  .map .dir { position: absolute; left: 24px; bottom: 24px; }
+
+  /* GIANT CTA */
+  .gcta { position: relative; padding: 120px 64px 96px; border-top: 1px solid var(--line); overflow: hidden; background: var(--dark); }
+  .gcta .glow2 { position: absolute; width: 1100px; height: 700px; left: 90px; top: 80px; background: radial-gradient(closest-side, var(--acc-soft), var(--acc-none)); }
+  .gcta .big { position: relative; font-family: "Anton", sans-serif; font-size: 230px; line-height: 0.9; letter-spacing: -0.005em; text-transform: uppercase; }
+  .gcta .big em.s { text-transform: none; font-size: 240px; }
+  .gcta .row2 { position: relative; display: flex; justify-content: space-between; align-items: flex-end; margin-top: 44px; }
+  .gcta p { margin: 0; max-width: 440px; font-size: 19px; line-height: 1.5; color: var(--ink-2); }
+  .gcta .ctas { margin-top: 0; }
+  footer { display: flex; justify-content: space-between; align-items: center; padding: 30px 64px 40px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); background: var(--dark); }
+  footer b { color: var(--ink); }
+</style></head>
+<body>
+
+<header class="hero">
+  <div class="giant" aria-hidden="true">EMBER</div>
+  <div class="glow"></div>
+  <div class="subj photo" role="img" aria-label="Rump steaks grilling over glowing coals" style="background-image: url('../../stock/restaurant/braai-meat.jpg')"></div>
+  <nav class="nav">
+    <a class="logo" href="#"><b>e</b>Ember Kitchen</a>
+    <div class="links"><a class="on" href="#menu">Braai menu</a><a href="#menu">Steaks</a><a href="#groups">Group braais</a><a href="#find">Hours &amp; parking</a></div>
+    <div class="right"><span class="tel">021 447 3190</span><a class="btn pri" href="#book">Book a table <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </nav>
+  <div class="badge" aria-hidden="true">
+    <div class="ring"></div>
+    <svg viewBox="0 0 150 150"><defs><path id="cir" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#cir">SEKELBOS COALS · WOODSTOCK · OPEN FIRE ·</textPath></text></svg>
+    <div class="core"><svg class="f" viewBox="0 0 24 24"><path d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.4 1.2-3.9 2.4-5 .1 1.6.7 2.6 1.6 3 .3-3.2-.5-6.3 1-9z"/></svg></div>
+  </div>
+  <div class="copy">
+    <div class="eyb">Ember Kitchen · Braai &amp; grill in Woodstock</div>
+    <div class="accl">Cooked over real coals,</div>
+    <h1>Braai restaurant in Cape Town.</h1>
+    <p class="sub">Steaks, boerewors and lamb chops grilled on sekelbos coals in Woodstock. Mains from R165, two sides included.</p>
+    <div class="ctas">
+      <a class="toggle" href="#book">Book a table<span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="wa-r" href="#" aria-label="Book on WhatsApp"><svg class="f" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+    </div>
+    <div class="rate"><span class="stars" aria-hidden="true">★★★★★</span><b>4.8</b>from 1,240 Google reviews</div>
+  </div>
+  <div class="chip"><small>Tonight · Table for 4</small><b>19:30 is still open</b><span>Hold it for 15 min →</span></div>
+  <div class="vind" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div>
+  <div class="count" aria-hidden="true">02 <i></i><span>04</span></div>
+  <div class="arrows" aria-hidden="true"><div><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+</header>
+
+<section class="menu wrap" id="menu">
+  <div class="head">
+    <div><div class="lbl">The menu</div><h2>Steak &amp; braai prices<br><em class="s">in Cape Town</em></h2></div>
+    <p>Every cut aged 21 days, cooked to order over coals, never gas.</p>
+  </div>
+  <div class="tabs"><a class="on" href="#">Steaks</a><a href="#">Braai platters</a><a href="#">Sides &amp; pap</a><a href="#">Kids</a><a href="#">Desserts</a></div>
+  <div class="mgrid">
+    <div>
+      <div class="row"><span class="n">01</span><div><h3>Rump</h3><div class="d">300g · chimichurri or monkey-gland</div></div><span class="lead"></span><span class="p">R185</span></div>
+      <div class="row"><span class="n">02</span><div><h3>Sirloin</h3><div class="d">300g · fat cap rendered on the coals</div></div><span class="lead"></span><span class="p">R205</span></div>
+      <div class="row"><span class="n">03</span><div><h3>Ribeye <em class="s">on the bone</em></h3><div class="d">400g · house salt rub</div></div><span class="lead"></span><span class="p">R289</span></div>
+      <div class="row"><span class="n">04</span><div><h3>T-bone</h3><div class="d">500g · for the hungry one</div></div><span class="lead"></span><span class="p">R265</span></div>
+      <div class="row"><span class="n">05</span><div><h3>Boerewors coil</h3><div class="d">400g · Karoo lamb &amp; beef</div></div><span class="lead"></span><span class="p">R165</span></div>
+      <div class="row"><span class="n">06</span><div><h3>Lamb chops</h3><div class="d">3 chops · rosemary &amp; braai salt</div></div><span class="lead"></span><span class="p">R235</span></div>
+      <div class="note">All steaks come with two sides: pap &amp; sous, braaibroodjie, chakalaka or chips.</div>
+    </div>
+    <div class="mphoto photo" role="img" aria-label="A T-bone steak on the grill with smoke" style="background-image: url('../../stock/restaurant/steak.jpg')">
+      <div class="cap"><b>Chef's cut this week</b>Dry-aged ribeye, 400g · R289</div>
+    </div>
+  </div>
+</section>
+
+<section class="groups wrap" id="groups">
+  <div class="lbl">Group braais</div>
+  <h2>Group braais for <em class="s">10 to 60</em> guests</h2>
+  <div class="gcards">
+    <div class="gc feat">
+      <span class="tag">Most booked</span>
+      <h3>Full fire feast</h3>
+      <div class="pr">R420 <small>/ guest</small></div>
+      <ul><li>Rump, boerewors, chicken sosaties</li><li>Four sides, braaibroodjies, malva pudding</li><li>Your own braai master for the night</li></ul>
+      <a class="btn pri" href="#book">Book the fire feast <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gc">
+      <div class="num">01</div>
+      <h3>Backyard braai</h3>
+      <div class="pr">R295 <small>/ guest</small></div>
+      <ul><li>Boerewors, chicken, pork chops</li><li>Pap &amp; sous, salads, rolls</li><li>Birthdays, teams, small year-ends</li></ul>
+      <a class="btn out" href="#book">Book backyard braai <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="gc">
+      <div class="num">02</div>
+      <h3>Lamb on the spit</h3>
+      <div class="pr">R560 <small>/ guest</small></div>
+      <ul><li>Whole Karoo lamb, slow-turned 6 hours</li><li>Six sides and dessert table</li><li>From 30 guests, year-end favourite</li></ul>
+      <a class="btn out" href="#book">Book the lamb spit <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="ph photo" role="img" aria-label="Boerewors and chops on an outdoor braai at sunset" style="background-image: url('../../stock/restaurant/sunset-grill.jpg'); background-position: 50% 80%"></div>
+  <div class="txt">
+    <div class="lbl">Guest review</div>
+    <blockquote>&ldquo;The lamb chops tasted like my oom&rsquo;s braai in the Karoo. <em>We&rsquo;ve booked our year-end here.</em>&rdquo;</blockquote>
+    <div class="who"><div><b>Thandi M.</b>Observatory · team of 24</div><span class="sep"></span><div><span class="sc">4.8</span> / 5 on Google</div></div>
+  </div>
+</section>
+
+<section class="gal wrap">
+  <div class="lbl">Inside Ember</div>
+  <h2>The fire pit, <em class="s">the room,</em> the food</h2>
+  <div class="flow">
+    <div class="c c3 photo" role="img" aria-label="Restaurant interior" style="background-image: url('../../stock/restaurant/interior.jpg')"></div>
+    <div class="c c4 photo" role="img" aria-label="Steak on the grill" style="background-image: url('../../stock/restaurant/steak.jpg')"></div>
+    <div class="c c1 photo" role="img" aria-label="Boerewors and chops on the grill" style="background-image: url('../../stock/restaurant/braai-coals.jpg')"></div>
+    <div class="c c2 photo" role="img" aria-label="Outdoor braai at sunset" style="background-image: url('../../stock/restaurant/sunset-grill.jpg')"></div>
+    <div class="c c0 photo" role="img" aria-label="Flames rising from the fire pit" style="background-image: url('../../stock/restaurant/flames.jpg'); background-position: 30% 50%"></div>
+  </div>
+  <div class="gbar"><div class="t">The sekelbos fire pit<span>Lit at 16:00 daily</span></div><div class="ctl"><span class="k">03 / 05</span><div aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div></div>
+</section>
+
+<section class="find wrap" id="find">
+  <div>
+    <div class="lbl">Hours &amp; parking</div>
+    <h2>Find us <em class="s">in Woodstock</em></h2>
+    <div class="hours">
+      <div><span>Monday</span>Closed</div>
+      <div class="today"><span>Tue – Thu · today</span>17:00 – 22:00</div>
+      <div><span>Friday &amp; Saturday</span>12:00 – 23:00</div>
+      <div><span>Sunday lunch</span>12:00 – 16:00</div>
+    </div>
+    <div class="addr"><b>88 Albert Road, Woodstock, Cape Town</b><br>Free secure parking behind the building · 7 min from the CBD</div>
+  </div>
+  <div class="map" role="img" aria-label="Map showing Ember Kitchen on Albert Road, Woodstock">
+    <div class="road r1"></div><div class="road r2"></div><div class="road r3"></div>
+    <span class="rn" style="left: 40px; top: 192px">Albert Rd</span>
+    <span class="rn" style="left: 380px; top: 380px">Victoria Rd</span>
+    <div class="pin"></div>
+    <div class="pcard"><b>Ember Kitchen</b>Parking at the back</div>
+    <a class="btn out dir" href="#">Get directions <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+<section class="gcta" id="book">
+  <div class="glow2"></div>
+  <div class="big" aria-hidden="true">The fire&rsquo;s <em class="s">lit.</em><br>Pull up a chair</div>
+  <div class="row2">
+    <p>Tables tonight or group braais: we confirm every booking within 10 minutes.</p>
+    <div class="ctas">
+      <a class="toggle" href="#">Book a table<span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn wa" href="#"><svg class="f" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp us</a>
+    </div>
+  </div>
+</section>
+<footer><span><b>Ember Kitchen</b> · Braai &amp; grill restaurant, Woodstock, Cape Town</span><span>Concept by CAAS Studios · © 2026</span></footer>
+</body></html>

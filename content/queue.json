@@ -723,16 +723,39 @@
       "hook": "Would you hire this roofer from his site?",
       "metricool_id": 460443630,
       "scheduled": "2026-12-09T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "before-after",
       "slug": "restaurant",
       "brand": "Ember Kitchen",
       "industry": "braai & grill restaurant",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-10-before-after-restaurant",
+      "palette": "sand",
+      "accent": "#FF6A2B",
+      "dark": "#120D0A",
+      "ui_ref": "03+01+04",
+      "ui_sections": {
+        "gallery": "10"
+      },
+      "layout": "dark-mono",
+      "sections": [
+        "menu-tabs",
+        "outline-cards",
+        "one-big-testimonial",
+        "gallery-coverflow",
+        "hours-map",
+        "giant-type-cta"
+      ],
+      "font": "mixed",
+      "shape": "sharp",
+      "mode": "dark",
+      "music": "house",
+      "seo_h1": "Braai restaurant in Cape Town",
+      "stock": "restaurant"
+    }
+  ],
+  "queue": [
     {
       "format": "ab",
       "slug": "beauty-salon",
