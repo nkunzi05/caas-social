@@ -786,7 +786,11 @@
       "mode": "tinted",
       "music": "lofi",
       "seo_h1": "Nail salon in Sea Point",
-      "stock": "beauty-salon"
+      "stock": "beauty-salon",
+      "type": "reel",
+      "hook": "Which salon card gets more bookings: A or B?",
+      "metricool_id": 463550626,
+      "scheduled": "2026-12-11T10:30:00+02:00"
     }
   ],
   "queue": [
