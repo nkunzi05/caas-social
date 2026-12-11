@@ -178,3 +178,7 @@ florist/shop-interior.jpg | https://images.unsplash.com/photo-1639696194673-67b8
 florist/dark-vase.jpg | https://images.unsplash.com/photo-1608656218680-e8be81ce71d7 | https://unsplash.com/photos/white-and-purple-flowers-in-black-vase-PTLBXS2zM0o
 florist/white-bouquet.jpg | https://images.unsplash.com/photo-1718568698986-eb9045432622 | https://unsplash.com/photos/a-woman-holding-a-bouquet-of-white-flowers-j9FK_ATSe2I
 florist/peony-bucket.jpg | https://images.unsplash.com/photo-1589243853654-393fcf7c870b | https://unsplash.com/photos/pink-roses-and-peony-buds-in-a-rustic-metal-bucket-AiTE9NFQZ3I
+beauty-salon/salon-arches.jpg | https://images.unsplash.com/photo-1781450090585-1a511b7066d9 | https://unsplash.com/photos/a-modern-hair-salon-interior-with-stylish-chairs-and-mirrors-_Fy7Kq0w6OI
+beauty-salon/dark-nails.jpg | https://images.unsplash.com/photo-1604654894610-df63bc536371 | https://unsplash.com/photos/hand-with-black-and-tortoiseshell-nails-tXwBDZS2JxQ
+beauty-salon/hand-massage.jpg | https://images.unsplash.com/photo-1757689314932-bec6e9c39e51 | https://unsplash.com/photos/hands-massaging-a-persons-forearm-with-gentle-pressure-YBfzGCJjLuI
+beauty-salon/nail-tool.jpg | https://images.unsplash.com/photo-1613457492120-4fcfbb7c3a5b | https://unsplash.com/photos/person-holding-black-and-silver-hand-tool-GWB-DSNc1YI
