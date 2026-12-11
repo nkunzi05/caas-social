@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nail Salon in Sea Point, Cape Town | Velvet Room</title>
+<meta name="description" content="Nail and beauty salon in Sea Point, Cape Town. Gel manicures from R320, BIAB, pedicures, lashes and brows by senior techs. Book a slot online or on WhatsApp.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: inset-card · font: serif (Instrument Serif display + Schibsted body) · shape: round · mode: tinted (pale lilac page, aubergine hero card)
+     Hero: boards 03 (subject on a matching dark ground, italic accent over a bold line with a full stop, 02/04 counter, outline arrows, dot pagination, logo letter + accent dot)
+         + 01 (floating glass pill nav with accent underline, glow behind the subject, toggle CTA with round WhatsApp knob, rotating-text badge, vertical indicators)
+         + 06 (duotone subject over a big accent circle, a smaller circle cut by the bottom edge, 01 — 03 progress line)
+     Hero booking card = version B from slide1.
+     Sections: treatment tabs · price comparison table (board 08 featured glow) · gallery masonry · founder quote · horizontal timeline · booking form */
+  :root {
+    --ink: #1E1428; --ink-2: #463B52; --ink-3: #5E536B; --paper: #F1ECF7; --paper-2: #E6DEF1; --line: #D4C9E2; --white: #FFFFFF;
+    --acc: #6B3FD4; --acc-ink: #FFFFFF; --acc-2: #C9B5FF; --acc-2-ink: #1E1428; --acc-soft: #E4DAFB;
+    --dark: #150F1E; --dark-2: #211833; --dark-3: #2E2346; --on-dark: #F6F2FB; --on-dark-2: #C2B8D2; --dark-line: #3A2F52;
+    --glass: rgba(21,15,30,0.66); --glass-line: rgba(246,242,251,0.18); --glass-hi: rgba(246,242,251,0.08);
+    --glow: radial-gradient(closest-side, rgba(150,110,255,0.55), rgba(150,110,255,0.14) 62%, rgba(150,110,255,0) 100%);
+    --feat-glow: radial-gradient(90% 60% at 50% 100%, rgba(150,110,255,0.55), rgba(150,110,255,0) 70%);
+    --mask: radial-gradient(58% 52% at 50% 50%, rgba(0,0,0,1) 55%, rgba(0,0,0,0) 100%);
+    --shade-card: linear-gradient(180deg, rgba(21,15,30,0.82) 0%, rgba(21,15,30,0.10) 38%, rgba(21,15,30,0.20) 55%, rgba(21,15,30,0.94) 100%);
+    --shade-cap: linear-gradient(180deg, rgba(21,15,30,0) 40%, rgba(21,15,30,0.88) 100%);
+    --sh: rgba(21,15,30,0.40); --sh-soft: rgba(30,20,40,0.12);
+    --glow-sh: rgba(150,110,255,0.55); --wa: #25D366; --wa-ink: #072B14; --star: #FFC94D;
+    --r: 28px; --r-s: 18px; --g: 64px;
+  }
+  * { box-sizing: border-box; } html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); font-family: "Schibsted Grotesk", sans-serif; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+  .photo { background-size: cover; background-position: center; }
+  .sf { font-family: "Instrument Serif", serif; font-weight: 400; letter-spacing: -0.01em; }
+  .it { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; }
+  svg.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 56px; padding: 0 28px; border-radius: 999px; font-weight: 700; font-size: 17px; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .btn.ink { background: var(--ink); color: var(--white); }
+  .btn.lil { background: var(--acc-2); color: var(--acc-2-ink); }
+  .btn.out { border: 1.5px solid var(--line); color: var(--ink); }
+  .wa { width: 56px; height: 56px; border-radius: 50%; background: var(--wa); display: inline-flex; align-items: center; justify-content: center; flex: none; }
+  .wa svg { width: 26px; height: 26px; fill: var(--wa-ink); }
+  .lab { font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-3); }
+  .lab b { color: var(--acc); }
+  h2 { margin: 14px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 72px; line-height: 0.98; letter-spacing: -0.02em; }
+  h2 em { font-style: italic; color: var(--acc); }
+  section { padding: 104px var(--g); }
+
+  /* ---------- TOP NAV (floating pill above the inset card) ---------- */
+  .top { padding: 24px 24px 0; }
+  nav.pill { height: 76px; border-radius: 999px; background: var(--white); box-shadow: 0 10px 30px var(--sh-soft);
+             display: flex; align-items: center; padding: 0 10px 0 30px; }
+  .logo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; min-height: 44px; }
+  .logo .m { font-family: "Instrument Serif", serif; font-size: 40px; line-height: 1; font-weight: 400; }
+  .logo .m i { color: var(--acc); font-style: normal; }
+  nav.pill ul { list-style: none; display: flex; gap: 34px; margin: 0 auto; padding: 0; font-size: 16px; color: var(--ink-2); }
+  nav.pill li { position: relative; }
+  nav.pill li.on { color: var(--ink); font-weight: 700; }
+  nav.pill li.on::after { content: ""; position: absolute; left: 0; width: 22px; height: 3px; border-radius: 2px; bottom: -10px; background: var(--acc); }
+  nav.pill .btn { height: 56px; }
+
+  /* ---------- HERO: inset rounded card ---------- */
+  .hero { margin: 18px 24px 0; height: 860px; border-radius: 40px; background: var(--dark); color: var(--on-dark); position: relative; overflow: hidden; }
+  .circle { position: absolute; width: 600px; height: 600px; border-radius: 50%; left: 440px; top: 110px; background: var(--acc); }
+  .circle.sm { width: 260px; height: 260px; left: 900px; top: 700px; background: var(--dark-3); }
+  .glow { position: absolute; width: 900px; height: 900px; left: 290px; top: -40px; background: var(--glow); }
+  .subject { position: absolute; left: 440px; top: 110px; width: 600px; height: 600px; border-radius: 50%; background-size: 150%; background-position: 92% 48%; mix-blend-mode: luminosity; filter: contrast(1.15) brightness(1.05); }
+  .copy { position: absolute; left: 56px; top: 92px; width: 470px; z-index: 3; }
+  .eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--on-dark-2); }
+  .eyebrow b { color: var(--acc-2); }
+  .accent { display: block; margin-top: 30px; font-size: 64px; line-height: 1; color: var(--acc-2); }
+  h1 { margin: 4px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 104px; line-height: 0.92; letter-spacing: -0.02em; color: var(--on-dark); }
+  .sub { margin: 28px 0 0; font-size: 19px; line-height: 1.5; color: var(--on-dark-2); max-width: 370px; }
+  .sub b { color: var(--on-dark); }
+  .toggle { margin-top: 34px; display: inline-flex; align-items: center; height: 64px; border-radius: 999px; background: var(--acc-2); color: var(--acc-2-ink); padding: 0 6px 0 30px; font-weight: 800; font-size: 18px; }
+  .toggle .wa { width: 52px; height: 52px; margin-left: 22px; }
+  .rate { margin-top: 22px; font-size: 16px; color: var(--on-dark-2); display: flex; align-items: center; gap: 10px; }
+  .rate b { color: var(--on-dark); } .rate .st { color: var(--star); letter-spacing: 2px; }
+  /* version B booking card */
+  .bcard { position: absolute; right: 56px; top: 92px; width: 330px; height: 560px; border-radius: var(--r); overflow: hidden; z-index: 4; box-shadow: 0 30px 70px var(--sh); }
+  .bcard .ph { position: absolute; inset: 0; background-position: 50% 40%; }
+  .bcard .sh { position: absolute; inset: 0; background: var(--shade-card); }
+  .bcard .tp { position: absolute; left: 24px; right: 24px; top: 22px; }
+  .chip { display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--acc-2); color: var(--acc-2-ink); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+  .bcard .t { margin-top: 14px; font-size: 24px; font-weight: 800; letter-spacing: -0.01em; }
+  .bcard .pr { font-family: "Instrument Serif", serif; font-size: 58px; line-height: 1; margin-top: 6px; }
+  .bcard .pr span { font-family: "Schibsted Grotesk", sans-serif; font-size: 16px; color: var(--on-dark-2); }
+  .bcard .bt { position: absolute; left: 14px; right: 14px; bottom: 14px; display: flex; flex-direction: column; gap: 12px; }
+  .glass { border-radius: 20px; background: var(--glass); border: 1px solid var(--glass-line); backdrop-filter: blur(14px); padding: 18px 18px; }
+  .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 10px; font-size: 15px; color: var(--on-dark); }
+  .feat div { display: flex; align-items: center; gap: 8px; }
+  .feat svg.i { color: var(--acc-2); width: 20px; height: 20px; }
+  .bcard .btn { width: 100%; background: var(--white); color: var(--ink); height: 60px; }
+  /* 03 / 01 / 06 details */
+  .badge { position: absolute; left: 360px; top: 640px; width: 150px; height: 150px; z-index: 5; }
+  .badge svg { width: 150px; height: 150px; }
+  .badge text { font-size: 13.4px; font-weight: 700; letter-spacing: 3.2px; fill: var(--on-dark); text-transform: uppercase; }
+  .badge .core svg { width: 26px; height: 26px; stroke-width: 2.4; }
+  .badge .core { position: absolute; left: 47px; top: 47px; width: 56px; height: 56px; border-radius: 50%; background: var(--acc-2); color: var(--acc-2-ink); display: flex; align-items: center; justify-content: center; }
+  .count { position: absolute; left: 56px; bottom: 44px; display: flex; align-items: center; gap: 16px; font-size: 15px; font-weight: 700; color: var(--on-dark-2); z-index: 3; }
+  .count b { color: var(--acc-2); font-size: 18px; }
+  .count .ln { width: 120px; height: 2px; background: var(--dark-line); position: relative; }
+  .count .ln::before { content: ""; position: absolute; left: 0; top: 0; width: 40px; height: 2px; background: var(--acc-2); }
+  .arrows { position: absolute; right: 56px; bottom: 36px; display: flex; gap: 12px; z-index: 3; }
+  .arrows span { width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid var(--glass-line); display: flex; align-items: center; justify-content: center; color: var(--on-dark); }
+  .dots { position: absolute; left: 50%; bottom: 52px; transform: translateX(-50%); display: flex; gap: 10px; z-index: 3; }
+  .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--dark-line); }
+  .dots i.on { width: 28px; border-radius: 4px; background: var(--acc-2); }
+  .vind { position: absolute; right: 22px; top: 300px; display: flex; flex-direction: column; gap: 10px; z-index: 3; }
+  .vind i { width: 3px; height: 22px; border-radius: 2px; background: var(--dark-line); }
+  .vind i.on { height: 44px; background: var(--acc-2); }
+
+  /* ---------- TRUST STRIP ---------- */
+  /* strip removed */ .x-strip { display: flex; justify-content: space-between; align-items: center; padding: 34px 88px 0; font-size: 16px; color: var(--ink-2); }
+  /* strip removed */ .x-strip div { display: flex; align-items: center; gap: 10px; }
+  /* strip removed */ .x-strip b { color: var(--ink); }
+  /* strip removed */ .x-strip svg.i { color: var(--acc); }
+
+  /* ---------- TREATMENT TABS ---------- */
+  .tabs-head { display: flex; justify-content: space-between; align-items: flex-end; }
+  .tabs { display: flex; gap: 10px; background: var(--white); padding: 8px; border-radius: 999px; box-shadow: 0 6px 20px var(--sh-soft); }
+  .tabs span { height: 48px; padding: 0 22px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 16px; font-weight: 700; color: var(--ink-2); }
+  .tabs span.on { background: var(--ink); color: var(--white); }
+  .tpanel { margin-top: 48px; display: grid; grid-template-columns: 1fr 460px; gap: 32px; }
+  .tlist { background: var(--white); border-radius: var(--r); padding: 12px 36px; }
+  .trow { display: grid; grid-template-columns: 1fr auto auto; gap: 28px; align-items: center; padding: 26px 0; border-bottom: 1px solid var(--line); }
+  .trow:last-child { border-bottom: 0; }
+  .trow h3 { margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
+  .trow p { margin: 6px 0 0; font-size: 16px; color: var(--ink-3); }
+  .trow .min { font-size: 15px; color: var(--ink-3); display: flex; align-items: center; gap: 6px; }
+  .trow .p { font-family: "Instrument Serif", serif; font-size: 40px; line-height: 1; min-width: 110px; text-align: right; }
+  .trow .p small { display: block; font-family: "Schibsted Grotesk", sans-serif; font-size: 13px; color: var(--ink-3); }
+  .tphoto { border-radius: var(--r); position: relative; overflow: hidden; background-position: 50% 45%; }
+  .tphoto .cap { position: absolute; left: 16px; right: 16px; bottom: 16px; border-radius: 20px; background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--glass-line); color: var(--on-dark); padding: 18px 20px; font-size: 16px; line-height: 1.45; }
+  .tphoto .cap b { display: block; font-size: 19px; margin-bottom: 4px; }
+
+  /* ---------- PRICE COMPARISON (board 08) ---------- */
+  .prices { background: var(--dark); color: var(--on-dark); margin: 0 24px; border-radius: 40px; text-align: center; position: relative; overflow: hidden; }
+  .prices .lab { color: var(--on-dark-2); } .prices .lab b { color: var(--acc-2); }
+  .prices h2 { color: var(--on-dark); } .prices h2 em { color: var(--acc-2); }
+  .seg { margin: 30px auto 0; display: inline-flex; padding: 6px; border-radius: 999px; background: var(--dark-2); border: 1px solid var(--dark-line); }
+  .seg span { height: 46px; padding: 0 24px; border-radius: 999px; display: inline-flex; align-items: center; font-size: 15px; font-weight: 700; color: var(--on-dark-2); }
+  .seg span.on { background: var(--acc-2); color: var(--acc-2-ink); box-shadow: 0 0 30px var(--glow-sh); }
+  .ptable { margin-top: 52px; display: grid; grid-template-columns: 1.25fr 1fr 1fr 1fr; text-align: left; position: relative; }
+  .ptable .c { padding: 22px 24px; border-bottom: 1px solid var(--dark-line); font-size: 16px; color: var(--on-dark-2); display: flex; align-items: center; gap: 10px; }
+  .ptable .c.k { color: var(--on-dark); font-weight: 600; }
+  .ptable .c.h { flex-direction: column; align-items: flex-start; gap: 4px; border-bottom: 0; padding-top: 34px; }
+  .ptable .h .n { font-size: 15px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-dark-2); }
+  .ptable .h .v { font-family: "Instrument Serif", serif; font-size: 58px; line-height: 1; color: var(--on-dark); }
+  .ptable .h .v span { font-family: "Schibsted Grotesk", sans-serif; font-size: 15px; color: var(--on-dark-2); }
+  .ptable .f { background: var(--dark-2); }
+  .ptable .f.h { border-radius: 26px 26px 0 0; }
+  .ptable .f.last { border-radius: 0 0 26px 26px; border-bottom: 0; background: var(--feat-glow), var(--dark-2); }
+  .ptable .ok { color: var(--acc-2); }
+  .ptable .no { color: var(--dark-line); }
+  .ptable .btn { height: 52px; padding: 0 22px; font-size: 16px; }
+  .ptable .btn.ghost { border: 1.5px solid var(--glass-line); color: var(--on-dark); }
+  .ptable .flag { display: inline-flex; height: 30px; padding: 0 12px; border-radius: 999px; background: var(--acc-2); color: var(--acc-2-ink); font-size: 13px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; align-items: center; margin-bottom: 8px; }
+  .pnote { margin-top: 30px; font-size: 15px; color: var(--on-dark-2); }
+
+  /* ---------- GALLERY MASONRY ---------- */
+  .gal-head { display: flex; justify-content: space-between; align-items: flex-end; }
+  .masonry { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 250px 250px 250px; gap: 18px; }
+  .masonry .m { border-radius: var(--r-s); position: relative; overflow: hidden; }
+  .masonry .m .cp { position: absolute; inset: 0; background: var(--shade-cap); }
+  .masonry .m span { position: absolute; left: 18px; bottom: 16px; color: var(--on-dark); font-size: 16px; font-weight: 700; }
+  .masonry .m span small { display: block; font-weight: 500; font-size: 14px; color: var(--on-dark-2); }
+  .m1 { grid-row: 1 / 3; } .m3 { grid-column: 3 / 5; } .m4 { grid-row: 2 / 4; grid-column: 3; } .m6 { grid-column: 1 / 3; } .m7 { grid-row: 2 / 4; grid-column: 4; }
+  .m.txt { background: var(--acc); color: var(--acc-ink); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; }
+  .m.txt .big { font-family: "Instrument Serif", serif; font-size: 76px; line-height: 0.9; }
+  .m.txt p { margin: 0; font-size: 16px; line-height: 1.4; }
+
+  /* ---------- FOUNDER QUOTE ---------- */
+  .founder { display: grid; grid-template-columns: 480px 1fr; gap: 72px; align-items: center; padding-top: 24px; padding-bottom: 120px; }
+  .fphoto { height: 560px; border-radius: 240px 240px var(--r) var(--r); background-position: 55% 50%; }
+  .fq { font-family: "Instrument Serif", serif; font-size: 54px; line-height: 1.08; letter-spacing: -0.01em; margin: 22px 0 0; }
+  .fq em { color: var(--acc); }
+  .fby { margin-top: 30px; display: flex; align-items: center; gap: 16px; font-size: 17px; color: var(--ink-2); }
+  .fby .av { width: 52px; height: 52px; border-radius: 50%; background: var(--acc-soft); color: var(--acc); display: flex; align-items: center; justify-content: center; font-family: "Instrument Serif", serif; font-size: 26px; }
+  .fby b { color: var(--ink); display: block; }
+  .facts { margin-top: 36px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .facts span { height: 44px; padding: 0 18px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+  .facts svg.i { color: var(--acc); width: 18px; height: 18px; }
+
+  /* ---------- HORIZONTAL TIMELINE ---------- */
+  .tl { margin-top: 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; position: relative; }
+  .tl::before { content: ""; position: absolute; left: 30px; right: 30px; top: 30px; height: 2px; background: var(--line); }
+  .tl .s { position: relative; }
+  .tl .dot { width: 60px; height: 60px; border-radius: 50%; background: var(--white); border: 2px solid var(--acc); display: flex; align-items: center; justify-content: center; font-family: "Instrument Serif", serif; font-size: 28px; color: var(--acc); position: relative; }
+  .tl .s:first-child .dot { background: var(--acc); color: var(--acc-ink); }
+  .tl h3 { margin: 26px 0 0; font-size: 22px; font-weight: 700; }
+  .tl p { margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink-3); }
+  .tl .tm { margin-top: 14px; font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc); }
+
+  /* ---------- BOOKING FORM (split inset card) ---------- */
+  .book { margin: 0 24px; border-radius: 40px; background: var(--white); display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; padding: 0; }
+  .book .l { padding: 80px 56px; }
+  .book .l h2 { font-size: 68px; }
+  .book .l p { margin: 22px 0 0; font-size: 18px; line-height: 1.55; color: var(--ink-2); max-width: 440px; }
+  .form { margin-top: 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fld { height: 64px; border-radius: var(--r-s); border: 1.5px solid var(--line); padding: 10px 18px; display: flex; flex-direction: column; justify-content: center; }
+  .fld small { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+  .fld span { font-size: 17px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+  .fld.w { grid-column: 1 / 3; }
+  .form .row { grid-column: 1 / 3; display: flex; gap: 14px; margin-top: 6px; }
+  .form .row .btn.acc { flex: 1; height: 64px; font-size: 18px; }
+  .form .row .btn.wab { height: 64px; background: var(--wa); color: var(--wa-ink); }
+  .book .r { position: relative; background-position: 50% 50%; min-height: 720px; }
+  .book .r .hours { position: absolute; left: 28px; right: 28px; bottom: 28px; border-radius: 24px; background: var(--glass); backdrop-filter: blur(14px); border: 1px solid var(--glass-line); color: var(--on-dark); padding: 24px 26px; }
+  .hours h3 { margin: 0 0 12px; font-size: 18px; }
+  .hours .hr { display: flex; justify-content: space-between; font-size: 16px; padding: 6px 0; color: var(--on-dark-2); }
+  .hours .hr b { color: var(--on-dark); }
+
+  /* ---------- FOOTER ---------- */
+  footer { padding: 72px var(--g) 48px; }
+  .fbig { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid var(--line); padding-bottom: 40px; }
+  .fbig .w { font-family: "Instrument Serif", serif; font-size: 120px; line-height: 0.9; letter-spacing: -0.02em; }
+  .fbig .w em { color: var(--acc); }
+  .fcols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; padding-top: 36px; font-size: 16px; color: var(--ink-2); line-height: 1.9; }
+  .fcols b { color: var(--ink); display: block; margin-bottom: 6px; }
+  .fbase { margin-top: 36px; display: flex; justify-content: space-between; font-size: 14px; color: var(--ink-3); }
+  .fbase b { color: var(--ink); }
+</style></head>
+<body>
+<div class="top">
+  <nav class="pill">
+    <a class="logo" href="#"><span class="m">v<i>.</i></span>Velvet Room</a>
+    <ul><li class="on">Gel nails</li><li>Pedicures</li><li>Lashes &amp; brows</li><li>Prices</li><li>Gallery</li></ul>
+    <a class="btn acc" href="#book"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Book a slot</a>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="circle"></div>
+  <div class="circle sm"></div>
+  <div class="subject photo" role="img" aria-label="Hand with glossy black and tortoiseshell gel nails" style="background-image:url('../../stock/beauty-salon/dark-nails.jpg')"></div>
+
+  <div class="copy">
+    <div class="eyebrow"><b>Velvet Room</b> · Nail salon in Cape Town</div>
+    <span class="accent it">quietly polished</span>
+    <h1>Nail salon in Sea Point.</h1>
+    <p class="sub">Gel manicures, BIAB and pedicures by senior nail techs. <b>Gel manicure from R320</b>, soak-off included.</p>
+    <a class="toggle" href="#book">Book a slot<span class="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></span></a>
+    <div class="rate"><span class="st">★★★★★</span><b>4.9</b> from 860 Google reviews</div>
+  </div>
+
+  <div class="bcard">
+    <div class="ph photo" role="img" aria-label="Nail tech painting a client's nails" style="background-image:url('../../stock/beauty-salon/nail-tool.jpg')"></div>
+    <div class="sh"></div>
+    <div class="tp">
+      <span class="chip">Most booked</span>
+      <div class="t">Gel mani + nail art</div>
+      <div class="pr">R380 <span>/ 75 min</span></div>
+    </div>
+    <div class="bt">
+      <div class="glass"><div class="feat">
+        <div><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>75 minutes</div>
+        <div><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>2 art nails</div>
+        <div><svg class="i" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Soak-off free</div>
+        <div><svg class="i" viewBox="0 0 24 24"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Sea Point</div>
+      </div></div>
+      <a class="btn" href="#book"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Book gel mani</a>
+    </div>
+  </div>
+
+  <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 150 150"><defs><path id="cr" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+      <text><textPath href="#cr">Book online · Walk-ins welcome · </textPath></text></svg>
+    <span class="core"><svg class="i" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+  </div>
+  <div class="count"><b>01</b><span class="ln"></span>03 · Gel, feet, lashes</div>
+  <div class="dots"><i class="on"></i><i></i><i></i></div>
+  <div class="arrows"><span><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span><span><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></span></div>
+  <div class="vind"><i class="on"></i><i></i><i></i></div>
+</header>
+
+<section id="treat">
+  <div class="tabs-head">
+    <div><div class="lab"><b>01</b> · Treatments</div><h2>Gel nails that last <em>three weeks</em>.</h2></div>
+    <div class="tabs"><span class="on">Gel nails</span><span>Pedicures</span><span>Lashes &amp; brows</span><span>Hand spa</span></div>
+  </div>
+  <div class="tpanel">
+    <div class="tlist">
+      <div class="trow"><div><h3>Gel manicure</h3><p>Shape, cuticle care and one colour that lasts three weeks</p></div><div class="min"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</div><div class="p">R320<small>per visit</small></div></div>
+      <div class="trow"><div><h3>Gel mani + nail art</h3><p>Our most booked: two hand-painted art nails, any design</p></div><div class="min"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>75 min</div><div class="p">R380<small>per visit</small></div></div>
+      <div class="trow"><div><h3>BIAB overlay</h3><p>Builder gel that strengthens thin, bendy natural nails</p></div><div class="min"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>75 min</div><div class="p">R420<small>per visit</small></div></div>
+      <div class="trow"><div><h3>Soak-off only</h3><p>Gentle removal and a nourishing oil, no filing damage</p></div><div class="min"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>20 min</div><div class="p">R120<small>per visit</small></div></div>
+    </div>
+    <div class="tphoto photo" role="img" aria-label="Nail tech filing a client's nails under a desk lamp" style="background-image:url('../../stock/beauty-salon/manicure.jpg')">
+      <div class="cap"><b>One tech, start to finish</b>You keep the same senior tech for every visit.</div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="gal-head">
+    <div><div class="lab"><b>02</b> · Gallery</div><h2>Sets we did <em>this week</em></h2></div>
+    <a class="btn out" href="#">See all 240 sets on Instagram</a>
+  </div>
+  <div class="masonry">
+    <div class="m m1 photo" role="img" aria-label="Black and tortoiseshell gel set" style="background-image:url('../../stock/beauty-salon/dark-nails.jpg'); background-position:50% 65%"><div class="cp"></div><span>Tortoiseshell + black<small>Gel mani + art · R380</small></span></div>
+    <div class="m m2 photo" role="img" aria-label="Mint gel polish being painted on" style="background-image:url('../../stock/beauty-salon/painted-nails.jpg'); background-position:45% 50%"><div class="cp"></div><span>Mint gloss<small>Gel manicure · R320</small></span></div>
+    <div class="m m3 photo" role="img" aria-label="Wall of gel polish bottles on gold shelves" style="background-image:url('../../stock/beauty-salon/polish-wall.jpg'); background-position:50% 35%"><div class="cp"></div><span>180 shades on the wall<small>Pick yours on the day</small></span></div>
+    <div class="m m4 photo" role="img" aria-label="Hand massage during a hand spa" style="background-image:url('../../stock/beauty-salon/hand-massage.jpg'); background-position:55% 50%"><div class="cp"></div><span>Hand spa<small>30 min · R260</small></span></div>
+    <div class="m m5 txt"><span class="big">240+</span><p>sets a month, each one photographed before you leave.</p></div>
+    <div class="m m6 photo" role="img" aria-label="Pale pink BIAB nails being filed" style="background-image:url('../../stock/beauty-salon/manicure.jpg'); background-position:40% 55%"><div class="cp"></div><span>Soft-pink BIAB<small>BIAB overlay · R420</small></span></div>
+    <div class="m m7 photo" role="img" aria-label="Clear top coat being applied" style="background-image:url('../../stock/beauty-salon/nail-tool.jpg'); background-position:50% 40%"><div class="cp"></div><span>Glass top coat<small>Included in every set</small></span></div>
+  </div>
+</section>
+
+<section class="founder">
+  <div class="fphoto photo" role="img" aria-label="The Velvet Room salon floor with arched mirrors" style="background-image:url('../../stock/beauty-salon/salon-arches.jpg')"></div>
+  <div>
+    <div class="lab"><b>03</b> · Our story</div>
+    <p class="fq">"I opened Velvet Room for people who want <em>an hour of quiet</em> and nails that still look new in week three."</p>
+    <div class="fby"><span class="av">N</span><div><b>Naledi Khumalo</b>Founder &amp; senior nail tech, 11 years</div></div>
+    <div class="facts">
+      <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Vegan, HEMA-free gels</span>
+      <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Single-use files</span>
+      <span><svg class="i" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>6 senior techs</span>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="lab"><b>04</b> · Prices</div>
+  <h2>Nail salon prices in <em>Sea Point</em></h2>
+  <div class="seg"><span>Single visit</span><span class="on">Monthly membership</span></div>
+  <div class="ptable">
+    <div class="c h"><span class="n">Per month</span><span class="pnote" style="margin:0">Cancel any time</span></div>
+    <div class="c h"><span class="n">Express</span><span class="v">R290 <span>/ month</span></span></div>
+    <div class="c h f"><span class="flag">Most booked</span><span class="n">Signature</span><span class="v">R560 <span>/ month</span></span></div>
+    <div class="c h"><span class="n">Velvet ritual</span><span class="v">R890 <span>/ month</span></span></div>
+
+    <div class="c k">Gel manicure</div><div class="c"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>1 a month</div><div class="c f"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>2 a month</div><div class="c"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>2 a month</div>
+    <div class="c k">Nail art</div><div class="c">Not included</div><div class="c f"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>2 nails a visit</div><div class="c"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Full set</div>
+    <div class="c k">Gel pedicure</div><div class="c">Not included</div><div class="c f">Not included</div><div class="c"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>1 a month</div>
+    <div class="c k">Hand spa &amp; massage</div><div class="c">Not included</div><div class="c f"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>15 min</div><div class="c"><svg class="i ok" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>30 min</div>
+    <div class="c k" style="border-bottom:0"></div><div class="c" style="border-bottom:0"><a class="btn ghost" href="#book">Book Express</a></div><div class="c f last"><a class="btn lil" href="#book">Book Signature</a></div><div class="c" style="border-bottom:0"><a class="btn ghost" href="#book">Book Velvet ritual</a></div>
+  </div>
+  <p class="pnote">Single visits from R320. Prices include VAT. Soak-off of our own gel is always free.</p>
+</section>
+
+<section id="visit">
+  <div class="lab"><b>05</b> · First visit</div>
+  <h2>Your first gel manicure in <em>Sea Point</em></h2>
+  <div class="tl">
+    <div class="s"><div class="dot">1</div><div class="tm">1 minute</div><h3>Pick a slot</h3><p>Choose a treatment and time online or on WhatsApp.</p></div>
+    <div class="s"><div class="dot">2</div><div class="tm">On arrival</div><h3>Choose your shade</h3><p>Pick from 180 shades over rooibos while your tech checks your nails.</p></div>
+    <div class="s"><div class="dot">3</div><div class="tm">60–75 minutes</div><h3>Your set</h3><p>Shape, cuticle care, gel and art, cured under LED.</p></div>
+    <div class="s"><div class="dot">4</div><div class="tm">Up to 5 days</div><h3>Free fixes</h3><p>A chip or lift in the first 5 days? We fix it free.</p></div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="l">
+    <div class="lab"><b>06</b> · Book</div>
+    <h2>Book a nail slot in <em>Sea Point</em> this week</h2>
+    <p>Pick a treatment and a time. We confirm on WhatsApp within 15 minutes.</p>
+    <div class="form">
+      <div class="fld w"><small>Treatment</small><span>Gel mani + nail art · R380</span></div>
+      <div class="fld"><small>Day</small><span>Sat 12 Dec</span></div>
+      <div class="fld"><small>Time</small><span>10:30</span></div>
+      <div class="fld"><small>Name</small><span>Your name</span></div>
+      <div class="fld"><small>Mobile</small><span>082 000 0000</span></div>
+      <div class="row">
+        <a class="btn acc" href="#"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Book my slot</a>
+        <a class="btn wab" href="#"><svg viewBox="0 0 24 24" style="width:24px;height:24px;fill:currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>WhatsApp us</a>
+      </div>
+    </div>
+  </div>
+  <div class="r photo" role="img" aria-label="Pink manicure stations inside the salon" style="background-image:url('../../stock/beauty-salon/pink-room.jpg')">
+    <div class="hours">
+      <h3>Velvet Room · 41 Regent Rd, Sea Point</h3>
+      <div class="hr">Mon – Wed<b>09:00 – 18:00</b></div>
+      <div class="hr">Thursday<b>09:00 – 20:00</b></div>
+      <div class="hr">Fri – Sat<b>08:30 – 18:00</b></div>
+      <div class="hr">Sunday<b>10:00 – 15:00</b></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fbig"><div class="w" aria-hidden="true">Velvet <em>Room</em>.</div><a class="btn acc" href="#book">Book a slot</a></div>
+  <div class="fcols">
+    <div><b>Velvet Room</b>Nail &amp; beauty salon<br>41 Regent Rd, Sea Point, Cape Town</div>
+    <div><b>Treatments</b>Gel nails<br>BIAB<br>Pedicures</div>
+    <div><b>Book</b>Online booking<br>WhatsApp 082 000 0000<br>Gift vouchers</div>
+    <div><b>Follow</b>Instagram<br>TikTok</div>
+  </div>
+  <div class="fbase"><span>© 2026 Velvet Room · An invented business</span><span>Concept by <b>CAAS Studios</b></span></div>
+</footer>
+</body></html>

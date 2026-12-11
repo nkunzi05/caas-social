@@ -757,16 +757,39 @@
       "hook": "Which braai spot would you book?",
       "metricool_id": 462004809,
       "scheduled": "2026-12-10T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "ab",
       "slug": "beauty-salon",
       "brand": "Velvet Room",
       "industry": "beauty & nail salon",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-11-ab-beauty-salon",
+      "palette": "sage",
+      "accent": "#6B3FD4",
+      "dark": "#150F1E",
+      "ui_ref": "03+01+06",
+      "ui_sections": {
+        "pricing": "08"
+      },
+      "layout": "inset-card",
+      "sections": [
+        "treatment-tabs",
+        "gallery-masonry",
+        "founder-quote",
+        "price-table",
+        "horizontal-timeline",
+        "split-form"
+      ],
+      "font": "serif",
+      "shape": "round",
+      "mode": "tinted",
+      "music": "lofi",
+      "seo_h1": "Nail salon in Sea Point",
+      "stock": "beauty-salon"
+    }
+  ],
+  "queue": [
     {
       "format": "landing",
       "slug": "plumber",
