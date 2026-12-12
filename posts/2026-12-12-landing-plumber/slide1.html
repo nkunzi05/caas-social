@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>FlowRight Plumbing concept slide</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .post { padding: 56px 48px 48px; }
+  .m { --ink: #15171A; --ink-2: #474B52; --ink-3: #5E626A; --paper: #F6F5F2; --line: #D9D6CF;
+       --acc: #C42019; --acc-ink: #FFFFFF; --acc-2: #FF8075; --dark: #111316; --on-dark: #F4F2EE; --on-dark-2: #E2DFDA; --on-dark-line: rgba(244,242,238,0.45);
+       --shade: linear-gradient(180deg, rgba(17,19,22,0.88) 0%, rgba(17,19,22,0.3) 42%, rgba(17,19,22,0.94) 100%);
+       color: var(--ink); }
+  .head { width: 100%; display: flex; justify-content: space-between; align-items: baseline; padding: 0 16px; }
+  .head .eyebrow { letter-spacing: 0.2em; }
+  .page { width: 984px; height: 1120px; margin-top: 28px; border-radius: 6px; background: var(--paper); overflow: hidden; display: flex; flex-direction: column; }
+  .shot { width: 984px; height: 630px; flex-shrink: 0; overflow: hidden; position: relative; }
+  .shot iframe { width: 1280px; height: 820px; border: 0; transform: scale(0.76875); transform-origin: 0 0; pointer-events: none; }
+  svg.i { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+  .lower { flex-grow: 1; display: grid; grid-template-columns: 330px 1fr 1fr; gap: 16px; padding: 28px 28px 28px 44px; border-top: 1px solid var(--line); }
+  .about { display: flex; flex-direction: column; }
+  .lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc); display: flex; align-items: center; gap: 10px; }
+  .lab::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+  .about h3 { margin: 12px 0 0; font-size: 44px; font-weight: 800; line-height: 0.98; letter-spacing: -0.04em; }
+  .about h3 em { font-family: "Instrument Serif", serif; font-weight: 400; color: var(--acc); letter-spacing: 0; font-size: 1.1em; }
+  .about p { margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px; border-radius: 999px; font-size: 15px; font-weight: 700; text-decoration: none; }
+  .btn.acc { background: var(--acc); color: var(--acc-ink); }
+  .facts { display: flex; margin-top: 18px; border-top: 2px solid var(--ink); }
+  .facts div { flex: 1; padding-top: 12px; }
+  .facts div + div { border-left: 1px solid var(--line); padding-left: 16px; }
+  .facts b { display: block; font-size: 34px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+  .facts span { font-size: 13px; color: var(--ink-3); }
+  .about .btn { margin-top: auto; align-self: flex-start; }
+  .tile { position: relative; border-radius: 4px; overflow: hidden; color: var(--on-dark); background-size: cover; background-position: center; }
+  .tile::before { content: ""; position: absolute; inset: 0; background: var(--shade); }
+  .tile .tt { position: absolute; left: 20px; right: 20px; top: 20px; }
+  .tile small { font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--acc-2); }
+  .tile h4 { margin: 8px 0 0; font-size: 32px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; }
+  .tile .bt { position: absolute; left: 20px; right: 20px; bottom: 20px; }
+  .tile .bt p { margin: 0 0 12px; font-size: 14px; line-height: 1.4; color: var(--on-dark-2); }
+  .tile .btn { border: 1.5px solid var(--on-dark-line); color: var(--on-dark); font-size: 14px; min-height: 44px; padding: 0 16px; }
+</style></head>
+<body><div class="post pal-espresso">
+  <div class="head"><span class="eyebrow">Concept 10 &mdash; Plumber website</span><span class="eyebrow">FlowRight Plumbing</span></div>
+  <div class="page m shadow">
+    <div class="shot"><iframe src="site.html" scrolling="no" title="FlowRight Plumbing homepage hero"></iframe></div>
+    <div class="lower">
+      <div class="about">
+        <div class="lab">Fixed prices</div>
+        <h3>The price <em>first</em>, then the plumber</h3>
+        <p>WhatsApp a photo and get the price in writing within 15 minutes.</p>
+        <div class="facts"><div><b>R450</b><span>call-out from</span></div><div><b>52 min</b><span>average arrival</span></div></div>
+        <a class="btn acc" href="#">Get a fixed quote <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/plumber/geyser.jpg'); background-position: 45% 50%">
+        <div class="tt"><small>Geyser replacement</small><h4>New geyser today</h4></div>
+        <div class="bt"><p>150 L fitted, old one removed, CoC included. From R8,900.</p><a class="btn" href="#">Book a new geyser <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="tile" style="background-image: url('../../stock/plumber/pipe-wall.jpg'); background-position: 55% 50%">
+        <div class="tt"><small>Blocked drains</small><h4>Unblocked tonight</h4></div>
+        <div class="bt"><p>Kitchen, bath or toilet, camera check included. From R650.</p><a class="btn" href="#">Unblock my drain <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept site &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>

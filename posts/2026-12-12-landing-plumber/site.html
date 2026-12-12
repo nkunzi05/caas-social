@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Emergency plumber in Cape Town | FlowRight Plumbing</title>
+<meta name="description" content="FlowRight Plumbing: 24/7 emergency plumber in Cape Town for burst pipes, geysers and blocked drains. Fixed call-out from R450, out in about an hour. Call now.">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+:root {
+  --ink: #15171A; --ink-2: #474B52; --ink-3: #5E626A; --paper: #F6F5F2; --paper-2: #ECEAE4; --line: #D9D6CF; --white: #FFFFFF;
+  --acc: #C42019; --acc-ink: #FFFFFF; --acc-2: #FF8075; --acc-deep: #6E0F2A; --plum: #3A0B1C;
+  --dark: #111316; --dark-2: #1B1E23; --dark-3: #262A31;
+  --on-dark: #F4F2EE; --on-dark-2: #C2BFB9; --on-dark-line: rgba(244,242,238,0.2); --on-acc-2: #FFE4E1;
+  --wa: #0C6E3A; --wa-ink: #FFFFFF;
+  --glass: rgba(17,19,22,0.74); --glow: rgba(196,32,25,0.55); --scrim: rgba(17,19,22,0.78);
+  --r: 4px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: 1280px; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", sans-serif; }
+a { color: inherit; text-decoration: none; }
+svg.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+em.s { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; letter-spacing: 0; }
+.lab { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--acc); display: flex; align-items: center; gap: 10px; }
+.lab::before { content: ""; width: 8px; height: 8px; background: currentColor; border-radius: 50%; }
+h2 { margin: 18px 0 0; font-size: 58px; line-height: 1.02; font-weight: 800; letter-spacing: -0.035em; }
+h2 em.s { color: var(--acc); font-size: 1.08em; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 24px; border-radius: 999px; font-size: 16px; font-weight: 700; }
+.btn.acc { background: var(--acc); color: var(--acc-ink); }
+.btn.wa { background: var(--wa); color: var(--wa-ink); }
+.btn.dk { background: var(--dark); color: var(--on-dark); }
+
+/* NAV: floating glass pill (board 01) across both halves */
+.nav { position: absolute; top: 24px; left: 56px; right: 56px; height: 68px; z-index: 6; display: flex; align-items: center; justify-content: space-between;
+  padding: 0 10px 0 24px; border-radius: 999px; background: var(--glass); backdrop-filter: blur(16px); color: var(--on-dark); border: 1px solid var(--on-dark-line); }
+.logo { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 800; font-size: 21px; letter-spacing: -0.02em; }
+.logo b { width: 36px; height: 36px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; font-size: 19px; position: relative; }
+.logo b::after { content: ""; position: absolute; right: -2px; bottom: 2px; width: 9px; height: 9px; border-radius: 50%; background: var(--on-dark); border: 2px solid var(--dark); }
+.nav ul { list-style: none; display: flex; gap: 28px; margin: 0; padding: 0; font-size: 15px; font-weight: 600; }
+.nav li a { display: inline-flex; min-height: 44px; align-items: center; position: relative; color: var(--on-dark-2); }
+.nav li.on a { color: var(--on-dark); }
+.nav li.on a::after { content: ""; position: absolute; left: 0; bottom: 6px; width: 20px; height: 2px; background: var(--acc-2); }
+.nav .btn { min-height: 48px; background: var(--on-dark); color: var(--dark); }
+
+/* HERO: split-screen. Left = solid red panel with copy; right = dark stage with glowing cut-out + photo column */
+.hero { position: relative; height: 820px; display: grid; grid-template-columns: 620px 1fr; }
+.panel { background: var(--acc); color: var(--acc-ink); padding: 132px 56px 40px; display: flex; flex-direction: column; }
+.eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-acc-2); }
+.kick { margin: 26px 0 0; font-family: "Instrument Serif", serif; font-style: italic; font-size: 52px; line-height: 1; color: var(--dark); }
+h1 { margin: 6px 0 0; font-size: 80px; line-height: 0.96; font-weight: 800; letter-spacing: -0.045em; }
+h1 i { font-style: normal; color: var(--dark); }
+.sub { margin: 22px 0 0; font-size: 19px; line-height: 1.48; color: var(--acc-ink); max-width: 500px; }
+.actions { display: flex; gap: 12px; margin-top: 28px; align-items: center; }
+.toggle { display: inline-flex; align-items: center; gap: 16px; min-height: 58px; padding: 0 6px 0 26px; border-radius: 999px; background: var(--white); color: var(--ink); font-weight: 700; font-size: 17px; }
+.toggle span { width: 46px; height: 46px; border-radius: 50%; background: var(--dark); color: var(--on-dark); display: grid; place-items: center; }
+.actions .btn.dk { min-height: 58px; }
+.meta { display: flex; align-items: center; gap: 18px; margin-top: auto; padding-top: 18px; border-top: 1px solid var(--on-dark-line); font-size: 15px; }
+.counter { font-weight: 800; color: var(--acc-ink); font-size: 15px; letter-spacing: 0.08em; }
+.meta p { margin: 0; line-height: 1.45; color: var(--acc-ink); }
+.dots { margin-left: auto; display: flex; gap: 8px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--on-acc-2); opacity: 0.55; display: block; }
+.dots i.on { background: var(--dark); opacity: 1; width: 24px; border-radius: 8px; }
+
+.stage { position: relative; background: var(--dark); overflow: hidden; }
+.slab { position: absolute; left: 44px; top: 160px; width: 400px; height: 590px; background: linear-gradient(165deg, var(--acc) 0%, var(--acc-deep) 58%, var(--plum) 100%); box-shadow: 0 0 140px var(--glow); }
+.subject { position: absolute; left: 118px; top: 108px; width: 350px; height: 560px; background: url('../../stock/plumber/cabinet.jpg') 42% 30% / cover no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, var(--dark) 72%, transparent 100%); }
+.pic { position: absolute; background-size: cover; background-position: center; border: 6px solid var(--dark); }
+.pic.a { left: 396px; top: 130px; width: 190px; height: 220px; background-image: url('../../stock/plumber/pipe-wall.jpg'); background-position: 70% 50%; }
+.pic.b { left: 376px; top: 380px; width: 200px; height: 280px; background-image: url('../../stock/plumber/toilet.jpg'); background-position: 50% 25%; }
+.vprog { position: absolute; right: 28px; bottom: 40px; width: 40px; height: 150px; border-radius: 999px; border: 1px solid var(--on-dark-line); color: var(--on-dark);
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 14px 0; font-size: 13px; font-weight: 700; }
+.vprog i { width: 2px; flex: 1; margin: 8px 0; background: var(--on-dark-line); position: relative; display: block; }
+.vprog i::before { content: ""; position: absolute; left: 0; top: 0; width: 2px; height: 30%; background: var(--acc-2); }
+.ixcard { position: absolute; left: 196px; top: 640px; width: 250px; padding: 14px 16px; border-radius: var(--r); background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--on-dark-line); color: var(--on-dark); }
+.ixcard small { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--acc-2); }
+.ixcard small::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--acc-2); box-shadow: 0 0 10px var(--acc-2); }
+.ixcard b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-top: 6px; }
+.ixcard span { font-size: 14px; color: var(--on-dark-2); }
+.badge { position: absolute; left: 28px; top: 118px; width: 128px; height: 128px; z-index: 4; }
+.badge > svg { width: 128px; height: 128px; }
+.badge .core { position: absolute; inset: 36px; border-radius: 50%; background: var(--on-dark); color: var(--dark); display: grid; place-items: center; }
+.arrows { position: absolute; left: 32px; bottom: 36px; display: flex; gap: 10px; color: var(--on-dark); }
+.arrows span { width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--on-dark-line); display: grid; place-items: center; }
+.copy-sm { position: absolute; left: 32px; bottom: 96px; font-size: 13px; color: var(--on-dark-2); }
+
+/* PRICES: typographic fixed-price list */
+.prices { display: grid; grid-template-columns: 440px 1fr; gap: 72px; padding: 112px 56px; }
+.prices .ph { margin-top: 34px; height: 360px; border-radius: var(--r); background: url('../../stock/plumber/geyser.jpg') 40% 50% / cover; position: relative; }
+.prices .ph span { position: absolute; left: 14px; bottom: 14px; padding: 8px 12px; border-radius: var(--r); background: var(--scrim); color: var(--on-dark); font-size: 14px; font-weight: 600; }
+.prices .lead { margin: 18px 0 0; font-size: 18px; line-height: 1.5; color: var(--ink-2); max-width: 400px; }
+.list { border-top: 2px solid var(--ink); }
+.row { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 18px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.row b { display: block; font-size: 22px; font-weight: 700; letter-spacing: -0.015em; }
+.row small { display: block; margin-top: 4px; font-size: 14px; color: var(--ink-3); }
+.row .p { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
+.row .p u { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink-3); margin-right: 6px; }
+.row.hot .p { color: var(--acc); }
+.list-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 28px; }
+.list-foot p { margin: 0; font-size: 15px; color: var(--ink-2); max-width: 380px; line-height: 1.45; }
+
+/* AREA MAP: dark section */
+.area { background: var(--dark); color: var(--on-dark); padding: 112px 56px; display: grid; grid-template-columns: 1fr 600px; gap: 64px; }
+.area .lab { color: var(--acc-2); }
+.area h2 em.s { color: var(--acc-2); }
+.area .lead { margin: 18px 0 0; font-size: 18px; line-height: 1.5; color: var(--on-dark-2); max-width: 470px; }
+.subs { margin-top: 34px; border-top: 1px solid var(--on-dark-line); }
+.subs div { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--on-dark-line); font-size: 18px; font-weight: 600; }
+.eta { font-size: 14px; font-weight: 700; padding: 6px 12px; border-radius: 999px; background: var(--dark-3); color: var(--on-dark); }
+.eta.fast { background: var(--acc); color: var(--acc-ink); }
+.map { position: relative; height: 560px; border-radius: var(--r); background-color: var(--dark-2); border: 1px solid var(--on-dark-line);
+  background-image: radial-gradient(var(--on-dark-line) 1.4px, transparent 1.6px); background-size: 22px 22px; overflow: hidden; }
+.map svg.coast { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pin { position: absolute; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; color: var(--on-dark); }
+.pin i { width: 12px; height: 12px; border-radius: 50%; background: var(--on-dark); display: block; box-shadow: 0 0 0 5px var(--on-dark-line); }
+.pin.van i { width: 18px; height: 18px; background: var(--acc-2); box-shadow: 0 0 0 8px var(--glow), 0 0 30px var(--acc-2); }
+.pin span { padding: 4px 8px; border-radius: var(--r); background: var(--glass); }
+.hours { position: absolute; right: 18px; bottom: 18px; width: 230px; padding: 16px 18px; border-radius: var(--r); background: var(--on-dark); color: var(--ink); }
+.hours small { font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--acc); }
+.hours b { display: block; font-size: 34px; font-weight: 800; letter-spacing: -0.03em; margin-top: 4px; }
+.hours span { font-size: 14px; color: var(--ink-2); }
+
+/* PROCESS: four giant numbers */
+.process { padding: 112px 56px 104px; }
+.process .top { display: flex; justify-content: space-between; align-items: end; }
+.process .top p { margin: 0; max-width: 360px; font-size: 18px; line-height: 1.5; color: var(--ink-2); }
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 52px; border-top: 2px solid var(--ink); }
+.step { padding: 26px 26px 0 0; }
+.step + .step { border-left: 1px solid var(--line); padding-left: 26px; }
+.step .n { font-size: 104px; font-weight: 800; line-height: 0.9; letter-spacing: -0.06em; color: var(--acc); }
+.step h3 { margin: 22px 0 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+.step p { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+
+/* PROOF: review split + cert badges */
+.proof { background: var(--paper-2); padding: 112px 56px; display: grid; grid-template-columns: 470px 1fr; gap: 64px; }
+.proof .ph { border-radius: var(--r); background: url('../../stock/plumber/toilet.jpg') 50% 30% / cover; min-height: 600px; }
+.score { display: flex; align-items: baseline; gap: 16px; margin-top: 28px; }
+.score b { font-size: 88px; font-weight: 800; letter-spacing: -0.05em; line-height: 1; }
+.score span { font-size: 16px; color: var(--ink-2); line-height: 1.4; }
+.stars { color: var(--acc); letter-spacing: 2px; font-size: 18px; }
+.rev { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.rev div { background: var(--white); border-radius: var(--r); padding: 22px; border: 1px solid var(--line); }
+.rev p { margin: 10px 0 0; font-size: 17px; line-height: 1.5; }
+.rev cite { display: block; margin-top: 14px; font-style: normal; font-size: 14px; color: var(--ink-3); font-weight: 600; }
+.certs { margin-top: 28px; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); }
+.certs div { padding: 16px 12px 0 0; font-size: 14px; color: var(--ink-2); line-height: 1.4; }
+.certs b { display: block; color: var(--ink); font-size: 16px; margin-bottom: 4px; }
+
+/* CTA band */
+.cta { position: relative; height: 520px; display: flex; align-items: center; padding: 0 56px; color: var(--on-dark);
+  background: linear-gradient(90deg, var(--dark) 0%, var(--scrim) 48%, transparent 100%), url('../../stock/cleaning/kitchen.jpg') 50% 50% / cover; }
+.cta h2 { font-size: 72px; max-width: 760px; }
+.cta h2 em.s { color: var(--acc-2); }
+.cta p { margin: 18px 0 0; font-size: 19px; color: var(--on-dark-2); max-width: 520px; line-height: 1.5; }
+.cta .actions { margin-top: 30px; }
+
+footer { background: var(--dark); color: var(--on-dark-2); padding: 64px 56px 40px; font-size: 15px; }
+footer .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
+footer .logo { color: var(--on-dark); }
+footer h4 { margin: 0 0 14px; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-dark); }
+footer ul { list-style: none; margin: 0; padding: 0; line-height: 2; }
+footer .base { display: flex; justify-content: space-between; margin-top: 52px; padding-top: 22px; border-top: 1px solid var(--on-dark-line); font-size: 14px; }
+footer .base b { color: var(--on-dark); }
+</style></head>
+<body>
+<header class="hero">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#"><b>f</b>FlowRight</a>
+    <ul>
+      <li class="on"><a href="#">Burst pipes</a></li><li><a href="#">Geysers</a></li><li><a href="#">Blocked drains</a></li><li><a href="#">Prices</a></li><li><a href="#">Areas</a></li>
+    </ul>
+    <a class="btn" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call a plumber now</a>
+  </nav>
+  <div class="panel">
+    <div class="eyebrow">FlowRight Plumbing · Plumber in Cape Town</div>
+    <p class="kick">Burst pipe at 2am?</p>
+    <h1>Emergency plumber in Cape Town<i>.</i></h1>
+    <p class="sub">24/7 plumbers for burst pipes, geysers and blocked drains across Cape Town. Fixed call-out from R450.</p>
+    <div class="actions">
+      <a class="toggle" href="#">Call a plumber now <span><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span></a>
+      <a class="btn dk" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.4 18.7z"/></svg>WhatsApp a photo</a>
+    </div>
+    <div class="meta"><span class="counter">02/04</span><p>Plumber at your door in 52 min on average.</p><div class="dots" aria-hidden="true"><i></i><i class="on"></i><i></i><i></i></div></div>
+  </div>
+  <div class="stage">
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 128 128"><defs><path id="ring" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs>
+        <circle cx="64" cy="64" r="63" style="fill:var(--dark)"/>
+        <text font-family="Schibsted Grotesk" font-size="13" font-weight="700" letter-spacing="3.4" style="fill:var(--on-dark)"><textPath href="#ring">24/7 CALL-OUT · CAPE TOWN · </textPath></text></svg>
+      <div class="core"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
+    </div>
+    <div class="slab"></div>
+    <div class="subject" role="img" aria-label="FlowRight plumber fitting a new waste pipe under a kitchen sink"></div>
+    <div class="pic a" role="img" aria-label="Plumber tightening a sink waste pipe"></div>
+    <div class="pic b" role="img" aria-label="Plumber fitting a concealed cistern"></div>
+    <div class="ixcard"><small>Plumber on the way</small><b>ETA 38 min</b><span>Sipho · van 4 · Observatory</span></div>
+    <div class="vprog" aria-hidden="true">01<i></i>07</div>
+    <div class="arrows" aria-hidden="true"><span><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span><span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+  </div>
+</header>
+
+<section class="prices">
+  <div>
+    <div class="lab">Fixed prices</div>
+    <h2>Plumbing prices in Cape Town, <em class="s">before</em> we start</h2>
+    <p class="lead">Send a photo on WhatsApp and get the price in writing first.</p>
+    <div class="ph" role="img" aria-label="Plumber connecting pipes under a basin"><span>Same-day geyser replacement</span></div>
+  </div>
+  <div>
+    <div class="list">
+      <div class="row hot"><div><b>Call-out + first 30 minutes</b><small>Weekdays, 7am to 6pm</small></div><div class="p">R450</div></div>
+      <div class="row"><div><b>After-hours call-out</b><small>Nights, weekends and public holidays</small></div><div class="p">R850</div></div>
+      <div class="row"><div><b>Burst pipe repair</b><small>Up to 2 m of pipe, parts included</small></div><div class="p"><u>from</u>R950</div></div>
+      <div class="row"><div><b>Unblock a drain</b><small>Kitchen, bath or toilet, with a camera check</small></div><div class="p"><u>from</u>R650</div></div>
+      <div class="row"><div><b>Leak detection</b><small>Acoustic and thermal, no hacking walls</small></div><div class="p"><u>from</u>R1,450</div></div>
+      <div class="row"><div><b>Geyser replacement, 150 L</b><small>Fitted, old one removed, CoC included</small></div><div class="p"><u>from</u>R8,900</div></div>
+      <div class="row"><div><b>Toilet or tap repair</b><small>Cisterns, valves, mixers</small></div><div class="p"><u>from</u>R550</div></div>
+    </div>
+    <div class="list-foot"><p>Prices include VAT. Labour after the first 30 minutes is R380 per hour.</p><a class="btn acc" href="#">Get a fixed quote <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
+<section class="area">
+  <div>
+    <div class="lab">Where we work</div>
+    <h2>A plumber in your suburb <em class="s">within the hour</em></h2>
+    <p class="lead">Six vans on call day and night. The closest one takes your job.</p>
+    <div class="subs">
+      <div>City Bowl &amp; Observatory<span class="eta fast">35 min</span></div>
+      <div>Atlantic Seaboard<span class="eta fast">40 min</span></div>
+      <div>Southern Suburbs<span class="eta">45 min</span></div>
+      <div>Northern Suburbs &amp; Durbanville<span class="eta">55 min</span></div>
+      <div>Somerset West &amp; Strand<span class="eta">70 min</span></div>
+    </div>
+  </div>
+  <div class="map" role="img" aria-label="Map of the Cape Town areas FlowRight covers, with a van near Observatory">
+    <svg class="coast" viewBox="0 0 600 560" aria-hidden="true"><path d="M0,120 C70,100 120,150 150,210 C175,260 160,330 190,390 C215,440 250,520 240,560 L0,560 Z" style="fill:var(--dark-3)"/>
+      <path d="M600,380 C540,420 470,430 420,470 C390,495 360,530 350,560 L600,560 Z" style="fill:var(--dark-3)"/>
+      <path d="M215,190 C300,170 380,210 430,290 C460,340 520,350 560,330" fill="none" style="stroke:var(--acc-2)" stroke-width="2" stroke-dasharray="6 7"/></svg>
+    <div class="pin" style="left:196px; top:166px"><i></i><span>City Bowl</span></div>
+    <div class="pin" style="left:120px; top:300px"><i></i><span>Sea Point</span></div>
+    <div class="pin van" style="left:268px; top:236px"><i></i><span>Van 4 · Observatory</span></div>
+    <div class="pin" style="left:300px; top:356px"><i></i><span>Claremont</span></div>
+    <div class="pin" style="left:400px; top:120px"><i></i><span>Durbanville</span></div>
+    <div class="pin" style="left:440px; top:270px"><i></i><span>Bellville</span></div>
+    <div class="hours"><small>Open</small><b>24/7, 365</b><span>Christmas and Sundays included</span></div>
+  </div>
+</section>
+
+<section class="process">
+  <div class="top">
+    <div><div class="lab">How it works</div><h2>A dry floor in <em class="s">four</em> steps</h2></div>
+    <p>You know the price before a plumber drives out. No surprises on the invoice.</p>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><h3>WhatsApp a photo</h3><p>Send the leak, the geyser label or the blocked drain.</p></div>
+    <div class="step"><div class="n">02</div><h3>Get a fixed quote</h3><p>The price in writing within 15 minutes, day or night.</p></div>
+    <div class="step"><div class="n">03</div><h3>We fix it</h3><p>Every van carries geysers, pipe and fittings for most jobs.</p></div>
+    <div class="step"><div class="n">04</div><h3>Get your CoC</h3><p>A compliance certificate for your insurance claim.</p></div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="ph" role="img" aria-label="FlowRight plumber fitting a concealed cistern in a tiled bathroom"></div>
+  <div>
+    <div class="lab">Reviews</div>
+    <h2>Rated by Cape Town <em class="s">homeowners</em></h2>
+    <div class="score"><b>4.9</b><span><span class="stars" aria-hidden="true">★★★★★</span><br>from 612 Google reviews</span></div>
+    <div class="rev">
+      <div><span class="stars" aria-hidden="true">★★★★★</span><p>“Geyser burst at 11pm. Sipho was here by midnight and the new one was in by 10am.”</p><cite>Lerato M. · Observatory</cite></div>
+      <div><span class="stars" aria-hidden="true">★★★★★</span><p>“They sent the price on WhatsApp first and the invoice matched it to the rand.”</p><cite>Daniel K. · Durbanville</cite></div>
+    </div>
+    <div class="certs">
+      <div><b>PIRB registered</b>Licensed plumbers only</div>
+      <div><b>CoC on every geyser</b>Accepted by insurers</div>
+      <div><b>6-month guarantee</b>On all workmanship</div>
+      <div><b>R5m insured</b>Public liability cover</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div>
+    <div class="lab" style="color: var(--acc-2)">24/7 emergency line</div>
+    <h2>Water on the floor? <em class="s">Call a plumber now.</em></h2>
+    <p>Fixed call-out from R450. A plumber at your door in about an hour.</p>
+    <div class="actions">
+      <a class="btn acc" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call a plumber now</a>
+      <a class="btn wa" href="#"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.4 18.7z"/></svg>WhatsApp a photo</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="cols">
+    <div><a class="logo" href="#"><b>f</b>FlowRight Plumbing</a><p style="margin:16px 0 0; max-width:300px; line-height:1.5">24/7 emergency plumber in Cape Town. Burst pipes, geysers, drains and leaks.</p></div>
+    <div><h4>Services</h4><ul><li>Burst pipes</li><li>Geyser replacement</li><li>Blocked drains</li><li>Leak detection</li></ul></div>
+    <div><h4>Areas</h4><ul><li>City Bowl</li><li>Southern Suburbs</li><li>Northern Suburbs</li><li>Atlantic Seaboard</li></ul></div>
+    <div><h4>Hours</h4><ul><li>Open 24/7, 365 days</li><li>Office: Mon–Fri 7am–6pm</li><li>Observatory, Cape Town</li></ul></div>
+  </div>
+  <div class="base"><span>© 2026 FlowRight Plumbing (invented business)</span><span><b>Concept by CAAS Studios</b></span></div>
+</footer>
+</body></html>

@@ -791,16 +791,39 @@
       "hook": "Which salon card gets more bookings: A or B?",
       "metricool_id": 463550626,
       "scheduled": "2026-12-11T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "landing",
       "slug": "plumber",
       "brand": "FlowRight Plumbing",
       "industry": "24/7 plumber",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-12-landing-plumber",
+      "layout": "split-screen",
+      "sections": [
+        "fixed-price-list",
+        "service-area-map",
+        "big-numbered-process",
+        "review-split",
+        "cert-badges",
+        "photo-cta-band"
+      ],
+      "font": "mixed",
+      "shape": "sharp",
+      "mode": "light",
+      "palette": "espresso",
+      "accent": "#C42019",
+      "dark": "#111316",
+      "ui_ref": "03+01+05",
+      "ui_sections": {},
+      "music": "upbeat",
+      "seo_h1": "Emergency plumber in Cape Town",
+      "stock": "plumber",
+      "type": "reel",
+      "hook": "Would you call this plumber from his site?"
+    }
+  ],
+  "queue": [
     {
       "format": "before-after",
       "slug": "coffee-shop",
