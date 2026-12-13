@@ -850,7 +850,11 @@
       "mode": "tinted",
       "music": "lofi",
       "seo_h1": "Coffee shop in Observatory, Cape Town",
-      "stock": "coffee-shop"
+      "stock": "coffee-shop",
+      "type": "reel",
+      "hook": "Which coffee shop would you visit?",
+      "metricool_id": 465985515,
+      "scheduled": "2026-12-13T10:30:00+02:00"
     }
   ],
   "queue": [
