@@ -823,16 +823,37 @@
       "hook": "Would you call this plumber from his site?",
       "metricool_id": 464943403,
       "scheduled": "2026-12-12T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "before-after",
       "slug": "coffee-shop",
       "brand": "Kettle & Crumb",
       "industry": "neighbourhood coffee shop",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-13-before-after-coffee-shop",
+      "palette": "butter",
+      "accent": "#0E7C66",
+      "dark": "#0B1512",
+      "ui_ref": "03+01+06",
+      "ui_sections": {},
+      "layout": "centered-magazine",
+      "sections": [
+        "menu-price-list",
+        "zigzag-rows",
+        "three-big-numbers",
+        "testimonial-carousel",
+        "hours-strip",
+        "centered-cta"
+      ],
+      "font": "serif",
+      "shape": "round",
+      "mode": "tinted",
+      "music": "lofi",
+      "seo_h1": "Coffee shop in Observatory, Cape Town",
+      "stock": "coffee-shop"
+    }
+  ],
+  "queue": [
     {
       "format": "ab",
       "slug": "electrician",

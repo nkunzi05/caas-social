@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Kettle &amp; Crumb before and after</title>
+<link rel="stylesheet" href="../../brand/ui.css">
+<style>
+  .q { font-size: 66px; }
+  .pair { display: flex; gap: 36px; margin-top: 52px; }
+  .col { display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .phone { width: 452px; height: 880px; border-radius: 48px; background: #0E1220; padding: 12px; }
+  .screen { width: 100%; height: 100%; border-radius: 37px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+  .tag { color: var(--ink); font-size: 22px; font-weight: 700; display: flex; align-items: center; gap: 12px; }
+  .tag .dot { width: 14px; height: 14px; border-radius: 50%; }
+
+  /* BEFORE: an average café template site, plausible but forgettable */
+  .old { background: #fff; font-family: Arial, Helvetica, sans-serif; color: #333; }
+  .old .top { display: flex; justify-content: space-between; align-items: center; padding: 40px 20px 14px; background: #f6f1ea; border-bottom: 1px solid #e2d8cc; }
+  .old .logo { font-size: 19px; font-weight: bold; color: #6b4a2b; font-family: Georgia, serif; line-height: 1.15; }
+  .old .logo small { display: block; font-size: 13px; font-weight: normal; color: #6f6150; font-family: Arial, sans-serif; }
+  .old .burger { width: 26px; display: flex; flex-direction: column; gap: 5px; }
+  .old .burger i { height: 3px; background: #8b7a68; display: block; }
+  .old .hero { height: 200px; position: relative; display: flex; align-items: center; justify-content: center; text-align: center; }
+  .old .hero .bgp { position: absolute; inset: 0; background-size: cover; background-position: 50% 50%; filter: saturate(0.55) brightness(0.6); }
+  .old .hero h3 { position: relative; color: #fff; font-size: 22px; font-weight: normal; margin: 0; padding: 0 26px; line-height: 1.3; font-family: Georgia, serif; }
+  .old .body { padding: 18px 20px 0; font-size: 15px; line-height: 1.5; color: #555; }
+  .old .body h4 { font-size: 18px; color: #6b4a2b; margin: 0 0 8px; text-align: center; font-family: Georgia, serif; }
+  .old .body p { margin: 0 0 14px; }
+  .old .svc { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; font-size: 14px; }
+  .old .svc div { background: #f0f0f0; padding: 10px; text-align: center; }
+  .old .svc b { display: block; color: #333; }
+  .old .contact { margin: 16px 20px 0; font-size: 13px; color: #666; text-align: center; line-height: 1.5; }
+  .old .contact a { color: #6b4a2b; text-decoration: underline; }
+  .old .more { margin: 14px auto 0; font-size: 13px; color: #fff; background: #8b6a48; padding: 8px 18px; border-radius: 3px; }
+  .old .foot { margin-top: auto; background: #4a3a2c; color: #d8cbbd; font-size: 12px; text-align: center; padding: 16px 12px 34px; line-height: 1.6; }
+
+  /* AFTER: the CAAS redesign (centered-magazine, serif, round; mobile) */
+  .new { --d: #0B1512; --i: #F3F7F2; --i2: #C9D6CF; --i3: #9DB0A6; --ln: rgba(243,247,242,0.18); --acc: #0E7C66; --acc2: #6FD9BC; --acc2-ink: #0B1512;
+         background: var(--d); color: var(--i); font-family: "Schibsted Grotesk", sans-serif; padding: 0 20px 22px; text-align: center; }
+  .new .nav { margin: 46px -8px 0; height: 56px; border-radius: 999px; background: rgba(11,21,18,0.66); border: 1px solid var(--ln); display: flex; justify-content: space-between; align-items: center; padding: 0 5px 0 10px; position: relative; z-index: 3; backdrop-filter: blur(10px); }
+  .new .logo { display: flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 800; }
+  .new .logo b { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--ln); display: grid; place-items: center; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 21px; position: relative; }
+  .new .logo b::after { content: ""; position: absolute; right: 0; bottom: 2px; width: 6px; height: 6px; border-radius: 50%; background: var(--acc2); }
+  .new .book { height: 44px; border-radius: 999px; background: var(--acc2); color: var(--acc2-ink); font-size: 14px; font-weight: 800; display: flex; align-items: center; padding: 0 16px; }
+  .new .eyb { margin-top: 22px; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--i2); }
+  .new .accw { font-family: "Instrument Serif", serif; font-style: italic; font-size: 28px; line-height: 1; color: var(--acc2); margin-top: 12px; }
+  .new h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 46px; line-height: 0.95; margin: 4px 0 0; letter-spacing: -0.01em; }
+  .new .stage { position: relative; height: 350px; margin: 6px -20px 0; }
+  .new .glow { position: absolute; left: 50%; top: -40px; width: 460px; height: 380px; margin-left: -230px; background: radial-gradient(closest-side, rgba(111,217,188,0.42), rgba(111,217,188,0)); }
+  .new .circle { position: absolute; left: 50%; top: 26px; width: 280px; height: 280px; margin-left: -140px; border-radius: 50%; background: var(--acc); }
+  .new .subj { position: absolute; left: 50%; top: 22px; width: 270px; height: 320px; margin-left: -135px; background-size: 150% auto; background-position: 50% 62%;
+               -webkit-mask-image: radial-gradient(ellipse 48% 46% at 50% 54%, #000 58%, transparent 100%); }
+  .new .side { position: absolute; top: 80px; width: 118px; height: 170px; border-radius: 18px; background-size: cover; box-shadow: 0 16px 30px rgba(0,0,0,0.45); }
+  .new .side.l { left: 14px; transform: rotate(-6deg); background-position: 60% 50%; }
+  .new .side.r { right: 14px; transform: rotate(6deg); background-position: 50% 62%; }
+  .new .badge { position: absolute; left: 50%; top: 4px; margin-left: 74px; width: 92px; height: 92px; border-radius: 50%; background: var(--i); z-index: 2; }
+  .new .badge svg { width: 92px; height: 92px; }
+  .new .badge text { color: var(--d); font-size: 13px; font-weight: 800; letter-spacing: 0.12em; fill: var(--d); font-family: "Schibsted Grotesk", sans-serif; }
+  .new .badge .core { position: absolute; inset: 30px; border-radius: 50%; background: var(--acc); }
+  .new .chip { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); z-index: 2; background: rgba(11,21,18,0.78); border: 1px solid var(--ln); padding: 8px 14px; border-radius: 999px; font-size: 13px; color: var(--i2); white-space: nowrap; backdrop-filter: blur(10px); }
+  .new .chip b { color: var(--i); }
+  .new p { margin: 14px 0 0; font-size: 15px; line-height: 1.42; color: var(--i2); }
+  .new .cta { display: flex; gap: 10px; margin-top: auto; }
+  .new .toggle { flex: 1; height: 60px; border-radius: 999px; background: var(--i); color: var(--d); display: flex; align-items: center; justify-content: space-between; padding: 5px 5px 5px 22px; font-size: 17px; font-weight: 800; }
+  .new .knob { width: 50px; height: 50px; border-radius: 50%; background: var(--acc); color: #fff; display: flex; align-items: center; justify-content: center; }
+  .new .wa { width: 60px; height: 60px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; }
+  .new .wa svg { width: 28px; height: 28px; fill: #08210F; }
+  .new .strip { display: flex; margin-top: 14px; border: 1px solid var(--ln); border-radius: 18px; text-align: left; }
+  .new .strip div { flex: 1; padding: 9px 14px; font-size: 13px; color: var(--i3); }
+  .new .strip div + div { border-left: 1px solid var(--ln); }
+  .new .strip b { display: block; font-size: 17px; color: var(--i); }
+  svg.a { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+</style></head>
+<body><div class="post pal-butter">
+  <div class="eyebrow">Same neighbourhood coffee shop</div>
+  <h1 class="q">Which one would you visit?</h1>
+  <div class="pair">
+    <div class="col">
+      <div class="phone shadow"><div class="screen old">
+        <div class="top"><div class="logo">Kettle &amp; Crumb<small>Coffee Shop &amp; Bakery</small></div><div class="burger"><i></i><i></i><i></i></div></div>
+        <div class="hero"><div class="bgp" style="background-image: url('../../stock/coffee-shop/interior.jpg')"></div><h3>Welcome to Kettle &amp; Crumb Coffee Shop</h3></div>
+        <div class="body">
+          <h4>About Us</h4>
+          <p>Kettle &amp; Crumb is a friendly coffee shop in Observatory. We serve a wide range of hot and cold drinks, light meals and baked goods.</p>
+          <div class="svc">
+            <div><b>Our Menu</b>Click to view</div>
+            <div><b>Breakfast</b>Served daily</div>
+            <div><b>Catering</b>Ask for prices</div>
+            <div><b>Gallery</b>Photos</div>
+          </div>
+        </div>
+        <div class="contact">For orders please <a>contact us</a><br>Tel: 021 448 2275</div>
+        <div class="more">Read More</div>
+        <div class="foot">Home | Menu | About | Gallery | Contact<br>&copy; 2018 Kettle &amp; Crumb Coffee Shop</div>
+      </div></div>
+      <div class="tag"><span class="dot" style="background: #B5AC8C"></span>Before</div>
+    </div>
+    <div class="col">
+      <div class="phone shadow"><div class="screen new">
+        <div class="nav"><div class="logo"><b>k</b>Kettle &amp; Crumb</div><div class="book">Order ahead</div></div>
+        <div class="eyb">Coffee shop · Observatory</div>
+        <div class="accw">Your corner cup,</div>
+        <h2>Coffee shop in Observatory, Cape Town.</h2>
+        <div class="stage">
+          <div class="glow"></div>
+          <div class="side l" style="background-image: url('../../stock/coffee-shop/pour.jpg')"></div>
+          <div class="side r" style="background-image: url('../../stock/coffee-shop/latte-croissant.jpg')"></div>
+          <div class="circle"></div>
+          <div class="subj" style="background-image: url('../../stock/coffee-shop/latte-art.jpg')"></div>
+          <div class="badge"><svg viewBox="0 0 92 92"><defs><path id="c2" d="M46,46 m-33,0 a33,33 0 1,1 66,0 a33,33 0 1,1 -66,0"/></defs><text><textPath href="#c2">FRESH AT 5AM · OBS ·</textPath></text></svg><div class="core"></div></div>
+          <div class="chip">Order ahead · <b>ready in 6 min</b></div>
+        </div>
+        <p>Flat whites from R38, croissants baked at 5am. Order ahead and skip the queue.</p>
+        <div class="cta">
+          <div class="toggle">Order ahead<span class="knob"><svg class="a" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          <div class="wa" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></div>
+        </div>
+        <div class="strip">
+          <div><b>4.9 ★</b>860 reviews</div>
+          <div><b>06:30</b>open weekdays</div>
+        </div>
+      </div></div>
+      <div class="tag"><span class="dot" style="background: #0E7C66; box-shadow: 0 0 0 4px rgba(14,124,102,0.3)"></span>After &middot; by CAAS</div>
+    </div>
+  </div>
+  <div class="sig"><b>CAAS STUDIOS</b><span>Concept redesign &middot; DM &ldquo;SITE&rdquo; for yours</span></div>
+</div></body></html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Coffee shop in Observatory, Cape Town | Kettle &amp; Crumb</title>
+<meta name="description" content="Neighbourhood coffee shop in Observatory, Cape Town. Flat whites from R38, croissants baked at 5am and order-ahead pickup. Open from 06:30 on weekdays.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="../../brand/fonts.css">
+<style>
+  /* Layout: centered-magazine · font: serif (Instrument Serif display + Schibsted body) · shape: round (24–32px cards, full pills) · mode: tinted (pale jade page)
+     Hero: boards 03 (dark ground matching the cup photo, italic accent line over a headline with a full stop, logo letter + accent dot, dot pagination)
+         + 01 (floating glass pill nav with accent underline, glow behind the focal subject, toggle CTA with round knob, rotating-text badge, vertical indicators)
+         + 06 (subject on a big accent circle, a smaller circle cut by the bottom edge, 01 —— 03 progress line)
+     Sections: menu-style price list · zig-zag rows · three big numbers (order ahead) · testimonial carousel · hours strip · centred CTA */
+  :root {
+    --paper: #EEF3EC; --paper-2: #E2EBE3; --card: #FFFFFF; --dark: #0B1512; --dark-2: #13241F;
+    --ink: #13201B; --ink-2: #3D4E45; --ink-3: #55665D; --line: rgba(19,32,27,0.14); --line-2: rgba(19,32,27,0.3);
+    --on-d: #F3F7F2; --on-d-2: #C9D6CF; --on-d-3: #9DB0A6; --line-d: rgba(243,247,242,0.16); --line-d2: rgba(243,247,242,0.34);
+    --acc: #0E7C66; --acc-ink: #FFFFFF; --acc-2: #6FD9BC; --acc-2-ink: #0B1512;
+    --acc-soft: rgba(14,124,102,0.12); --glow: rgba(111,217,188,0.42); --glow-0: rgba(111,217,188,0);
+    --glass: rgba(11,21,18,0.6); --shade: rgba(11,21,18,0.22);
+    --wa: #25D366; --wa-ink: #08210F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { width: 1280px; background: var(--paper); color: var(--ink); font-family: "Schibsted Grotesk", sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { padding-left: 64px; padding-right: 64px; }
+  .photo { background-size: cover; background-position: center; }
+  .serif { font-family: "Instrument Serif", serif; font-weight: 400; }
+  em.s { font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; color: var(--acc); }
+  .lbl { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ink-3); }
+  h2 { margin: 16px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 76px; line-height: 0.98; letter-spacing: -0.015em; }
+  .center { text-align: center; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; height: 56px; padding: 0 28px; font-size: 17px; font-weight: 700; border-radius: 999px; }
+  .btn.pri { background: var(--acc); color: var(--acc-ink); }
+  .btn.out { border: 1.5px solid var(--line-2); color: var(--ink); }
+  .btn.wa { background: var(--wa); color: var(--wa-ink); }
+  svg.i { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  svg.f { width: 22px; height: 22px; fill: currentColor; }
+
+  /* HERO: dark stage, centred copy, three-photo strip with the cup on a big accent circle */
+  .hero { position: relative; height: 1180px; overflow: hidden; background: var(--dark); color: var(--on-d); border-radius: 0 0 40px 40px; }
+  .nav { position: absolute; top: 28px; left: 64px; right: 64px; height: 68px; z-index: 6; display: flex; align-items: center; justify-content: space-between;
+         padding: 0 8px 0 16px; border-radius: 999px; background: var(--glass); border: 1px solid var(--line-d); backdrop-filter: blur(14px); }
+  .logo { display: flex; align-items: center; gap: 12px; font-size: 19px; font-weight: 800; min-height: 44px; }
+  .logo b { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--line-d2); display: grid; place-items: center; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; font-size: 27px; position: relative; }
+  .logo b::after { content: ""; position: absolute; right: 1px; bottom: 3px; width: 8px; height: 8px; border-radius: 50%; background: var(--acc-2); }
+  .links { display: flex; gap: 32px; font-size: 15px; font-weight: 600; color: var(--on-d-2); }
+  .links a { position: relative; min-height: 44px; display: inline-flex; align-items: center; }
+  .links a.on { color: var(--on-d); }
+  .links a.on::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; border-radius: 2px; background: var(--acc-2); }
+  .nav .btn { height: 52px; background: var(--acc-2); color: var(--acc-2-ink); }
+  .copy { position: absolute; left: 0; right: 0; top: 170px; text-align: center; z-index: 4; }
+  .eyb { font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--on-d-2); }
+  .accl { font-family: "Instrument Serif", serif; font-style: italic; font-size: 46px; line-height: 1; color: var(--acc-2); margin-top: 26px; }
+  h1 { margin: 6px auto 0; max-width: 1000px; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 104px; line-height: 0.94; letter-spacing: -0.02em; }
+  .sub { margin: 24px auto 0; max-width: 600px; font-size: 19px; line-height: 1.5; color: var(--on-d-2); }
+  .ctas { display: flex; gap: 12px; margin-top: 32px; justify-content: center; align-items: center; }
+  .toggle { height: 64px; border-radius: 999px; background: var(--on-d); color: var(--dark); display: inline-flex; align-items: center; gap: 22px; padding: 6px 6px 6px 28px; font-size: 18px; font-weight: 800; }
+  .knob { width: 52px; height: 52px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; }
+  .wa-r { width: 64px; height: 64px; border-radius: 50%; background: var(--wa); color: var(--wa-ink); display: grid; place-items: center; }
+  .stage { position: absolute; left: 0; right: 0; top: 640px; height: 540px; }
+  .circle { position: absolute; left: 50%; top: 30px; width: 470px; height: 470px; margin-left: -235px; border-radius: 50%; background: var(--acc); }
+  .circle2 { position: absolute; left: 50%; bottom: -150px; width: 230px; height: 230px; margin-left: 150px; border-radius: 50%; background: var(--acc-2); opacity: 0.85; }
+  .glow { position: absolute; left: 50%; top: -120px; width: 900px; height: 800px; margin-left: -450px; background: radial-gradient(closest-side, var(--glow), var(--glow-0)); }
+  .subj { position: absolute; left: 50%; top: 40px; width: 420px; height: 520px; margin-left: -210px; background-position: 50% 62%; background-size: 150% auto;
+          -webkit-mask-image: radial-gradient(ellipse 48% 46% at 50% 54%, black 58%, transparent 100%); }
+  .side { position: absolute; top: 50px; width: 300px; height: 380px; border-radius: 28px; box-shadow: 0 30px 70px rgba(0,0,0,0.45); }
+  .side.l { left: 96px; transform: rotate(-5deg); }
+  .side.r { right: 96px; transform: rotate(5deg); }
+  .side .tag { position: absolute; left: 14px; right: 14px; bottom: 14px; background: var(--glass); border: 1px solid var(--line-d); backdrop-filter: blur(12px); border-radius: 18px; padding: 12px 16px; font-size: 14px; color: var(--on-d-2); }
+  .side .tag b { display: block; font-size: 17px; color: var(--on-d); }
+  .badge { position: absolute; left: 50%; top: 10px; margin-left: 140px; width: 150px; height: 150px; z-index: 3; }
+  .badge .ring { position: absolute; inset: 0; border-radius: 50%; background: var(--on-d); }
+  .badge > svg { position: absolute; inset: 0; width: 150px; height: 150px; }
+  .badge text { font-size: 13.4px; font-weight: 800; letter-spacing: 0.2em; fill: var(--dark); font-family: "Schibsted Grotesk", sans-serif; }
+  .badge .core { position: absolute; inset: 44px; border-radius: 50%; background: var(--acc); color: var(--acc-ink); display: grid; place-items: center; }
+  .chip { position: absolute; left: 50%; top: 452px; transform: translateX(-50%); text-align: center; z-index: 4; background: var(--glass); border: 1px solid var(--line-d); backdrop-filter: blur(14px); border-radius: 22px; padding: 14px 20px; }
+  .chip small { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-d-3); }
+  .chip b { display: block; font-size: 19px; margin-top: 4px; }
+  .prog { position: absolute; left: 64px; bottom: 34px; display: flex; align-items: center; gap: 16px; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; z-index: 4; }
+  .prog i { width: 120px; height: 1px; background: var(--line-d2); position: relative; }
+  .prog i::before { content: ""; position: absolute; left: 0; top: -1px; width: 40px; height: 3px; border-radius: 2px; background: var(--acc-2); }
+  .prog span { color: var(--on-d-3); }
+  .dots { position: absolute; right: 64px; bottom: 40px; display: flex; gap: 10px; z-index: 4; }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-d2); }
+  .dots i.on { background: var(--acc-2); width: 28px; border-radius: 6px; }
+  .vind { position: absolute; right: 26px; top: 330px; display: flex; flex-direction: column; gap: 10px; z-index: 4; }
+  .vind i { width: 3px; height: 24px; border-radius: 2px; background: var(--line-d2); }
+  .vind i.on { background: var(--acc-2); height: 48px; }
+  .rate { position: absolute; left: 64px; top: 540px; z-index: 4; font-size: 15px; color: var(--on-d-2); line-height: 1.5; }
+  .rate b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 44px; color: var(--on-d); line-height: 1; }
+  .from { position: absolute; right: 64px; top: 540px; z-index: 4; text-align: right; font-size: 15px; color: var(--on-d-2); line-height: 1.5; }
+  .from b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 44px; color: var(--on-d); line-height: 1; }
+
+  /* MENU: typographic price list, two columns */
+  .menu { padding-top: 120px; padding-bottom: 112px; }
+  .menu .intro { max-width: 640px; margin: 18px auto 0; font-size: 18px; line-height: 1.55; color: var(--ink-2); }
+  .mcols { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; margin-top: 64px; }
+  .mcol h3 { margin: 0 0 8px; font-size: 14px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--acc); }
+  .row { display: flex; align-items: baseline; gap: 14px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .row .nm { font-family: "Instrument Serif", serif; font-size: 34px; line-height: 1; white-space: nowrap; }
+  .row .d { display: block; font-size: 15px; color: var(--ink-3); margin-top: 6px; font-family: "Schibsted Grotesk", sans-serif; }
+  .row .lead { flex: 1; border-bottom: 1.5px dotted var(--line-2); transform: translateY(-8px); min-width: 30px; }
+  .row .p { font-size: 22px; font-weight: 800; white-space: nowrap; }
+  .row .pop { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--acc-ink); background: var(--acc); padding: 6px 10px; border-radius: 999px; margin-left: 10px; vertical-align: middle; font-family: "Schibsted Grotesk", sans-serif; }
+  .mnote { margin-top: 34px; font-size: 15px; color: var(--ink-3); }
+
+  /* ZIG-ZAG rows */
+  .zz { padding-top: 40px; padding-bottom: 96px; }
+  .zr { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; margin-top: 56px; }
+  .zr.flip .zi { order: 2; }
+  .zi { height: 460px; border-radius: 32px; }
+  .zt .n { font-family: "Instrument Serif", serif; font-style: italic; font-size: 30px; color: var(--acc); }
+  .zt h3 { text-wrap: balance; margin: 10px 0 0; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 54px; line-height: 1.02; }
+  .zt p { margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: var(--ink-2); max-width: 470px; }
+  .zt .facts { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
+  .zt .facts span { font-size: 14px; font-weight: 700; padding: 10px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+
+  /* ORDER AHEAD: three big numbers on a dark band */
+  .order { margin: 0 24px; border-radius: 40px; background: var(--dark); color: var(--on-d); padding: 112px 40px; position: relative; overflow: hidden; }
+  .order .glow3 { position: absolute; width: 900px; height: 600px; left: 50%; margin-left: -450px; top: -260px; background: radial-gradient(closest-side, var(--glow), var(--glow-0)); }
+  .order .lbl { color: var(--on-d-3); position: relative; }
+  .order h2 { position: relative; }
+  .order h2 em.s { color: var(--acc-2); }
+  .nums { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 64px; }
+  .nums { gap: 0; }
+  .nums::before { content: ""; position: absolute; left: 16.6%; right: 16.6%; top: 60px; border-top: 2px dashed var(--line-d2); }
+  .num { padding: 0 40px; text-align: center; position: relative; }
+  .num + .num { border-left: 1px solid var(--line-d); }
+  .num .big { display: inline-grid; place-items: center; width: 120px; height: 120px; border-radius: 50%; background: var(--dark); border: 1.5px solid var(--acc-2); font-size: 80px; line-height: 1; }
+  .num p { max-width: 300px; margin-left: auto; margin-right: auto; }
+  .num .big { font-family: "Instrument Serif", serif; color: var(--acc-2); }
+  .num h3 { margin: 26px 0 0; font-size: 24px; font-weight: 800; letter-spacing: -0.01em; }
+  .num p { margin: 10px 0 0; font-size: 16px; line-height: 1.5; color: var(--on-d-2); }
+  .order .ctas { position: relative; margin-top: 54px; }
+
+  /* TESTIMONIAL carousel */
+  .reviews { padding-top: 120px; padding-bottom: 112px; overflow: hidden; }
+  .track { position: relative; height: 420px; margin-top: 60px; }
+  .rv { position: absolute; top: 50%; left: 50%; width: 560px; border-radius: 30px; background: var(--card); padding: 44px 48px; text-align: left; box-shadow: 0 20px 50px var(--shade); }
+  .rv.c0 { transform: translate(-50%, -50%); z-index: 3; }
+  .rv.c1 { transform: translate(calc(-50% - 520px), -50%) scale(0.86); z-index: 1; opacity: 0.55; }
+  .rv.c2 { transform: translate(calc(-50% + 520px), -50%) scale(0.86); z-index: 1; opacity: 0.55; }
+  .rv blockquote { margin: 0; font-family: "Instrument Serif", serif; font-size: 36px; line-height: 1.12; }
+  .rv blockquote em { color: var(--acc); }
+  .rv .who { margin-top: 28px; display: flex; align-items: center; gap: 14px; font-size: 15px; color: var(--ink-3); }
+  .rv .who b { display: block; font-size: 17px; color: var(--ink); }
+  .rv .av { width: 48px; height: 48px; border-radius: 50%; background: var(--acc-soft); color: var(--acc); display: grid; place-items: center; font-weight: 800; font-size: 19px; }
+  .rv .st { margin-left: auto; color: var(--acc); letter-spacing: 3px; font-size: 17px; }
+  .rctl { display: flex; justify-content: center; align-items: center; gap: 18px; margin-top: 30px; }
+  .rctl .arr { width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid var(--line-2); display: grid; place-items: center; }
+  .rctl .dts { display: flex; gap: 8px; }
+  .rctl .dts i { width: 10px; height: 10px; border-radius: 50%; background: var(--line-2); }
+  .rctl .dts i.on { width: 28px; border-radius: 6px; background: var(--acc); }
+
+  /* HOURS strip */
+  .hours { margin: 0 64px; display: grid; grid-template-columns: repeat(4, 1fr); border-radius: 28px; background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+  .hours div { padding: 30px 32px; border-right: 1px solid var(--line); }
+  .hours div:last-child { border-right: 0; }
+  .hours small { display: block; font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-3); }
+  .hours b { display: block; font-family: "Instrument Serif", serif; font-weight: 400; font-size: 34px; margin-top: 8px; }
+  .hours span { display: block; font-size: 15px; color: var(--ink-2); margin-top: 4px; }
+  .hours .today { background: var(--acc); color: var(--acc-ink); }
+  .hours .today small, .hours .today span { color: var(--acc-ink); }
+
+  /* CENTRED CTA */
+  .cta { padding-top: 120px; padding-bottom: 120px; text-align: center; }
+  .cta .pics { display: flex; justify-content: center; margin-bottom: 36px; }
+  .cta .pics div { width: 76px; height: 76px; border-radius: 50%; border: 4px solid var(--paper); margin-left: -16px; }
+  .cta h2 { font-size: 84px; text-wrap: balance; }
+  .cta p { max-width: 520px; margin: 22px auto 0; font-size: 19px; line-height: 1.55; color: var(--ink-2); }
+  .cta .ctas { margin-top: 36px; }
+  .cta .toggle { background: var(--dark); color: var(--on-d); }
+  footer { display: flex; justify-content: space-between; align-items: center; padding: 30px 64px 40px; border-top: 1px solid var(--line); font-size: 15px; color: var(--ink-3); }
+  footer b { color: var(--ink); }
+</style></head>
+<body>
+
+<header class="hero">
+  <nav class="nav">
+    <a class="logo" href="#"><b>k</b>Kettle &amp; Crumb</a>
+    <div class="links"><a class="on" href="#menu">Coffee menu</a><a href="#menu">Pastries</a><a href="#order">Order ahead</a><a href="#hours">Hours in Obs</a></div>
+    <a class="btn" href="#order">Order ahead <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </nav>
+  <div class="copy">
+    <div class="eyb">Kettle &amp; Crumb · Coffee shop in Observatory, Cape Town</div>
+    <div class="accl">Your corner cup,</div>
+    <h1>Coffee shop in Observatory, Cape Town.</h1>
+    <p class="sub">Specialty coffee roasted in Salt River, croissants baked at 5am. Flat whites from R38, order ahead and skip the queue.</p>
+    <div class="ctas">
+      <a class="toggle" href="#order">Order ahead<span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="wa-r" href="#" aria-label="Order on WhatsApp"><svg class="f" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+    </div>
+  </div>
+  <div class="rate"><b>4.9</b>from 860 Google reviews</div>
+  <div class="from"><b>06:30</b>doors open on weekdays</div>
+  <div class="stage">
+    <div class="glow"></div>
+    <div class="side l photo" role="img" aria-label="Barista pouring latte art into a cup" style="background-image: url('../../stock/coffee-shop/pour.jpg'); background-position: 60% 50%"><div class="tag"><b>Flat white</b>R38 · oat milk +R8</div></div>
+    <div class="side r photo" role="img" aria-label="A croissant and coffee on a café table" style="background-image: url('../../stock/coffee-shop/latte-croissant.jpg'); background-position: 50% 62%"><div class="tag"><b>Butter croissant</b>R32 · out of the oven at 6</div></div>
+    <div class="circle"></div>
+    <div class="circle2"></div>
+    <div class="subj photo" role="img" aria-label="A cappuccino with latte art in a blue cup" style="background-image: url('../../stock/coffee-shop/latte-art.jpg')"></div>
+    <div class="badge" aria-hidden="true">
+      <div class="ring"></div>
+      <svg viewBox="0 0 150 150"><defs><path id="cir" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text><textPath href="#cir">ROASTED IN SALT RIVER · OBS ·</textPath></text></svg>
+      <div class="core"><svg class="i" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2.5 2.5 0 0 1 0 5h-2M8 3v3M12 3v3"/></svg></div>
+    </div>
+    <div class="chip"><small>Order ahead</small><b>Ready in 6 min</b></div>
+  </div>
+  <div class="prog" aria-hidden="true">01 <i></i><span>03</span></div>
+  <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+  <div class="vind" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+</header>
+
+<section class="menu wrap center" id="menu">
+  <div class="lbl">The menu</div>
+  <h2>Coffee &amp; pastry prices <em class="s">in Observatory</em></h2>
+  <p class="intro">Beans from our Salt River roaster, milk from a Durbanville dairy.</p>
+  <div class="mcols" style="text-align: left">
+    <div class="mcol">
+      <h3>Coffee</h3>
+      <div class="row"><div><span class="nm">Flat white</span><span class="pop">Most ordered</span><span class="d">Double shot · 180ml</span></div><span class="lead"></span><span class="p">R38</span></div>
+      <div class="row"><div><span class="nm">Cappuccino</span><span class="d">Single or double · 240ml</span></div><span class="lead"></span><span class="p">R36</span></div>
+      <div class="row"><div><span class="nm">Americano</span><span class="d">Our house espresso blend</span></div><span class="lead"></span><span class="p">R30</span></div>
+      <div class="row"><div><span class="nm">Iced latte</span><span class="d">Cold milk, double shot · 350ml</span></div><span class="lead"></span><span class="p">R45</span></div>
+      <div class="row"><div><span class="nm">Rooibos chai</span><span class="d">House spice blend, steamed milk</span></div><span class="lead"></span><span class="p">R42</span></div>
+    </div>
+    <div class="mcol">
+      <h3>From the oven</h3>
+      <div class="row"><div><span class="nm">Butter croissant</span><span class="d">Baked at 5am, every day</span></div><span class="lead"></span><span class="p">R32</span></div>
+      <div class="row"><div><span class="nm">Almond croissant</span><span class="d">Twice-baked, frangipane</span></div><span class="lead"></span><span class="p">R44</span></div>
+      <div class="row"><div><span class="nm">Cheese toastie</span><span class="d">Sourdough, mature cheddar, tomato</span></div><span class="lead"></span><span class="p">R72</span></div>
+      <div class="row"><div><span class="nm">Breakfast bun</span><span class="d">Egg, bacon or mushroom, relish</span></div><span class="lead"></span><span class="p">R85</span></div>
+      <div class="row"><div><span class="nm">Banana bread</span><span class="d">Slice, salted butter</span></div><span class="lead"></span><span class="p">R38</span></div>
+    </div>
+  </div>
+  <div class="mnote">Oat or almond milk +R8 · Decaf at no extra cost · Card, SnapScan and cash</div>
+</section>
+
+<section class="zz wrap">
+  <div class="zr">
+    <div class="zi photo" role="img" aria-label="Plant-filled café interior with wooden tables" style="background-image: url('../../stock/coffee-shop/interior.jpg')"></div>
+    <div class="zt"><div class="n">01</div><h3>A green room on Lower Main Road</h3><p>Forty seats under the plants, plugs at every table, video-call-fast Wi-Fi.</p><div class="facts"><span>40 seats</span><span>Free Wi-Fi</span><span>Dogs welcome</span></div></div>
+  </div>
+  <div class="zr flip">
+    <div class="zi photo" role="img" aria-label="Baristas working at a busy espresso bar" style="background-image: url('../../stock/coffee-shop/counter.jpg')"></div>
+    <div class="zt"><div class="n">02</div><h3>Roasted 4 km away, <em class="s">every Tuesday</em></h3><p>Single-origin beans from a small Salt River roaster. Take a 250g bag home for R165.</p><div class="facts"><span>Beans R165 / 250g</span><span>Ground to order</span></div></div>
+  </div>
+  <div class="zr">
+    <div class="zi photo" role="img" aria-label="Milk being poured into two iced coffees" style="background-image: url('../../stock/coffee-shop/iced.jpg'); background-position: 50% 40%"></div>
+    <div class="zt"><div class="n">03</div><h3>Iced coffee for long summer days</h3><p>18-hour cold brew, iced lattes and a honey-oat shaken espresso, from R40.</p><div class="facts"><span>Cold brew R40</span><span>Shaken espresso R48</span></div></div>
+  </div>
+</section>
+
+<section class="order center" id="order">
+  <div class="glow3"></div>
+  <div class="lbl">Order ahead</div>
+  <h2>Skip the queue <em class="s">in three taps</em></h2>
+  <div class="nums">
+    <div class="num"><div class="big">1</div><h3>Pick your drink</h3><p>Choose your drink, milk and pastry on the menu.</p></div>
+    <div class="num"><div class="big">2</div><h3>Pay by card or SnapScan</h3><p>Set a pickup time or say "as soon as it's ready".</p></div>
+    <div class="num"><div class="big">3</div><h3>Collect at the window</h3><p>Your name on the cup, ready in about 6 minutes.</p></div>
+  </div>
+  <div class="ctas">
+    <a class="toggle" href="#">Order ahead<span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="btn wa" href="#"><svg class="f" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Order on WhatsApp</a>
+  </div>
+</section>
+
+<section class="reviews wrap center">
+  <div class="lbl">Regulars</div>
+  <h2>What Obs says <em class="s">over a flat white</em></h2>
+  <div class="track">
+    <div class="rv c1" aria-hidden="true"><blockquote>&ldquo;My laptop has a favourite table here.&rdquo;</blockquote><div class="who"><span class="av">L</span><div><b>Lerato N.</b>Freelance designer</div></div></div>
+    <div class="rv c2" aria-hidden="true"><blockquote>&ldquo;The almond croissant is worth the walk from Mowbray.&rdquo;</blockquote><div class="who"><span class="av">J</span><div><b>James P.</b>Mowbray</div></div></div>
+    <div class="rv c0"><blockquote>&ldquo;I order from the bus stop and it&rsquo;s waiting with my name on it. <em>Best flat white in Obs.</em>&rdquo;</blockquote><div class="who"><span class="av">A</span><div><b>Aisha K.</b>Regular since 2023</div><span class="st" aria-label="5 out of 5 stars">★★★★★</span></div></div>
+  </div>
+  <div class="rctl"><div class="arr" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></div><div class="dts" aria-hidden="true"><i></i><i class="on"></i><i></i></div><div class="arr" aria-hidden="true"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></div>
+</section>
+
+<div class="hours" id="hours">
+  <div class="today"><small>Today · Sunday</small><b>08:00 – 13:00</b><span>Croissants till sold out</span></div>
+  <div><small>Mon – Fri</small><b>06:30 – 16:00</b><span>Order ahead from 06:15</span></div>
+  <div><small>Saturday</small><b>07:30 – 15:00</b><span>Market bakes from 8</span></div>
+  <div><small>Find us</small><b>54 Lower Main Rd</b><span>Observatory · street parking</span></div>
+</div>
+
+<section class="cta wrap">
+  <div class="pics" aria-hidden="true">
+    <div class="photo" style="background-image: url('../../stock/coffee-shop/latte-art.jpg')"></div>
+    <div class="photo" style="background-image: url('../../stock/coffee-shop/latte-croissant.jpg')"></div>
+    <div class="photo" style="background-image: url('../../stock/coffee-shop/iced.jpg')"></div>
+    <div class="photo" style="background-image: url('../../stock/coffee-shop/pour.jpg')"></div>
+  </div>
+  <h2>Your flat white, <em class="s">ready when you are.</em></h2>
+  <p>Order from your phone and collect it at the window on Lower Main Road.</p>
+  <div class="ctas">
+    <a class="toggle" href="#">Order ahead<span class="knob"><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a class="btn wa" href="#"><svg class="f" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Order on WhatsApp</a>
+  </div>
+</section>
+<footer><span><b>Kettle &amp; Crumb</b> · Neighbourhood coffee shop, Observatory, Cape Town</span><span>Concept by CAAS Studios · © 2026</span></footer>
+</body></html>
