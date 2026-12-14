@@ -855,16 +855,42 @@
       "hook": "Which coffee shop would you visit?",
       "metricool_id": 465985515,
       "scheduled": "2026-12-13T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "ab",
       "slug": "electrician",
       "brand": "LiveWire Electrical",
       "industry": "certified electrician",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-14-ab-electrician",
+      "palette": "sky",
+      "accent": "#FFD21F",
+      "dark": "#101216",
+      "ui_ref": "03+01+04",
+      "ui_sections": {
+        "pricing": "07",
+        "faq": "09"
+      },
+      "layout": "type-giant",
+      "sections": [
+        "marquee-ticker",
+        "service-scroller",
+        "three-big-numbers",
+        "price-word-glass",
+        "faq-glow",
+        "giant-type-cta"
+      ],
+      "font": "condensed",
+      "shape": "sharp",
+      "mode": "light",
+      "music": "upbeat",
+      "seo_h1": "Electrician in Cape Town",
+      "stock": "electrician",
+      "type": "reel",
+      "hook": "Which call-out card gets more clients: A or B?"
+    }
+  ],
+  "queue": [
     {
       "format": "landing",
       "slug": "gym",
