@@ -887,7 +887,9 @@
       "seo_h1": "Electrician in Cape Town",
       "stock": "electrician",
       "type": "reel",
-      "hook": "Which call-out card gets more clients: A or B?"
+      "hook": "Which call-out card gets more clients: A or B?",
+      "metricool_id": 467233499,
+      "scheduled": "2026-12-14T10:30:00+02:00"
     }
   ],
   "queue": [
@@ -924,6 +926,90 @@
       "slug": "interior-design",
       "brand": "Fold & Form Interiors",
       "industry": "interior design studio",
+      "status": "todo"
+    },
+    {
+      "format": "ab",
+      "slug": "physio",
+      "brand": "Motion Lab Physio",
+      "industry": "physiotherapy clinic",
+      "status": "todo"
+    },
+    {
+      "format": "landing",
+      "slug": "yoga-studio",
+      "brand": "Stillpoint Yoga",
+      "industry": "yoga & pilates studio",
+      "status": "todo"
+    },
+    {
+      "format": "before-after",
+      "slug": "pet-grooming",
+      "brand": "Wag & Wash",
+      "industry": "mobile pet grooming",
+      "status": "todo"
+    },
+    {
+      "format": "monitor",
+      "slug": "vineyard",
+      "brand": "Klipkop Wine Estate",
+      "industry": "wine farm & tasting room",
+      "status": "todo"
+    },
+    {
+      "format": "ab",
+      "slug": "driving-school",
+      "brand": "GreenLight Driving School",
+      "industry": "driving school",
+      "status": "todo"
+    },
+    {
+      "format": "landing",
+      "slug": "pool-service",
+      "brand": "BlueCrest Pools",
+      "industry": "pool cleaning & repairs",
+      "status": "todo"
+    },
+    {
+      "format": "before-after",
+      "slug": "optometrist",
+      "brand": "Clearview Optometrists",
+      "industry": "optometrist",
+      "status": "todo"
+    },
+    {
+      "format": "columns",
+      "slug": "solar",
+      "brand": "Sunvolt Solar",
+      "industry": "solar installer",
+      "status": "todo"
+    },
+    {
+      "format": "ab",
+      "slug": "laundromat",
+      "brand": "Spin Cycle Laundry",
+      "industry": "laundromat & dry cleaner",
+      "status": "todo"
+    },
+    {
+      "format": "landing",
+      "slug": "vet",
+      "brand": "Harbour Vet Clinic",
+      "industry": "veterinary clinic",
+      "status": "todo"
+    },
+    {
+      "format": "before-after",
+      "slug": "accountant",
+      "brand": "Ledgerline Accounting",
+      "industry": "small-business accountant",
+      "status": "todo"
+    },
+    {
+      "format": "monitor",
+      "slug": "surf-school",
+      "brand": "Swell Surf School",
+      "industry": "surf school",
       "status": "todo"
     }
   ],
