@@ -53,7 +53,7 @@ Mark the item `posted` with `"post"`, `"type": "reel"`, `"hook"`, `"hook_colour"
 2. `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` with the returned id as `creation_id`, `max_wait_seconds: 180`.
 3. `INSTAGRAM_GET_IG_MEDIA`: check the caption reads correctly and save the permalink.
 
-**Facebook Page (Composio)**, only if ACTIVE: `FACEBOOK_LIST_MANAGED_PAGES` with `fields: "id,name"` (never print access tokens). Use the CAAS Studios / Prosper Builds page and record its id here once known: `page_id: (not connected yet)`. If it isn't clear which page it is, ask Prosper and don't guess. Then `FACEBOOK_CREATE_VIDEO_POST`: `page_id`, `file_url` = the raw reel.mp4 URL, `description` = caption-facebook.txt, `title` = the hook, `published: true`.
+**Facebook Page (Composio)**, only if ACTIVE: `FACEBOOK_LIST_MANAGED_PAGES` with `fields: "id,name"` (never print access tokens). Use Prosper's Page **CAAS Enterprises**, `page_id: 1104044669462559` (connected 2026-12-15; the only Page on his account). If that id is missing from the list, don't post to another Page; tell Prosper. Then `FACEBOOK_CREATE_VIDEO_POST`: `page_id`, `file_url` = the raw reel.mp4 URL, `description` = caption-facebook.txt, `title` = the hook, `published: true`.
 
 **If a publish call errors or times out**, list today's media first: it may have gone out. Only if it isn't there, retry once, then use the backup.
 **Backup (Metricool)**: `createScheduledPost`, blogId 7037975, Africa/Johannesburg, now + 5 min, `autoPublish: true`, `draft: false`, `instagramData {"type":"REEL","showReelOnFeed":true}`, `videoCoverMilliseconds` = the cover time. Tell Prosper the backup was used.
