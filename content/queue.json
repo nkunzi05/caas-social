@@ -890,16 +890,38 @@
       "hook": "Which call-out card gets more clients: A or B?",
       "metricool_id": 467233499,
       "scheduled": "2026-12-14T10:30:00+02:00"
-    }
-  ],
-  "queue": [
+    },
     {
       "format": "landing",
       "slug": "gym",
       "brand": "Ironside Gym",
       "industry": "strength gym",
-      "status": "todo"
-    },
+      "status": "posted",
+      "post": "posts/2026-12-15-landing-gym",
+      "palette": "midnight",
+      "accent": "#3D5CFF",
+      "dark": "#0A0D1A",
+      "ui_ref": "03+01+05",
+      "ui_sections": {},
+      "layout": "bento",
+      "sections": [
+        "class-timetable",
+        "photo-bento",
+        "progress-chart-quote",
+        "price-bento",
+        "split-form-hours"
+      ],
+      "font": "sans",
+      "shape": "round",
+      "mode": "dark",
+      "music": "upbeat",
+      "seo_h1": "Strength gym in Salt River, Cape Town",
+      "stock": "gym",
+      "type": "reel",
+      "hook": "Would you join this gym from its site?"
+    }
+  ],
+  "queue": [
     {
       "format": "before-after",
       "slug": "car-wash",
