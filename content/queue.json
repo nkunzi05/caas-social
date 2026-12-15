@@ -1046,21 +1046,21 @@
   "queue": [
     {
       "format": "tip",
-      "slug": "facebook-page",
-      "question": "Do I need a website if I have a Facebook page?",
-      "hook": "Your Facebook page is not a website.",
+      "slug": "how-long",
+      "question": "How long does it take to build a website?",
+      "hook": "A website shouldn't take three months.",
       "answer": [
-        "New customers search Google",
-        "Prices get buried under old posts",
-        "Keep the page, add a site"
+        "7, 14 or 21 working days by plan",
+        "What delays it: logo, photos, details",
+        "Have these three ready"
       ],
       "keyword": "SITE",
       "status": "todo",
-      "prebuilt": "posts/_examples/07-tip",
-      "hook_colour": "lime",
+      "prebuilt": "posts/_prebuilt/how-long",
+      "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is.",
+      "hook_colour": "red",
       "music": "amapiano",
-      "cover_ms": 1800,
-      "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is."
+      "cover_ms": 2500
     },
     {
       "format": "tip",
@@ -1090,16 +1090,21 @@
     },
     {
       "format": "tip",
-      "slug": "how-long",
-      "question": "How long does it take to build a website?",
-      "hook": "A website shouldn't take three months.",
+      "slug": "facebook-page",
+      "question": "Do I need a website if I have a Facebook page?",
+      "hook": "Your Facebook page is not a website.",
       "answer": [
-        "7, 14 or 21 working days by plan",
-        "What delays it: logo, photos, details",
-        "Have these three ready"
+        "New customers search Google",
+        "Prices get buried under old posts",
+        "Keep the page, add a site"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "prebuilt": "posts/_examples/07-tip",
+      "hook_colour": "lime",
+      "music": "amapiano",
+      "cover_ms": 1800,
+      "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is."
     },
     {
       "format": "tip",
