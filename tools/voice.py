@@ -4,11 +4,13 @@ script.json in the post folder, one entry per scene, in order:
   [{"page_start": 0, "page_end": 2.7, "text": "Your Facebook page is not a website."}, ...]
 voice/01.mp3, 02.mp3 ... = the spoken line for each scene (ElevenLabs, see RUNBOOK step 4b).
 
+  python3 tools/voice.py posts/<id> split   cut voice/take.mp3 (one recording, ~1.5 s pauses) into 01.mp3, 02.mp3 ...
   python3 tools/voice.py posts/<id> plan    measure the clips -> timing.json (scenes hold until their line is finished)
   python3 tools/motion.py posts/<id> ...    film it (picks up timing.json by itself)
   python3 tools/voice.py posts/<id> mix     lay the voice over reel.mp4; the music dips under the voice
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -29,9 +31,35 @@ def clips(folder, n):
     return c
 
 
+def split(folder, n):
+    """Cut the take at its n-1 longest pauses."""
+    take = folder / "voice" / "take.mp3"
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(take), "-af", "silencedetect=n=-38dB:d=0.35", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    st = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", log)]
+    en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
+    total = dur(take)
+    gaps = [(a, b) for a, b in zip(st, en + [total] * (len(st) - len(en)))]
+    inner = [g for g in gaps if g[0] > 0.3 and g[1] < total - 0.3]
+    print("pauses:", [f"{a:.2f}-{b:.2f}" for a, b in inner])
+    cuts = sorted(sorted(inner, key=lambda g: g[0] - g[1])[: n - 1])
+    if len(cuts) < n - 1 or any(b - a < 0.7 for a, b in cuts):
+        sys.exit("can't find the pauses between lines: make one clip per line instead")
+    begin = next((b for a, b in gaps if a <= 0.05), 0.0)
+    finish = next((a for a, b in gaps if b >= total - 0.05), total)
+    edges = [begin] + [x for a, b in cuts for x in (a, b)] + [finish]
+    for i in range(n):
+        a, b = max(edges[2 * i] - 0.04, 0), min(edges[2 * i + 1] + 0.10, total)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(take), "-ss", f"{a:.3f}", "-to", f"{b:.3f}", "-af",
+                        f"afade=t=out:st={b - 0.06:.3f}:d=0.06", "-b:a", "192k", str(folder / "voice" / f"{i + 1:02d}.mp3")], check=True)
+
+
 def main():
     folder, cmd = Path(sys.argv[1]), sys.argv[2]
     script = json.loads((folder / "script.json").read_text())
+    if cmd == "split":
+        split(folder, len(script))
+        return
     cs = clips(folder, len(script))
     if cmd == "plan":
         t, scenes = 0.0, []

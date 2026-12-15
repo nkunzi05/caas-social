@@ -1,0 +1,42 @@
+name: Fetch voice clips
+# Approved by Prosper 2026-12-15. Downloads the voice-over audio listed in content/voice-requests.txt.
+# Line format:  posts/<id>/voice/<name>.mp3 <temporary audio URL from Composio>
+on:
+  push:
+    branches: [main]
+    paths: [content/voice-requests.txt, .github/workflows/fetch-voice.yml]
+permissions:
+  contents: write
+concurrency: fetch-voice
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download clips
+        run: |
+          set -u
+          failed=0
+          host='https://temp.4d4f16c61d89ec64e760039c4ec50717.r2.cloudflarestorage.com/'
+          while read -r out url; do
+            [ -z "${out:-}" ] && continue
+            case "$out" in \#*) continue;; esac
+            if ! printf '%s' "$out" | grep -qE '^posts/([A-Za-z0-9_-]+/){1,2}voice/[A-Za-z0-9_-]+\.mp3$'; then echo "SKIP (bad path)"; failed=1; continue; fi
+            case "$url" in "$host"*) ;; *) echo "SKIP (host not allowed) $out"; failed=1; continue;; esac
+            [ -s "$out" ] && continue
+            mkdir -p "$(dirname "$out")"
+            if curl -fsS -m 60 --max-filesize 5000000 "$url" -o "$out" && file -b --mime-type "$out" | grep -q '^audio/'; then echo "ok $out"
+            else echo "FAILED $out"; rm -f "$out"; failed=1; fi
+          done < content/voice-requests.txt
+          echo "failed=$failed" >> "$GITHUB_ENV"
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts
+          git diff --cached --quiet && exit 0
+          git commit -m "Add voice clips"
+          git pull --rebase && git push
+      - name: Report failures
+        if: env.failed == '1'
+        run: exit 1
