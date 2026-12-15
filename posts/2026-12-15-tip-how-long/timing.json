@@ -1,0 +1,45 @@
+{
+ "seconds": 20.29,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 4.2,
+   "text": "Three months? For a website? No, man!",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.866
+  },
+  {
+   "page_start": 4.2,
+   "page_end": 7.6,
+   "text": "We build a small one in seven working days. Seven!",
+   "video_start": 4.286,
+   "voice_at": 4.406,
+   "voice_len": 3.527
+  },
+  {
+   "page_start": 7.6,
+   "page_end": 10.8,
+   "text": "Want something bigger? Fourteen to twenty-one.",
+   "video_start": 8.233,
+   "voice_at": 8.353,
+   "voice_len": 2.717
+  },
+  {
+   "page_start": 10.8,
+   "page_end": 16.2,
+   "text": "But the clock only starts when you send me the goods: your logo, your photos, and your details.",
+   "video_start": 11.433,
+   "voice_at": 11.553,
+   "voice_len": 5.224
+  },
+  {
+   "page_start": 16.2,
+   "page_end": 19.4,
+   "text": "Got those ready? WhatsApp me. Let's go!",
+   "video_start": 17.077,
+   "voice_at": 17.197,
+   "voice_len": 2.795
+  }
+ ]
+}

@@ -921,6 +921,26 @@
       "hook": "Would you join this gym from its site?",
       "metricool_id": 469021097,
       "scheduled": "2026-12-15T10:30:00+02:00"
+    },
+    {
+      "format": "tip",
+      "slug": "how-long",
+      "question": "How long does it take to build a website?",
+      "hook": "A website shouldn't take three months.",
+      "answer": [
+        "7, 14 or 21 working days by plan",
+        "What delays it: logo, photos, details",
+        "Have these three ready"
+      ],
+      "keyword": "SITE",
+      "status": "posted",
+      "prebuilt": "posts/_prebuilt/how-long",
+      "hook_colour": "red",
+      "music": "amapiano",
+      "cover_ms": 3600,
+      "post": "posts/2026-12-15-tip-how-long",
+      "type": "reel",
+      "posted_on": "2026-12-15 (Prosper asked to post it the same day)"
     }
   ],
   "formats": {
@@ -1044,24 +1064,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "how-long",
-      "question": "How long does it take to build a website?",
-      "hook": "A website shouldn't take three months.",
-      "answer": [
-        "7, 14 or 21 working days by plan",
-        "What delays it: logo, photos, details",
-        "Have these three ready"
-      ],
-      "keyword": "SITE",
-      "status": "todo",
-      "prebuilt": "posts/_prebuilt/how-long",
-      "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is.",
-      "hook_colour": "red",
-      "music": "amapiano",
-      "cover_ms": 3600
-    },
     {
       "format": "tip",
       "slug": "cost",

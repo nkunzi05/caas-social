@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: how long does a website take</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+/* panels: each scene is a solid colour panel that slides up over the last one */
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:170px} h2{top:330px;font-size:126px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+
+
+.red{background:var(--bad);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)}
+/* S1: months falling away */
+h1{font-size:176px}
+.strike{position:relative;white-space:nowrap} .strike::after{content:"";position:absolute;left:-2%;right:-2%;top:54%;height:20px;border-radius:20px;background:var(--ink);transform:scaleX(0);transform-origin:left;animation:sweep .35s var(--ease-out) 2.9s both}
+.mon{position:absolute;left:170px;width:740px;top:1090px;height:470px;border-radius:44px;background:#fff;color:var(--ink);overflow:hidden;box-shadow:0 30px 70px rgba(80,10,0,.28);text-align:center}
+.mon em{display:block;font-style:normal;background:var(--ink);color:#fff;font-size:44px;font-weight:700;padding:26px 0}
+.mon b{display:block;font-size:190px;letter-spacing:-.06em;line-height:1;margin-top:52px}
+.off1{animation:tear .5s var(--ease-in) .45s both} .off2{animation:tear .5s var(--ease-in) 1.45s both}
+@keyframes tear{from{transform:none}to{transform:translate(340px,1150px) rotate(38deg)}}
+/* S2: working days */
+.cal{position:absolute;left:80px;right:80px;top:680px;background:#fff;border-radius:44px;padding:40px 34px 38px;box-sizing:border-box}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:12px} .wk b{font-size:32px;text-align:center;color:#555c68;font-weight:600;padding-bottom:10px}
+.wk i{height:150px;border-radius:24px;background:#EDEFF3;font-style:normal;position:relative} .wk i.off{background:none;border:3px dashed #D3D7DE}
+.wk s{position:absolute;inset:0;border-radius:24px;display:grid;place-items:center;text-decoration:none;font-size:72px;font-weight:800;letter-spacing:-.04em;background:var(--ink);color:#fff} .wk .live s{background:var(--acc);color:var(--acc-ink)}
+.up{position:absolute;left:80px;right:80px;top:1200px;border-radius:44px;background:var(--acc);color:var(--acc-ink);padding:44px 48px;font-size:70px;font-weight:800;letter-spacing:-.045em;line-height:1} .up small{display:block;margin-top:16px;font-size:38px;font-weight:600;letter-spacing:-.01em}
+/* S3: plans */
+.pl{position:absolute;left:80px;right:80px} .pl .tx{display:flex;justify-content:space-between;align-items:flex-end} .pl b{font-size:56px;letter-spacing:-.04em;line-height:1} .pl small{display:block;margin-top:12px;font-size:34px;color:var(--soft)}
+.pl .n{font-size:120px;font-weight:800;letter-spacing:-.06em;line-height:.85} .pl .n u{text-decoration:none;font-size:38px;letter-spacing:-.01em;margin-left:12px;font-weight:600}
+.bar{height:44px;border-radius:44px;background:var(--ink-3);margin-top:26px;overflow:hidden} .bar span{display:block;height:100%;border-radius:44px;background:var(--acc);transform-origin:left;animation:fill .8s var(--ease-out) var(--d) both}
+/* S4: the three things, sent as chat messages */
+.b{position:absolute;right:80px;border-radius:44px 44px 12px 44px;background:#fff;padding:34px 40px;display:flex;align-items:center;gap:34px;font-size:60px;font-weight:800;letter-spacing:-.04em;box-sizing:border-box;width:800px;height:230px}
+.b .v{flex:none;width:162px;height:162px;border-radius:30px;background:var(--ink);color:var(--acc);display:grid;place-items:center;font-size:92px;font-weight:800;overflow:hidden}
+.b small{display:block;margin-top:10px;font-size:34px;font-weight:600;color:#555c68;letter-spacing:0} .b .check{margin-left:auto;width:84px;height:84px;stroke:#17703C}
+.ph{grid-template-columns:1fr 1fr;gap:6px;background:#fff!important;padding:0} .ph i{width:78px;height:78px;border-radius:14px;background-size:cover;background-position:center}
+.ln{gap:0;align-content:center} .ln i{display:block;height:12px;width:104px;border-radius:9px;background:var(--acc);margin:7px 0} .ln i:last-child{width:64px;justify-self:start;margin-left:29px}
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+
+</style></head>
+<body data-seconds="19.4"><main class="reel">
+  <section class="p first red">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">A website shouldn’t take <span class="strike">3 months.</span></span></h1>
+    <div class="mon"><em>March</em><b>90 days</b></div>
+    <div class="mon off2"><em>February</em><b>60 days</b></div>
+    <div class="mon off1"><em>January</em><b>30 days</b></div>
+  </section>
+  <section class="p pap" style="--s:4.20s">
+    <div class="tag" style="color:#B3261E"><i></i>A small site</div>
+    <h2><span class="slam" style="--d:4.40s">Ready in 7 working days.</span></h2>
+    <div class="cal"><div class="wk"><b>Mon</b><b>Tue</b><b>Wed</b><b>Thu</b><b>Fri</b><b>Sat</b><b>Sun</b><i class="on"><s class="pop" style="--d:4.95s">1</s></i><i class="on"><s class="pop" style="--d:5.15s">2</s></i><i class="on"><s class="pop" style="--d:5.35s">3</s></i><i class="on"><s class="pop" style="--d:5.55s">4</s></i><i class="on"><s class="pop" style="--d:5.75s">5</s></i><i class="off"></i><i class="off"></i><i class="on"><s class="pop" style="--d:5.95s">6</s></i><i class="live"><s class="pop" style="--d:6.15s">7</s></i><i></i><i></i><i></i><i class="off"></i><i class="off"></i></div></div>
+    <div class="up rise" style="--d:6.35s">Your site is ready.<small>Starter plan, up to 5 pages</small></div>
+  </section>
+  <section class="p ink" style="--s:7.60s">
+    <div class="tag" style="color:var(--acc)"><i></i>Bigger sites</div>
+    <h2><span class="slam" style="--d:7.80s">14 to 21 working days.</span></h2>
+    <div class="pl rise" style="top:690px;--d:8.00s"><div class="tx"><div><b>Starter</b><small>1 to 5 pages</small></div><div class="n">7<u>days</u></div></div><div class="bar"><span style="width:33.3%;--d:8.20s"></span></div></div>
+    <div class="pl rise" style="top:980px;--d:8.20s"><div class="tx"><div><b>Business</b><small>5 to 8 pages</small></div><div class="n"><span data-count="14" data-from="7" data-at="8.40" data-dur=".8">7</span><u>days</u></div></div><div class="bar"><span style="width:66.6%;--d:8.45s"></span></div></div>
+    <div class="pl rise" style="top:1270px;--d:8.40s"><div class="tx"><div><b>Premium</b><small>Up to 15 pages, with bookings</small></div><div class="n"><span data-count="21" data-from="7" data-at="8.65" data-dur=".9">7</span><u>days</u></div></div><div class="bar"><span style="width:100%;--d:8.70s"></span></div></div>
+  </section>
+  <section class="p lil" style="--s:10.80s">
+    <div class="tag"><i></i>Before we start</div>
+    <h2><span class="slam" style="--d:11.00s">Send us these 3 things.</span></h2>
+    <div class="b from-r" style="top:690px;--d:11.80s"><div class="v">S</div><div>Your logo<small>The clearest one you have</small></div><svg class="check" style="--d:13.80s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <div class="b from-r" style="top:950px;--d:12.10s"><div class="v ph"><i style="background-image:url(../../stock/plumber/geyser.jpg)"></i><i style="background-image:url(../../stock/plumber/cabinet.jpg)"></i><i style="background-image:url(../../stock/plumber/pipe-wall.jpg)"></i><i style="background-image:url(../../stock/plumber/toilet.jpg)"></i></div><div>Your photos<small>Real work beats stock photos</small></div><svg class="check" style="--d:14.65s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <div class="b from-r" style="top:1210px;--d:12.40s"><div class="v ln"><i></i><i></i><i></i></div><div>Your details<small>Services, prices, areas</small></div><svg class="check" style="--d:15.45s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+  </section>
+  <section class="p lime" style="--s:16.20s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:156px"><span class="slam" style="--d:16.35s">Got those ready?</span></h2>
+    <div class="num rise" style="--d:16.60s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:16.85s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:17.00s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
