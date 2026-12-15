@@ -2,13 +2,9 @@
 
 Automated Instagram content for **CAAS Studios** (@prosper.builds).
 
-Every day, including weekends, at about 09:47 (Cape Town time) a scheduled Claude task:
-1. takes the next item from `content/queue.json` (rotating four formats: A vs B comparison, photo landing page, before vs after, a 3-slide homepage "columns" carousel, and a single "monitor" homepage post),
-2. pulls free Unsplash photos for that industry into `stock/` (via the "Fetch stock photos" GitHub workflow), designs the post from the approved examples in `posts/_examples/` and renders it to a 1080×1350 JPG,
-3. commits them to `posts/`,
-4. publishes the carousel to Instagram through Metricool.
+Every day at about 09:47 (Cape Town time) a scheduled Claude task takes the next question from `content/queue.json`, makes a 12–16 second animated tip Reel, and publishes it through Composio to Instagram (and Facebook once connected), with Metricool as backup. It also writes a short post for Prosper to paste into local Facebook groups.
 
-The steps it follows are in [`RUNBOOK.md`](RUNBOOK.md). Brand colours and fonts live in `brand/brand.css`.
+Steps: [`RUNBOOK.md`](RUNBOOK.md). Prices and claims the videos may use: [`content/facts.md`](content/facts.md). Reference video: `posts/_examples/07-tip/`. The earlier website-scroll Reels are paused (`RUNBOOK-websites.md`).
 
 To change what gets posted, edit `content/queue.json` — reorder, delete or add items.
-This repo must stay **public**: Metricool downloads the images from here.
+This repo must stay **public**: Instagram and Facebook download the videos from here.

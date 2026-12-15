@@ -923,7 +923,13 @@
       "scheduled": "2026-12-15T10:30:00+02:00"
     }
   ],
-  "queue": [
+  "formats": {
+    "ab": "posts/_examples/01-ab",
+    "landing": "posts/_examples/02-landing",
+    "before-after": "posts/_examples/03-before-after",
+    "tip": "posts/_examples/07-tip"
+  },
+  "paused": [
     {
       "format": "before-after",
       "slug": "car-wash",
@@ -1037,9 +1043,364 @@
       "status": "todo"
     }
   ],
-  "formats": {
-    "ab": "posts/_examples/01-ab",
-    "landing": "posts/_examples/02-landing",
-    "before-after": "posts/_examples/03-before-after"
-  }
+  "queue": [
+    {
+      "format": "tip",
+      "slug": "facebook-page",
+      "question": "Do I need a website if I have a Facebook page?",
+      "hook": "Your Facebook page is not a website.",
+      "answer": [
+        "New customers search Google",
+        "Prices get buried under old posts",
+        "Keep the page, add a site"
+      ],
+      "keyword": "SITE",
+      "status": "todo",
+      "prebuilt": "posts/_examples/07-tip",
+      "hook_colour": "lime",
+      "music": "upbeat",
+      "cover_ms": 1800
+    },
+    {
+      "format": "tip",
+      "slug": "cost",
+      "question": "How much does a website cost in South Africa?",
+      "hook": "What does a website really cost?",
+      "answer": [
+        "Starter R2 998, Business R5 499, Premium R9 999, all once-off",
+        "What changes the price: pages, bookings, shop",
+        "Domain and hosting are billed separately: always ask"
+      ],
+      "keyword": "PRICE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "no-whatsapps",
+      "question": "Why does nobody contact me from my website?",
+      "hook": "Nobody WhatsApps you from your site? Look here.",
+      "answer": [
+        "The button is missing or at the bottom",
+        "The phone number can't be tapped",
+        "No price, so they leave"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "number-one-google",
+      "question": "Can you get me number one on Google?",
+      "hook": "“We'll get you #1 on Google.” Run.",
+      "answer": [
+        "Nobody can honestly guarantee it",
+        "What helps: titles, sitemap, Search Console, Business Profile"
+      ],
+      "keyword": "GOOGLE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "how-long",
+      "question": "How long does it take to build a website?",
+      "hook": "A website shouldn't take three months.",
+      "answer": [
+        "7, 14 or 21 working days by plan",
+        "What delays it: logo, photos, details",
+        "Have these three ready"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "who-owns-domain",
+      "question": "Do I own my website and domain?",
+      "hook": "Check who owns your domain. Today.",
+      "answer": [
+        "It should be registered in your name",
+        "If not, you could lose it when you change designer",
+        "How to ask"
+      ],
+      "keyword": "DOMAIN",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "monthly-fees",
+      "question": "Do I pay every month for a website?",
+      "hook": "Paying for your website every month? Ask why.",
+      "answer": [
+        "What's once-off and what renews: domain and hosting",
+        "Ask for both in writing before you pay"
+      ],
+      "keyword": "PRICE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "not-on-google",
+      "question": "Why can't I find my business on Google?",
+      "hook": "Google your business name right now.",
+      "answer": [
+        "No Business Profile, no site, or Google hasn't indexed it yet",
+        "Start with a free Google Business Profile"
+      ],
+      "keyword": "GOOGLE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "wix-or-designer",
+      "question": "Can't I just build it myself on Wix?",
+      "hook": "Build it yourself or pay someone?",
+      "answer": [
+        "DIY suits you if you have time and a simple need",
+        "Pay when leads matter more than the evenings it costs you"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "what-to-prepare",
+      "question": "What do you need from me to start?",
+      "hook": "5 things to send your web designer",
+      "answer": [
+        "Logo",
+        "Photos of real work",
+        "Services and prices",
+        "Area you cover",
+        "WhatsApp number"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "show-prices",
+      "question": "Should I put prices on my website?",
+      "hook": "Hiding your prices costs you calls.",
+      "answer": [
+        "People assume it's expensive or move on",
+        "Use 'from R…'",
+        "You get fewer time-wasters"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "photos",
+      "question": "Can I use photos from my phone?",
+      "hook": "Stop using stock photos of strangers.",
+      "answer": [
+        "Your own work builds trust",
+        "Daylight, clean lens, before and after"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "how-many-pages",
+      "question": "How many pages do I need?",
+      "hook": "You don't need 20 pages.",
+      "answer": [
+        "Home, services, prices, about, contact is enough for most",
+        "Add pages per service or area later"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "outside-cape-town",
+      "question": "Do you only work in Cape Town?",
+      "hook": "You never have to meet your web designer.",
+      "answer": [
+        "Everything over WhatsApp and calls",
+        "Clients anywhere in South Africa",
+        "Private link to check progress"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "old-website",
+      "question": "When should I redo my website?",
+      "hook": "3 signs your website is too old",
+      "answer": [
+        "You have to pinch to zoom on a phone",
+        "Wrong prices or number",
+        "You're embarrassed to share the link"
+      ],
+      "keyword": "REDO",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "google-business-profile",
+      "question": "What is a Google Business Profile?",
+      "hook": "The free Google listing most owners skip",
+      "answer": [
+        "Puts you on Google Maps",
+        "Photos, hours, reviews, call button",
+        "It's free to create"
+      ],
+      "keyword": "GOOGLE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "bookings",
+      "question": "Can customers book online?",
+      "hook": "Still taking bookings at 10 at night?",
+      "answer": [
+        "Customer picks a slot themselves",
+        "Online booking comes with Premium, R9 999"
+      ],
+      "keyword": "BOOK",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "scam-check",
+      "question": "How do I know a web designer is legit?",
+      "hook": "Ask this before you pay a web designer",
+      "answer": [
+        "Can I see live sites?",
+        "Whose name is the domain in?",
+        "What costs extra?",
+        "How many changes?"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "seo-meaning",
+      "question": "What is SEO?",
+      "hook": "SEO explained in 10 seconds",
+      "answer": [
+        "Helping Google understand what you do and where",
+        "Page titles, areas, useful answers",
+        "It takes time"
+      ],
+      "keyword": "GOOGLE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "word-of-mouth",
+      "question": "I get work from word of mouth. Why a website?",
+      "hook": "“I get enough work from referrals.”",
+      "answer": [
+        "Referrals still look you up first",
+        "A site confirms you're real and shows prices"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "instagram-vs-website",
+      "question": "Is Instagram enough for my business?",
+      "hook": "10k followers won't answer 'how much?'",
+      "answer": [
+        "Instagram gets attention",
+        "A site answers price, area, booking",
+        "Link one to the other"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "online-shop",
+      "question": "Can I sell online?",
+      "hook": "Do you really need an online shop?",
+      "answer": [
+        "Under about ten products, WhatsApp ordering may be enough to start",
+        "A shop makes sense with stock, delivery and card payments; it's quoted"
+      ],
+      "keyword": "SHOP",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "reviews",
+      "question": "How do I get more Google reviews?",
+      "hook": "Ask for a review like this",
+      "answer": [
+        "Ask the day you finish",
+        "Send the direct link on WhatsApp",
+        "Reply to every one"
+      ],
+      "keyword": "GOOGLE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "changes",
+      "question": "What if I don't like the design?",
+      "hook": "“What if I hate the design?”",
+      "answer": [
+        "You see it on a private link first",
+        "2 rounds of changes on Starter, 4 on Business"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "missed-calls",
+      "question": "What happens to the calls I miss?",
+      "hook": "You were on a roof. They called someone else.",
+      "answer": [
+        "A site works while you do",
+        "WhatsApp button, prices and a quote form catch the lead"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "free-website",
+      "question": "Can I get a free website?",
+      "hook": "The catch with a free website",
+      "answer": [
+        "Their ads and their name in your link",
+        "Limits on what you can change",
+        "Fine for testing, weak for trust"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "email-address",
+      "question": "Do I need a business email?",
+      "hook": "yourbusiness@gmail.com is costing you trust",
+      "answer": [
+        "An address on your own domain looks established",
+        "You need a domain first"
+      ],
+      "keyword": "DOMAIN",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "first-thing",
+      "question": "What should people see first on my site?",
+      "hook": "Your homepage has one job.",
+      "answer": [
+        "What you do, where, and how to contact you",
+        "All before they scroll"
+      ],
+      "keyword": "SITE",
+      "status": "todo"
+    }
+  ]
 }

@@ -71,7 +71,7 @@ def cta_slide(spec):
   <p class="sub">Clean, fast websites for small businesses. Designed around your brand.</p>
   <div class="btns">
     <span class="pill solid">DM us &ldquo;SITE&rdquo;</span>
-    <span class="pill">WhatsApp +27 665 989 442</span>
+    <span class="pill">WhatsApp +27 79 670 9827</span>
   </div>
   <div class="base"><span>caas-studios.vercel.app</span><span>Cape Town</span></div>
 </div></body></html>
