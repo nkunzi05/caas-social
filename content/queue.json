@@ -1090,18 +1090,6 @@
     },
     {
       "format": "tip",
-      "slug": "number-one-google",
-      "question": "Can you get me number one on Google?",
-      "hook": "“We'll get you #1 on Google.” Run.",
-      "answer": [
-        "Nobody can honestly guarantee it",
-        "What helps: titles, sitemap, Search Console, Business Profile"
-      ],
-      "keyword": "GOOGLE",
-      "status": "todo"
-    },
-    {
-      "format": "tip",
       "slug": "how-long",
       "question": "How long does it take to build a website?",
       "hook": "A website shouldn't take three months.",
@@ -1401,6 +1389,18 @@
         "All before they scroll"
       ],
       "keyword": "SITE",
+      "status": "todo"
+    },
+    {
+      "format": "tip",
+      "slug": "number-one-google",
+      "question": "Can you get me number one on Google?",
+      "hook": "“We'll get you #1 on Google.” Run.",
+      "answer": [
+        "Nobody can honestly guarantee it",
+        "What helps: titles, sitemap, Search Console, Business Profile"
+      ],
+      "keyword": "GOOGLE",
       "status": "todo"
     }
   ]
