@@ -940,7 +940,10 @@
       "cover_ms": 3600,
       "post": "posts/2026-12-15-tip-how-long",
       "type": "reel",
-      "posted_on": "2026-12-15 (Prosper asked to post it the same day)"
+      "posted_on": "2026-12-15 (Prosper asked to post it the same day)",
+      "tone": "disbelief",
+      "ig_media_id": "17901191631418933",
+      "fb_video_id": "1902672364059634"
     }
   ],
   "formats": {
@@ -1075,7 +1078,8 @@
         "Domain and hosting are billed separately: always ask"
       ],
       "keyword": "PRICE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "straight-talker"
     },
     {
       "format": "tip",
@@ -1088,7 +1092,8 @@
         "No price, so they leave"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "detective"
     },
     {
       "format": "tip",
@@ -1106,7 +1111,8 @@
       "hook_colour": "lime",
       "music": "amapiano",
       "cover_ms": 1800,
-      "prebuilt_note": "Design and captions are finished, but the voice is the old flat take. Rewrite script.json in the entertaining tone, record it again (RUNBOOK 4b, clips named line-1.mp3 ...), time the visuals, re-render and mix before publishing."
+      "prebuilt_note": "Design and captions are finished, but the voice is the old flat take. Rewrite script.json in its `tone`, record it again (RUNBOOK 4b, clips named line-1.mp3 ...), time the visuals, re-render and mix before publishing.",
+      "tone": "teasing"
     },
     {
       "format": "tip",
@@ -1119,7 +1125,8 @@
         "How to ask"
       ],
       "keyword": "DOMAIN",
-      "status": "todo"
+      "status": "todo",
+      "tone": "urgent-friend"
     },
     {
       "format": "tip",
@@ -1131,7 +1138,8 @@
         "Ask for both in writing before you pay"
       ],
       "keyword": "PRICE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "calm-expert"
     },
     {
       "format": "tip",
@@ -1143,7 +1151,8 @@
         "Start with a free Google Business Profile"
       ],
       "keyword": "GOOGLE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "storyteller"
     },
     {
       "format": "tip",
@@ -1155,7 +1164,8 @@
         "Pay when leads matter more than the evenings it costs you"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "hype"
     },
     {
       "format": "tip",
@@ -1170,7 +1180,8 @@
         "WhatsApp number"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "disbelief"
     },
     {
       "format": "tip",
@@ -1183,7 +1194,8 @@
         "You get fewer time-wasters"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "straight-talker"
     },
     {
       "format": "tip",
@@ -1195,7 +1207,8 @@
         "Daylight, clean lens, before and after"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "detective"
     },
     {
       "format": "tip",
@@ -1207,7 +1220,8 @@
         "Add pages per service or area later"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "teasing"
     },
     {
       "format": "tip",
@@ -1220,7 +1234,8 @@
         "Private link to check progress"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "urgent-friend"
     },
     {
       "format": "tip",
@@ -1233,7 +1248,8 @@
         "You're embarrassed to share the link"
       ],
       "keyword": "REDO",
-      "status": "todo"
+      "status": "todo",
+      "tone": "calm-expert"
     },
     {
       "format": "tip",
@@ -1246,7 +1262,8 @@
         "It's free to create"
       ],
       "keyword": "GOOGLE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "storyteller"
     },
     {
       "format": "tip",
@@ -1258,7 +1275,8 @@
         "Online booking comes with Premium, R9 999"
       ],
       "keyword": "BOOK",
-      "status": "todo"
+      "status": "todo",
+      "tone": "hype"
     },
     {
       "format": "tip",
@@ -1272,7 +1290,8 @@
         "How many changes?"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "disbelief"
     },
     {
       "format": "tip",
@@ -1285,7 +1304,8 @@
         "It takes time"
       ],
       "keyword": "GOOGLE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "straight-talker"
     },
     {
       "format": "tip",
@@ -1297,7 +1317,8 @@
         "A site confirms you're real and shows prices"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "detective"
     },
     {
       "format": "tip",
@@ -1310,7 +1331,8 @@
         "Link one to the other"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "teasing"
     },
     {
       "format": "tip",
@@ -1322,7 +1344,8 @@
         "A shop makes sense with stock, delivery and card payments; it's quoted"
       ],
       "keyword": "SHOP",
-      "status": "todo"
+      "status": "todo",
+      "tone": "urgent-friend"
     },
     {
       "format": "tip",
@@ -1335,7 +1358,8 @@
         "Reply to every one"
       ],
       "keyword": "GOOGLE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "calm-expert"
     },
     {
       "format": "tip",
@@ -1347,7 +1371,8 @@
         "2 rounds of changes on Starter, 4 on Business"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "storyteller"
     },
     {
       "format": "tip",
@@ -1359,7 +1384,8 @@
         "WhatsApp button, prices and a quote form catch the lead"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "hype"
     },
     {
       "format": "tip",
@@ -1372,7 +1398,8 @@
         "Fine for testing, weak for trust"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "disbelief"
     },
     {
       "format": "tip",
@@ -1384,7 +1411,8 @@
         "You need a domain first"
       ],
       "keyword": "DOMAIN",
-      "status": "todo"
+      "status": "todo",
+      "tone": "straight-talker"
     },
     {
       "format": "tip",
@@ -1396,7 +1424,8 @@
         "All before they scroll"
       ],
       "keyword": "SITE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "detective"
     },
     {
       "format": "tip",
@@ -1408,7 +1437,8 @@
         "What helps: titles, sitemap, Search Console, Business Profile"
       ],
       "keyword": "GOOGLE",
-      "status": "todo"
+      "status": "todo",
+      "tone": "teasing"
     }
   ]
 }

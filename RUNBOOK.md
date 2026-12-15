@@ -35,8 +35,19 @@ Reference for quality and structure: `posts/_examples/07-tip/motion.html` (solid
 ## 4b. Voice-over (Prosper's ElevenLabs voice)
 1. Write `script.json`: one spoken line per scene with that scene's `page_start` and `page_end` (see `posts/_examples/07-tip/script.json`). Say what the scene shows in natural spoken words, first person as Prosper. About 40–50 words in total, so the Reel stays at 20 s or less. Spell things the way they should be said ("two thousand nine hundred and ninety-eight rand"). Don't read out the phone number; say "WhatsApp me".
 2. In Composio, check that his own `elevenlabs` account is ACTIVE (`COMPOSIO_MANAGE_CONNECTIONS` action `list`; the "instant account" is not his). His cloned voice is "Prosper (my voice)", `voice_id: aWlEa0MX6OHu7UCG2Rx3` (checked 2026-12-15; KIT was only the name of an API key). Pass his account in every call: use the one with alias `kit-voice` (the older `prosper-voice` connection holds a key ID instead of a key and always fails).
-3. **Entertaining tone** (Prosper, 2026-12-15: "use my voice however with the entertaining tone"). Write it like he's telling a friend something a bit ridiculous: short reactions, questions he answers himself, a "No, man!" where it fits. Not every line shouts; mix surprise, play and confidence. Facts stay exact and nobody gets insulted.
-   `ELEVENLABS_TEXT_TO_SPEECH` once **per line**, `model_id: "eleven_v4"`, `mp3_44100_128`, stability 0.5, similarity_boost 0.8, with one or two tags at the start or where the feeling changes: `[in disbelief]`, `[laughs]`, `[excited]`, `[playfully]`, `[confidently]`. No `<break>` tags with v4. Keep tags out of script.json. Generate only when the script is final: it uses his credits.
+3. **Entertaining, and a different tone for every Reel** (Prosper, 2026-12-15: "use my voice however with the entertaining tone", then "Vary the tone for every Reel"). Use the item's `tone`; if it has none, pick the one that fits the topic best and wasn't used in the last 4 Reels (`tone` on the items in `done`). The tone changes the wording, the tags and the pace, not only the delivery. Never open with the same joke or catchphrase as a recent Reel ("No, man!" was used on 15 Dec).
+   | tone | sounds like | tags to try |
+   |---|---|---|
+   | `disbelief` | can't believe people put up with this | `[in disbelief]` `[laughs]` |
+   | `straight-talker` | a friend who tells you the real price, no fuss | `[confidently]` `[matter-of-fact]` |
+   | `detective` | working out a small mystery, then the reveal | `[whispers]` `[curious]` `[surprised]` |
+   | `teasing` | playful, poking fun at a habit we all have | `[playfully]` `[chuckles]` |
+   | `urgent-friend` | "stop what you're doing and check this" | `[urgently]` `[seriously]` |
+   | `storyteller` | a tiny story about an invented owner | `[warmly]` `[pauses]` `[laughs]` |
+   | `hype` | match-day commentator counting it down | `[excited]` `[shouting]` (one line at most) |
+   | `calm-expert` | relaxed, dry humour, knows the answer | `[calmly]` `[sighs]` |
+   Facts stay exact, nobody gets insulted, and it must still sound like Prosper.
+   `ELEVENLABS_TEXT_TO_SPEECH` once **per line**, `model_id: "eleven_v4"`, `mp3_44100_128`, stability 0.5, similarity_boost 0.8, with one or two tags at the start or where the feeling changes. No `<break>` tags with v4. Keep tags out of script.json. Generate only when the script is final: it uses his credits.
 4. **Fetch through GitHub** (Prosper approved this on 2026-12-15; the workspace can't reach the audio host). Commit and push the post folder with `script.json`, and replace the non-comment lines in `content/voice-requests.txt` with one line per clip: `posts/<id>/voice/line-1.mp3 <the s3url>`, and so on. The "Fetch voice clips" workflow commits them within about a minute: `git pull` every 10 s for up to 4 minutes. Links last an hour. It skips files that already exist, so use new names for a retake. Only use this job for his voice-over audio.
 5. `python3 tools/voice.py posts/<id> clean`, then `plan` (about 20 s in total). A clip much longer than its words need may be reading the tag aloud: redo that line without it. Then time the key visual moments in motion.html to the words (see `posts/_prebuilt/how-long`: the strike lands on "No, man!" and the ticks on each item), render with `tools/motion.py`, then `python3 tools/voice.py posts/<id> mix`. Check the audio stream and that no line is cut off.
 - **Never use any other voice.** If his account isn't connected, the voice isn't found, or the download is blocked, publish the Reel with music only and tell Prosper in one line what is missing.
@@ -48,7 +59,7 @@ Reference for quality and structure: `posts/_examples/07-tip/motion.html` (solid
 - `group-post.txt`: for Prosper to paste into local Facebook groups. Written as him: a useful tip or a question, no link, no price, no hard sell, under 90 words. Meta doesn't let tools post in groups, so he does this one himself.
 
 ## 6. Commit, push, publish
-Mark the item `posted` with `"post"`, `"type": "reel"`, `"hook"`, `"hook_colour"`, move it to `done`, commit and push to main. The push must succeed first. Wait until the raw.githubusercontent.com reel.mp4 URL returns 200.
+Mark the item `posted` with `"post"`, `"type": "reel"`, `"hook"`, `"hook_colour"`, `"tone"`, move it to `done`, commit and push to main. The push must succeed first. Wait until the raw.githubusercontent.com reel.mp4 URL returns 200.
 **Instagram (Composio)**. It publishes straight away, so don't call publish before 10:00 SAST; peak is 10:00–11:00.
 1. `INSTAGRAM_POST_IG_USER_MEDIA`: `ig_user_id: "me"`, `media_type: "REELS"`, `video_url` = the raw reel.mp4 URL, `cover_url` = the raw reel-cover.jpg URL, `share_to_feed: true`, `caption` = caption.txt. If `"me"` is refused, use 17841434383444752.
    **Write hashtags with a plain `#`. Ignore the tool's advice to send `%23`:** on 12 Dec that put a literal "%23SmallBusiness…" in the live caption.
@@ -63,7 +74,7 @@ If Facebook isn't connected, post to Instagram and tell Prosper in one line that
 Save the media ids and permalinks on the queue item and push.
 
 ## 7. Report
-Send Prosper reel-cover.jpg and reel.mp4, and one short message: the topic, where it was posted, and the full group-post.txt text ready to paste.
+Send Prosper reel-cover.jpg and reel.mp4, and one short message: the topic, the tone, where it was posted, and the full group-post.txt text ready to paste.
 **Mondays:** add followers vs last week and, for the past week's Reels, reach, average watch time and skip rate (`INSTAGRAM_GET_IG_MEDIA_INSIGHTS`: reach, ig_reels_avg_watch_time in ms, reels_skip_rate), against the old website Reels: about 12 people reached, 3.7 s watched, 80% skipped. Name the best topic and move similar questions up the queue. Ask how many WhatsApp leads came in.
 If fewer than 7 `todo` items are left, add 14 more questions owners ask (pricing, time, Google, ownership, WhatsApp, trust, DIY, social media), without repeating `done`.
 If something blocks you, don't publish a half-finished Reel: tell Prosper what failed and how to fix it.
