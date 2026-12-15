@@ -1,6 +1,6 @@
 # CAAS Studios daily Reel runbook: FAQ and myth-busting tips
 
-**Changed 2026-12-15 (Prosper): "we need to change this immediately".** Website-scroll Reels are stopped. Every day is now a short animated tip that answers a question business owners ask about websites. No filming, no voice-over of Prosper, no face.
+**Changed 2026-12-15 (Prosper): "we need to change this immediately".** Website-scroll Reels are stopped. Every day is now a short animated tip that answers a question business owners ask about websites. No filming and no face. Since 2026-12-15 each Reel has a voice-over in Prosper's own ElevenLabs voice explaining what's on screen, over amapiano-style music.
 **Purpose: leads for CAAS Studios.** Local small-business owners should end up on WhatsApp. Followers come second.
 Old website steps: `RUNBOOK-websites.md` (paused, don't follow).
 
@@ -13,7 +13,7 @@ Old website steps: `RUNBOOK-websites.md` (paused, don't follow).
 ## 2. Pick the topic
 First `"status": "todo"` in `content/queue.json` → `queue`. One item per run. Ignore the `paused` list. Never repeat a `posted` item.
 Post folder: `posts/<YYYY-MM-DD>-tip-<slug>`.
-- `"prebuilt"`: copy that folder's files, change `../../../` to `../../` in motion.html, look at the frames, go to step 5.
+- `"prebuilt"`: copy that folder's files, change `../../../` to `../../` in motion.html, look at the frames, do step 4b (voice-over) and re-render, then go to step 5.
 - If this item's folder already exists with a reel.mp4 (an earlier run stopped midway), reuse it.
 
 ## 3. Write it
@@ -28,8 +28,17 @@ Reference for quality and structure: `posts/_examples/07-tip/motion.html` (solid
 - **Vary it:** don't reuse the previous post's hook colour or the same scene visuals. Rotate hook panels through lime, ink, paper, lilac and the red `--bad` (dark text on lime, paper, lilac and red).
 - Invented example businesses only. No real logos, including Facebook, Google and WhatsApp logos.
 - **Last scene (about 3 s):** "Need a website?" or a line that fits the topic, "WhatsApp Prosper 079 670 9827" large, then "Or comment <KEYWORD> and we'll send you …".
+- **Music:** `amapiano` (a South African groove made from scratch in tools/music.py; Prosper asked for a change on 2026-12-15). Don't go back to `upbeat`. Never use copyrighted or trending songs.
 - Check stills first: `python3 tools/motion.py posts/<id> --stills 0,1.5,… --out <scratch>` at every scene, and Read them. Fix overlaps, clipped words, empty screens and anything too brief to read (allow about 0.3 s per word).
-- Render: `python3 tools/motion.py posts/<id> --music upbeat|lofi|chill|house --cover <time the full hook is showing>`. Check that it has an audio stream. Copy `reel-cover.jpg` to `slide1.jpg` (another scheduled task links to it).
+- Render: `python3 tools/motion.py posts/<id> --music amapiano --cover <time the full hook is showing>`. Check that it has an audio stream. Copy `reel-cover.jpg` to `slide1.jpg` (another scheduled task links to it).
+
+## 4b. Voice-over (Prosper's ElevenLabs voice)
+1. Write `script.json`: one spoken line per scene with that scene's `page_start` and `page_end` (see `posts/_examples/07-tip/script.json`). Say what the scene shows in natural spoken words, first person as Prosper. About 40–50 words in total, so the Reel stays at 20 s or less. Spell things the way they should be said ("two thousand nine hundred and ninety-eight rand"). Don't read out the phone number; say "WhatsApp me".
+2. In Composio, check that his own `elevenlabs` account is ACTIVE (`COMPOSIO_MANAGE_CONNECTIONS` action `list`; the "instant account" is not his). `ELEVENLABS_GET_VOICES` → the voice named **KIT** → its `voice_id`. Pass his account in every call.
+3. `ELEVENLABS_TEXT_TO_SPEECH` once per line (`eleven_multilingual_v2`, stability 0.45, similarity_boost 0.8). Download each file straight away to `voice/01.mp3`, `02.mp3` … (links expire in an hour).
+4. `python3 tools/voice.py posts/<id> plan` (fits each scene to its line), then render with `tools/motion.py`, then `python3 tools/voice.py posts/<id> mix`. Check the audio stream and the total length, and that no line is cut off.
+- **Never use any other voice.** If his account isn't connected, KIT isn't found, or the download is blocked, publish the Reel with music only and tell Prosper in one line what is missing.
+- Never write an API key into this repo (it is public), a caption or a message.
 
 ## 5. Write three texts
 - `caption.txt` (Instagram): the hook, 2–3 short lines that answer the question, then "WhatsApp Prosper on 079 670 9827, or comment <KEYWORD>…", then 5–7 hashtags mixing #smallbusinesssa #capetownbusiness #webdesignsouthafrica with topic tags.

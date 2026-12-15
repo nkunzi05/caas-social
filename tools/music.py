@@ -5,7 +5,7 @@ no licence, no attribution, nothing for Instagram to mute.
 
 Usage:
   python3 tools/music.py posts/<post-id>                 # add music to an existing reel.mp4 (video is copied, not re-encoded)
-  python3 tools/music.py posts/<post-id> --style upbeat  # pick a style: lofi | upbeat | chill | house
+  python3 tools/music.py posts/<post-id> --style upbeat  # pick a style: amapiano | lofi | upbeat | chill | house
   python3 tools/music.py --wav out.wav --seconds 22 --style chill   # just write a WAV
 In code: make_track(seconds, style, seed) -> float32 stereo array at 44.1 kHz (tools/reel.py uses this).
 
@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np
 
 SR = 44100
-STYLES = ("lofi", "upbeat", "chill", "house")
+STYLES = ("amapiano", "lofi", "upbeat", "chill", "house")
 
 # Chord progressions as semitone offsets from the key root (7th chords; voiced in make_track)
 PROGRESSIONS = [
@@ -122,7 +122,61 @@ def add(buf, sig, start, gain=1.0, pan=0.0):
     buf[s:s + len(sig), 1] += sig * np.sqrt(0.5 * (1 + pan))
 
 
+def log_drum(freq, dur, rng):
+    """Amapiano log drum: a short, woody bass note that bends down into pitch."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    f = freq * (1 + 0.55 * np.exp(-t * 38))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = np.sin(ph) + 0.35 * np.sin(2 * ph) * np.exp(-t * 14) + 0.12 * np.sin(3 * ph) * np.exp(-t * 25)
+    return np.tanh(x * 1.9) * np.exp(-t * 4.2) * np.clip((dur - t) / 0.05, 0, 1)
+
+
+def make_amapiano(seconds: float, seed: int = 0) -> np.ndarray:
+    """South African groove, 112 bpm: shaker, soft four-to-the-floor, log drum, warm minor-9 keys.
+    Mids are left open on purpose so a voice-over sits on top."""
+    rng = np.random.default_rng(seed)
+    beat = 60 / 112; bar = beat * 4; s16 = beat / 4
+    total = int((seconds + 0.5) * SR)
+    keys, drums, logs = (np.zeros((total, 2)) for _ in range(3))
+    key = 45 + int(rng.integers(0, 5))                               # A2..C#3
+    prog = [[0, -4, 3, -2], [0, 5, -4, -2], [0, -2, -4, 5]][int(rng.integers(0, 3))]
+    qual = {0: [0, 3, 7, 10, 14], 5: [0, 3, 7, 10, 14], -4: [0, 4, 7, 11, 14], 3: [0, 4, 7, 11, 14], -2: [0, 4, 7, 10, 14]}
+    pats = [[(0, 0, .5), (3, 0, .3), (6, 7, .35), (8, 0, .3), (11, 10, .3), (14, 7, .35)],
+            [(0, 0, .6), (5, 0, .25), (7, 12, .25), (10, 7, .35), (13, 10, .25), (15, 0, .2)]]
+    for b in range(int(np.ceil(seconds / bar)) + 1):
+        t0 = b * bar; off = prog[b % 4]; root = key + off
+        for at, ln in ((0, 1.4), (6, .9), (11, 1.1)):                # syncopated keys
+            for i, c in enumerate(qual[off]):
+                add(keys, tone(midi_hz(root + 12 + c), ln * beat * 1.3, "rhodes", rng), t0 + at * s16 + i * .006, .12 if at == 0 else .08, pan=(i - 2) * .22)
+        for at, c, ln in pats[b % 2]:
+            m = root - 12 + c
+            add(logs, log_drum(midi_hz(m if m >= 33 else m + 12), ln * beat * 2, rng), t0 + at * s16, .42)
+        for q in range(4):
+            add(drums, kick(rng, .8), t0 + q * beat, .42)
+        for at in (4, 12):
+            add(drums, snare(rng, clap=True), t0 + at * s16, .17, pan=-.1)
+        for at in (3, 10):                                           # rim
+            n = int(.05 * SR); t = np.arange(n) / SR
+            add(drums, np.sin(2 * np.pi * 1700 * t) * np.exp(-t * 110), t0 + at * s16, .10, pan=.3)
+        for at in range(16):                                         # shaker, pushed on the off-beat
+            n = int(.07 * SR); t = np.arange(n) / SR
+            e = np.sin(np.pi * np.clip(t / .06, 0, 1)) ** 2
+            add(drums, highpass(rng.uniform(-1, 1, n), 5500) * e, t0 + at * s16 + (.012 if at % 2 else 0), (.05, .035, .11, .045)[at % 4], pan=.4)
+    tt = np.arange(total) / SR
+    duck = (1 - .4 * np.exp(-((tt % beat) / beat) * 6))[:, None]
+    keys = np.stack([highpass(lowpass(keys[:, c], 2600), 180) for c in (0, 1)], 1)
+    mix = (keys + logs) * duck + drums
+    d = int(.031 * SR); mix[d:, 0] += .2 * keys[:-d, 1]; mix[2 * d:, 1] += .2 * keys[:-2 * d, 0]
+    mix = mix[:int(seconds * SR)]; n = len(mix); fade = np.ones(n)
+    fo = int(1.2 * SR); fade[-fo:] = np.linspace(1, 0, fo) ** 1.5; fi = int(.03 * SR); fade[:fi] = np.linspace(0, 1, fi)
+    mix = np.tanh(mix * fade[:, None] * 1.25) / np.tanh(1.25)
+    rms = np.sqrt(np.mean(mix ** 2)) or 1
+    return (mix * min(.18 / rms, .89 / (np.abs(mix).max() or 1))).astype(np.float32)
+
+
 def make_track(seconds: float, style: str = "lofi", seed: int = 0) -> np.ndarray:
+    if style == "amapiano":
+        return make_amapiano(seconds, seed)
     p = PRESETS[style]
     rng = np.random.default_rng(seed)
     key = 48 + int(rng.integers(0, 12)) % 12                          # C3..B3

@@ -1058,8 +1058,9 @@
       "status": "todo",
       "prebuilt": "posts/_examples/07-tip",
       "hook_colour": "lime",
-      "music": "upbeat",
-      "cover_ms": 1800
+      "music": "amapiano",
+      "cover_ms": 1800,
+      "prebuilt_note": "No voice yet: do step 4b with its script.json, then re-render and mix."
     },
     {
       "format": "tip",
