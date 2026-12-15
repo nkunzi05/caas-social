@@ -1060,7 +1060,7 @@
       "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is.",
       "hook_colour": "red",
       "music": "amapiano",
-      "cover_ms": 2500
+      "cover_ms": 3600
     },
     {
       "format": "tip",
@@ -1104,7 +1104,7 @@
       "hook_colour": "lime",
       "music": "amapiano",
       "cover_ms": 1800,
-      "prebuilt_note": "Finished, with Prosper's voice. Publish this reel.mp4 as it is."
+      "prebuilt_note": "Design and captions are finished, but the voice is the old flat take. Rewrite script.json in the entertaining tone, record it again (RUNBOOK 4b, clips named line-1.mp3 ...), time the visuals, re-render and mix before publishing."
     },
     {
       "format": "tip",
