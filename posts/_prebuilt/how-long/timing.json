@@ -1,0 +1,45 @@
+{
+ "seconds": 18.29,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 2.8,
+   "text": "A website shouldn't take three months.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.142
+  },
+  {
+   "page_start": 2.8,
+   "page_end": 6.2,
+   "text": "We build a small one in seven working days.",
+   "video_start": 2.8,
+   "voice_at": 2.92,
+   "voice_len": 2.377
+  },
+  {
+   "page_start": 6.2,
+   "page_end": 9.4,
+   "text": "Bigger sites take fourteen to twenty-one.",
+   "video_start": 6.2,
+   "voice_at": 6.32,
+   "voice_len": 2.299
+  },
+  {
+   "page_start": 9.4,
+   "page_end": 13.2,
+   "text": "The clock starts when you send your logo, your photos and your business details.",
+   "video_start": 9.4,
+   "voice_at": 9.52,
+   "voice_len": 4.075
+  },
+  {
+   "page_start": 13.2,
+   "page_end": 16.4,
+   "text": "Got those ready? WhatsApp me, and let's start.",
+   "video_start": 13.895,
+   "voice_at": 14.015,
+   "voice_len": 3.971
+  }
+ ]
+}
