@@ -1,0 +1,45 @@
+{
+ "seconds": 18.32,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 2.7,
+   "text": "Your Facebook page is not a website.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.377
+  },
+  {
+   "page_start": 2.7,
+   "page_end": 5.8,
+   "text": "New customers search Google first, and your page is easy to miss.",
+   "video_start": 2.797,
+   "voice_at": 2.917,
+   "voice_len": 3.736
+  },
+  {
+   "page_start": 5.8,
+   "page_end": 8.9,
+   "text": "And your prices? Buried under last year's posts.",
+   "video_start": 6.953,
+   "voice_at": 7.073,
+   "voice_len": 3.344
+  },
+  {
+   "page_start": 8.9,
+   "page_end": 12,
+   "text": "Keep the page, but add a website with prices and a WhatsApp button.",
+   "video_start": 10.716,
+   "voice_at": 10.836,
+   "voice_len": 4.18
+  },
+  {
+   "page_start": 12,
+   "page_end": 15,
+   "text": "Need one? WhatsApp me, or comment site.",
+   "video_start": 15.316,
+   "voice_at": 15.436,
+   "voice_len": 2.429
+  }
+ ]
+}

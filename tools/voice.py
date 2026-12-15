@@ -82,7 +82,7 @@ def main():
     flt.append("".join(f"[v{i}]" for i in range(n)) + f"amix=inputs={n}:normalize=0:duration=longest,apad,loudnorm=I=-15:TP=-1.5:LRA=7,"
                "aresample=44100,asplit=2[vo][key]")
     flt.append("[0:a]aresample=44100,volume=-9dB[m];[m][key]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=280[duck]")
-    flt.append("[duck][vo]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89[a]")
+    flt.append("[duck][vo]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.8:level=false[a]")
     tmp = folder / "reel.voice.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(flt), "-map", "0:v", "-map", "[a]",
                     "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", str(timing["seconds"]), "-movflags", "+faststart", str(tmp)], check=True)

@@ -13,7 +13,7 @@ Old website steps: `RUNBOOK-websites.md` (paused, don't follow).
 ## 2. Pick the topic
 First `"status": "todo"` in `content/queue.json` → `queue`. One item per run. Ignore the `paused` list. Never repeat a `posted` item.
 Post folder: `posts/<YYYY-MM-DD>-tip-<slug>`.
-- `"prebuilt"`: copy that folder's files, change `../../../` to `../../` in motion.html, look at the frames, do step 4b (voice-over) and re-render, then go to step 5.
+- `"prebuilt"`: copy that folder's files, change `../../../` to `../../` in motion.html, look at the frames. If the folder has `timing.json`, its reel.mp4 is finished, voice included: don't re-render, go to step 6 (its captions are written too).
 - If this item's folder already exists with a reel.mp4 (an earlier run stopped midway), reuse it.
 
 ## 3. Write it
@@ -35,8 +35,9 @@ Reference for quality and structure: `posts/_examples/07-tip/motion.html` (solid
 ## 4b. Voice-over (Prosper's ElevenLabs voice)
 1. Write `script.json`: one spoken line per scene with that scene's `page_start` and `page_end` (see `posts/_examples/07-tip/script.json`). Say what the scene shows in natural spoken words, first person as Prosper. About 40–50 words in total, so the Reel stays at 20 s or less. Spell things the way they should be said ("two thousand nine hundred and ninety-eight rand"). Don't read out the phone number; say "WhatsApp me".
 2. In Composio, check that his own `elevenlabs` account is ACTIVE (`COMPOSIO_MANAGE_CONNECTIONS` action `list`; the "instant account" is not his). His cloned voice is "Prosper (my voice)", `voice_id: aWlEa0MX6OHu7UCG2Rx3` (checked 2026-12-15; KIT was only the name of an API key). Pass his account in every call: use the one with alias `kit-voice` (the older `prosper-voice` connection holds a key ID instead of a key and always fails).
-3. `ELEVENLABS_TEXT_TO_SPEECH` once per line (`eleven_multilingual_v2`, stability 0.45, similarity_boost 0.8). Download each file straight away to `voice/01.mp3`, `02.mp3` … (links expire in an hour).
-4. `python3 tools/voice.py posts/<id> plan` (fits each scene to its line), then render with `tools/motion.py`, then `python3 tools/voice.py posts/<id> mix`. Check the audio stream and the total length, and that no line is cut off.
+3. `ELEVENLABS_TEXT_TO_SPEECH` once, all lines in one take with `<break time="1.5s" />` between them (`eleven_multilingual_v2`, `mp3_44100_128`, stability 0.45, similarity_boost 0.8). Generate only when the script is final: it uses his credits.
+4. **Fetch it through GitHub** (Prosper approved this on 2026-12-15; the workspace can't reach the audio host). Commit and push the post folder with `script.json`, and replace the non-comment lines in `content/voice-requests.txt` with `posts/<id>/voice/take.mp3 <the s3url>`. The "Fetch voice clips" workflow commits the file within about a minute: `git pull` every 10 s for up to 4 minutes. The link lasts an hour. Only use this job for his voice-over audio.
+5. `python3 tools/voice.py posts/<id> split`, then `plan` (fits each scene to its line; 20 s or less in total), then render with `tools/motion.py`, then `python3 tools/voice.py posts/<id> mix`. If `split` can't find the pauses, make one clip per line (`01.mp3`, `02.mp3` …) the same way. Each split clip should have a sensible length for its line. Check the audio stream and that no line is cut off.
 - **Never use any other voice.** If his account isn't connected, the voice isn't found, or the download is blocked, publish the Reel with music only and tell Prosper in one line what is missing.
 - Never write an API key into this repo (it is public), a caption or a message.
 
