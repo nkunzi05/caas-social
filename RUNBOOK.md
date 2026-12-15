@@ -34,10 +34,10 @@ Reference for quality and structure: `posts/_examples/07-tip/motion.html` (solid
 
 ## 4b. Voice-over (Prosper's ElevenLabs voice)
 1. Write `script.json`: one spoken line per scene with that scene's `page_start` and `page_end` (see `posts/_examples/07-tip/script.json`). Say what the scene shows in natural spoken words, first person as Prosper. About 40–50 words in total, so the Reel stays at 20 s or less. Spell things the way they should be said ("two thousand nine hundred and ninety-eight rand"). Don't read out the phone number; say "WhatsApp me".
-2. In Composio, check that his own `elevenlabs` account is ACTIVE (`COMPOSIO_MANAGE_CONNECTIONS` action `list`; the "instant account" is not his). `ELEVENLABS_GET_VOICES` → the voice named **KIT** → its `voice_id`. Pass his account in every call: use the one with alias `kit-voice` (the older `prosper-voice` connection holds a key ID instead of a key and always fails).
+2. In Composio, check that his own `elevenlabs` account is ACTIVE (`COMPOSIO_MANAGE_CONNECTIONS` action `list`; the "instant account" is not his). His cloned voice is "Prosper (my voice)", `voice_id: aWlEa0MX6OHu7UCG2Rx3` (checked 2026-12-15; KIT was only the name of an API key). Pass his account in every call: use the one with alias `kit-voice` (the older `prosper-voice` connection holds a key ID instead of a key and always fails).
 3. `ELEVENLABS_TEXT_TO_SPEECH` once per line (`eleven_multilingual_v2`, stability 0.45, similarity_boost 0.8). Download each file straight away to `voice/01.mp3`, `02.mp3` … (links expire in an hour).
 4. `python3 tools/voice.py posts/<id> plan` (fits each scene to its line), then render with `tools/motion.py`, then `python3 tools/voice.py posts/<id> mix`. Check the audio stream and the total length, and that no line is cut off.
-- **Never use any other voice.** If his account isn't connected, KIT isn't found, or the download is blocked, publish the Reel with music only and tell Prosper in one line what is missing.
+- **Never use any other voice.** If his account isn't connected, the voice isn't found, or the download is blocked, publish the Reel with music only and tell Prosper in one line what is missing.
 - Never write an API key into this repo (it is public), a caption or a message.
 
 ## 5. Write three texts
