@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: what does a website cost</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+/* panels: each scene is a solid colour panel that slides up over the last one */
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:170px} h2{top:330px;font-size:126px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.055)}to{transform:none}}
+
+
+.red{background:var(--bad);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)}
+h1{font-size:172px}
+/* S1: the dodgy chat */
+.ask1,.rep{position:absolute;border-radius:48px;font-size:68px;font-weight:700;letter-spacing:-.035em;line-height:1.1;padding:38px 48px}
+.ask1{right:80px;top:970px;background:var(--ink);color:#fff;border-bottom-right-radius:12px;animation:in1 .6s var(--ease-out) both}
+@keyframes in1{from{transform:translate(120px,130px) rotate(5deg)}to{transform:none}}
+.tp{position:absolute;left:80px;top:1160px}
+.rep{left:80px;top:1160px;background:#fff;color:var(--ink);border-bottom-left-radius:12px;transform-origin:0 100%}
+.rep span{position:relative;white-space:nowrap} .rep span::after{content:"";position:absolute;left:-3%;right:-3%;top:50%;height:12px;border-radius:12px;background:#B3261E;transform:scaleX(0);transform-origin:left;animation:sweep .3s var(--ease-out) 2.25s both}
+.stamp{position:absolute;right:80px;top:1330px;rotate:-5deg} .stamp b{display:block;background:var(--acc);color:var(--acc-ink);font-size:112px;letter-spacing:-.05em;line-height:1;padding:26px 44px 36px;border-radius:26px}
+/* S2: price tags */
+.tagc{position:absolute;box-sizing:border-box;border-radius:44px;background:var(--ink);color:#fff;transform-origin:50% 0;animation:swing .9s var(--ease-out) var(--d) both}
+@keyframes swing{0%{opacity:0;transform:translateY(-160px) rotate(9deg)}35%{opacity:1}55%{transform:translateY(0) rotate(-3deg)}78%{transform:rotate(1.4deg)}100%{opacity:1;transform:none}}
+.tagc::before{content:"";position:absolute;right:44px;top:40px;width:44px;height:44px;border-radius:50%;background:var(--acc)}
+.tagc b{display:block;letter-spacing:-.04em;line-height:1} .tagc small{display:block;font-weight:600;color:var(--soft);font-size:36px;margin-top:12px} .tagc em{display:block;font-style:normal;font-weight:800;letter-spacing:-.065em;line-height:1;white-space:nowrap}
+.once{position:absolute;left:80px;right:80px;top:1418px;height:140px;border-radius:44px;background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:24px;font-size:58px;font-weight:800;letter-spacing:-.04em}
+.once .check{width:66px;height:66px;stroke:#17703C}
+/* S3: switches */
+.sw{position:absolute;left:80px;right:80px;height:250px;box-sizing:border-box;border-radius:44px;background:var(--ink-3);padding:0 48px;display:flex;align-items:center;justify-content:space-between}
+.sw b{display:block;font-size:66px;letter-spacing:-.045em;line-height:1} .sw small{display:block;margin-top:20px;font-size:42px;font-weight:700;color:var(--acc);letter-spacing:-.01em;animation:rise .4s var(--ease-out) var(--on) both}
+.tg{position:relative;flex:none;width:190px;height:106px;border-radius:106px;background:#39435A;overflow:hidden} .tg::before{content:"";position:absolute;inset:0;background:var(--acc);animation:fadein .25s linear var(--on) both}
+.tg i{position:absolute;left:10px;top:10px;width:86px;height:86px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px rgba(7,11,20,.35);animation:knob .35s var(--ease-spring) var(--on) both}
+@keyframes fadein{from{opacity:0}to{opacity:1}} @keyframes knob{from{transform:none}to{transform:translateX(84px)}}
+/* S4: the quote */
+.quote{position:absolute;left:80px;right:80px;top:660px;height:640px;box-sizing:border-box;border-radius:44px;background:#fff;padding:44px 48px;animation:rise .55s var(--ease-out) 13s both;box-shadow:0 30px 70px rgba(80,10,0,.28)}
+.quote .t{font-size:36px;font-weight:700;color:#555c68;margin-bottom:14px}
+.ql{position:relative;display:flex;justify-content:space-between;align-items:center;height:158px;border-top:3px solid #E3E5EA} .ql div{position:relative} .ql b{display:block;font-size:56px;letter-spacing:-.04em;line-height:1} .ql small{display:block;margin-top:10px;font-size:32px;font-weight:600;color:#555c68}
+.ql>span{position:relative;text-align:right;font-size:40px;font-weight:700;letter-spacing:-.025em;line-height:1.1}
+.ql.hl::before{content:"";position:absolute;left:-26px;right:-26px;top:10px;bottom:10px;border-radius:26px;background:var(--acc);transform:scaleX(0);transform-origin:left;animation:sweep .4s var(--ease-out) var(--d) both} .ql.hl small{color:#33401a}
+.qb{position:absolute;left:80px;right:80px;top:1345px;background:var(--ink);color:#fff;border-radius:48px 48px 12px 48px;padding:38px 48px 42px;font-size:60px;font-weight:700;line-height:1.1;letter-spacing:-.035em;transform-origin:100% 100%}
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+
+</style></head>
+<body data-seconds="19.95"><main class="reel">
+  <section class="p first lil">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">What does a website really cost?</span></h1>
+    <div class="ask1">How much for a website?</div>
+    <div class="tp"><div class="typing" style="--d:.5s;--e:1.2s"><i></i><i></i><i></i></div></div>
+    <div class="rep pop" style="--d:1.25s"><span>It depends…</span></div>
+    <div class="stamp"><b class="slam" style="--d:2.3s">No dodging.</b></div>
+  </section>
+  <section class="p lime" style="--s:3.35s">
+    <div class="tag"><i></i>Our prices</div>
+    <h2><span class="slam" style="--d:3.6s">From R2 998. You pay once.</span></h2>
+    <div class="tagc" style="left:80px;right:80px;top:640px;height:370px;padding:44px 52px;--d:3.85s"><b style="font-size:60px">Starter</b><small>1 to 5 pages</small><em style="font-size:196px;margin-top:8px">R2 998</em></div>
+    <div class="tagc" style="left:80px;width:448px;top:1040px;height:348px;padding:40px 40px;--d:4.7s"><b style="font-size:52px">Business</b><small>5 to 8 pages</small><em style="font-size:110px;margin-top:60px">R5 499</em></div>
+    <div class="tagc" style="right:80px;width:448px;top:1040px;height:348px;padding:40px 40px;--d:5.1s"><b style="font-size:52px">Premium</b><small>Up to 15 pages</small><em style="font-size:110px;margin-top:60px">R9 999</em></div>
+    <div class="once pop" style="--d:6.8s"><svg class="check" style="--d:6.95s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Once-off. No VAT added.</div>
+  </section>
+  <section class="p ink" style="--s:8.1s">
+    <div class="tag" style="color:var(--acc)"><i></i>Why prices differ</div>
+    <h2><span class="slam" style="--d:8.25s">What moves the price?</span></h2>
+    <div class="sw rise" style="top:690px;--d:8.3s;--on:8.75s"><div><b>More pages</b><small>5 to 8 pages: R5 499</small></div><div class="tg"><i></i></div></div>
+    <div class="sw rise" style="top:970px;--d:8.4s;--on:9.6s"><div><b>Online bookings</b><small>Premium: R9 999</small></div><div class="tg"><i></i></div></div>
+    <div class="sw rise" style="top:1250px;--d:8.5s;--on:10.4s"><div><b>Online shop</b><small>We quote you first</small></div><div class="tg"><i></i></div></div>
+  </section>
+  <section class="p red" style="--s:12.85s">
+    <div class="tag"><i></i>Before you pay anyone</div>
+    <h2><span class="slam" style="--d:13.0s">Ask about these two.</span></h2>
+    <div class="quote"><div class="t">Your website quote</div>
+      <div class="ql"><div><b>Website</b><small>Starter plan</small></div><span>R2 998<br>once-off</span></div>
+      <div class="ql hl" style="--d:13.2s"><div><b>Domain</b><small>Your web address</small></div><span>Billed<br>separately</span></div>
+      <div class="ql hl" style="--d:13.7s"><div><b>Hosting</b><small>Keeps your site online</small></div><span>Billed<br>separately</span></div></div>
+    <div class="qb pop" style="--d:15.4s">“What will my domain and hosting cost?”</div>
+  </section>
+  <section class="p pap" style="--s:17.1s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:156px"><span class="slam" style="--d:17.25s">Which one fits you?</span></h2>
+    <div class="num rise" style="--d:17.45s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:17.65s">Or comment PRICE and we’ll send you the full price list.</div>
+    <div class="sig rise" style="--d:17.8s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>

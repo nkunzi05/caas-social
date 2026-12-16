@@ -1,0 +1,45 @@
+{
+ "seconds": 19.95,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.35,
+   "text": "What does a website really cost? No dodging.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.873
+  },
+  {
+   "page_start": 3.35,
+   "page_end": 8.1,
+   "text": "Ours start at two thousand nine hundred and ninety-eight rand. You pay once.",
+   "video_start": 3.35,
+   "voice_at": 3.47,
+   "voice_len": 4.258
+  },
+  {
+   "page_start": 8.1,
+   "page_end": 12.85,
+   "text": "More pages, online bookings, or a shop? That's what moves the price.",
+   "video_start": 8.1,
+   "voice_at": 8.22,
+   "voice_len": 4.284
+  },
+  {
+   "page_start": 12.85,
+   "page_end": 17.1,
+   "text": "Domain and hosting are billed separately. So always ask.",
+   "video_start": 12.85,
+   "voice_at": 12.97,
+   "voice_len": 3.788
+  },
+  {
+   "page_start": 17.1,
+   "page_end": 19.95,
+   "text": "Want to know which one fits you? WhatsApp me.",
+   "video_start": 17.1,
+   "voice_at": 17.22,
+   "voice_len": 2.299
+  }
+ ]
+}

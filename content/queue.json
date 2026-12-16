@@ -944,6 +944,26 @@
       "tone": "disbelief",
       "ig_media_id": "17901191631418933",
       "fb_video_id": "1902672364059634"
+    },
+    {
+      "format": "tip",
+      "slug": "cost",
+      "question": "How much does a website cost in South Africa?",
+      "hook": "What does a website really cost?",
+      "answer": [
+        "Starter R2 998, Business R5 499, Premium R9 999, all once-off",
+        "What changes the price: pages, bookings, shop",
+        "Domain and hosting are billed separately: always ask"
+      ],
+      "keyword": "PRICE",
+      "status": "posted",
+      "tone": "straight-talker",
+      "post": "posts/2026-12-16-tip-cost",
+      "type": "reel",
+      "hook_colour": "lilac",
+      "music": "amapiano",
+      "cover_ms": 2900,
+      "posted_on": "2026-12-16"
     }
   ],
   "formats": {
@@ -1067,20 +1087,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "cost",
-      "question": "How much does a website cost in South Africa?",
-      "hook": "What does a website really cost?",
-      "answer": [
-        "Starter R2 998, Business R5 499, Premium R9 999, all once-off",
-        "What changes the price: pages, bookings, shop",
-        "Domain and hosting are billed separately: always ask"
-      ],
-      "keyword": "PRICE",
-      "status": "todo",
-      "tone": "straight-talker"
-    },
     {
       "format": "tip",
       "slug": "no-whatsapps",

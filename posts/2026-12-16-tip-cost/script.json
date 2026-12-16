@@ -1,7 +1,27 @@
 [
- {"page_start": 0, "page_end": 3.6, "text": "What does a website really cost? No dodging. Here it is."},
- {"page_start": 3.6, "page_end": 10.2, "text": "Our plans start at two thousand nine hundred and ninety-eight rand, and go up to nine thousand nine hundred and ninety-nine. You pay once."},
- {"page_start": 10.2, "page_end": 14.2, "text": "More pages, online bookings, or a shop? That's what moves the price."},
- {"page_start": 14.2, "page_end": 17.4, "text": "Domain and hosting are billed separately. So always ask."},
- {"page_start": 17.4, "page_end": 20.0, "text": "Want to know which one fits you? WhatsApp me."}
+ {
+  "page_start": 0,
+  "page_end": 3.35,
+  "text": "What does a website really cost? No dodging."
+ },
+ {
+  "page_start": 3.35,
+  "page_end": 8.1,
+  "text": "Ours start at two thousand nine hundred and ninety-eight rand. You pay once."
+ },
+ {
+  "page_start": 8.1,
+  "page_end": 12.85,
+  "text": "More pages, online bookings, or a shop? That's what moves the price."
+ },
+ {
+  "page_start": 12.85,
+  "page_end": 17.1,
+  "text": "Domain and hosting are billed separately. So always ask."
+ },
+ {
+  "page_start": 17.1,
+  "page_end": 19.95,
+  "text": "Want to know which one fits you? WhatsApp me."
+ }
 ]
