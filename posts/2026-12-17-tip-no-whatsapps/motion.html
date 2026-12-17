@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: why nobody WhatsApps you from your site</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+/* panels: each scene is a solid colour panel that slides up over the last one */
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.red{background:var(--bad);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:164px} h2{top:330px;font-size:130px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.05)}to{transform:none}}
+/* S1: empty inbox under a magnifying glass */
+.inbox{position:absolute;left:80px;right:80px;top:1010px;height:530px;border-radius:48px;background:var(--ink-3);box-sizing:border-box;padding:48px 52px}
+.inbox small{font-size:40px;font-weight:700;color:var(--soft)} .inbox .r{display:flex;justify-content:space-between;align-items:center;font-size:56px;font-weight:700;letter-spacing:-.035em;padding:25px 0;border-top:2px solid var(--line)} .inbox .r:first-of-type{margin-top:26px} .inbox .r b{font-size:66px}
+.lens{position:absolute;left:0;top:0;width:330px;height:330px;animation:look 3.2s var(--ease-in-out) both}
+.lens svg{width:470px;height:470px;overflow:visible}
+@keyframes look{0%{transform:translate(90px,1100px)}26%{transform:translate(780px,1000px)}46%,100%{transform:translate(780px,1010px)}}
+.stamp{position:absolute;left:80px;top:1405px;rotate:-4deg} .stamp b{display:block;background:var(--acc);color:var(--acc-ink);font-size:104px;letter-spacing:-.05em;line-height:1;padding:24px 42px 34px;border-radius:26px}
+/* S2: the site, scrolled to the bottom and back */
+.win{position:absolute;left:80px;right:80px;top:640px;height:930px;border-radius:44px;overflow:hidden;background:#fff;color:#16181d}
+.page{animation:scr 2.75s linear 4.4s both;padding:48px}
+@keyframes scr{0%{transform:none;animation-timing-function:cubic-bezier(.5,0,.15,1)}50%,80%{transform:translateY(calc(930px - 100%));animation-timing-function:cubic-bezier(.5,0,.15,1)}100%{transform:none}}
+.nm{font-size:38px;font-weight:800;letter-spacing:-.02em;color:#6B2A55} .page h3{margin:18px 0 30px;font-size:88px;line-height:.95;letter-spacing:-.05em}
+.im{border-radius:30px;background:#E7C9D8 center/cover;height:640px} .im.b{height:330px} .two{display:flex;gap:24px;margin:24px 0} .page .two .im{flex:1;height:300px}
+.tx{font-size:46px;font-weight:700;letter-spacing:-.03em;margin:40px 0 20px}
+.foot{height:330px;margin-top:40px;background:#16181d;color:#fff;border-radius:30px;padding:40px;box-sizing:border-box;font-size:34px;font-weight:600;position:relative}
+.foot span{position:absolute;left:40px;bottom:54px;background:var(--wa);color:#04210F;border-radius:99px;padding:14px 28px;font-size:32px;font-weight:800}
+.ringy{position:absolute;left:96px;top:1349px;width:380px;height:170px;border:12px solid var(--bad);border-radius:50%;box-sizing:border-box;animation:pop .4s var(--ease-spring) 5.75s both,cur-out .12s linear 6.55s forwards}
+.big{position:absolute;left:128px;right:128px;top:1400px;height:132px;border-radius:99px;background:var(--wa);color:#04210F;display:grid;place-items:center;font-size:58px;font-weight:800;letter-spacing:-.03em;box-shadow:0 20px 50px rgba(0,40,20,.35)}
+/* S3: the number nobody can tap */
+.con{position:absolute;left:80px;right:80px;top:680px;height:520px;border-radius:48px;background:var(--ink);color:#fff;padding:52px;box-sizing:border-box}
+.con .nm{color:var(--acc)} .con p{margin:30px 0 0;font-size:56px;font-weight:700;letter-spacing:-.035em} .con .no{position:absolute;left:52px;top:270px;font-size:118px;font-weight:800;letter-spacing:-.05em;line-height:1.2}
+.con .ok{position:absolute;left:40px;right:40px;top:250px;height:190px;border-radius:99px;background:var(--wa);color:#04210F;display:grid;place-items:center;font-size:84px;font-weight:800;letter-spacing:-.045em}
+.tap{position:absolute;left:545px;top:935px;width:170px;height:170px;border-radius:50%;background:rgba(255,255,255,.38);border:6px solid #fff;box-sizing:border-box;animation:tap .42s var(--ease-out) var(--d) both}
+@keyframes tap{0%{opacity:0;transform:scale(.4)}25%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
+.bub{position:absolute;border-radius:48px;font-size:66px;font-weight:700;letter-spacing:-.035em;line-height:1.1;padding:38px 48px}
+/* S4: price list */
+.pl{position:absolute;left:80px;right:80px;top:640px;border-radius:48px;background:#fff;padding:44px 50px 20px;box-sizing:border-box}
+.pr{position:relative;display:flex;justify-content:space-between;align-items:center;height:146px;border-top:3px solid #E3E5EA;font-size:58px;font-weight:800;letter-spacing:-.04em} .nm+.pr{margin-top:34px}
+.pr .v{position:relative;width:330px;height:96px;flex:none} .pr .v>*{position:absolute;right:0;top:50%;translate:0 -50%;white-space:nowrap}
+.pr em{font-style:normal;color:#B3261E;font-size:46px;animation:cur-out .12s linear var(--d) both} .pr strong{background:var(--acc);border-radius:22px;padding:12px 24px 16px;font-size:54px}
+@keyframes cur-out{from{opacity:1}to{opacity:0}}
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:900px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1280px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1460px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="19.95"><main class="reel">
+  <section class="p first ink">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Nobody WhatsApps you from your site?</span></h1>
+    <div class="inbox"><small>New WhatsApps from your site</small><div class="r">Today<b>0</b></div><div class="r">Yesterday<b>0</b></div><div class="r">This week<b>0</b></div></div>
+    <div class="lens"><svg viewBox="0 0 470 470"><path d="M236 236L400 400" stroke="#C8F25A" stroke-width="52" stroke-linecap="round"/><circle cx="150" cy="150" r="130" fill="rgba(200,242,90,.2)" stroke="#C8F25A" stroke-width="26"/></svg></div>
+    <div class="stamp"><b class="slam" style="--d:2.25s">Look for clues.</b></div>
+  </section>
+  <section class="p lime" style="--s:3.75s">
+    <div class="tag"><i></i>Clue 1</div>
+    <h2><span class="slam" style="--d:3.97s">The button is hiding.</span></h2>
+    <div class="win"><div class="page"><div class="nm">Zinhle’s Nail Studio</div><h3>Gel nails done in Khayelitsha</h3>
+      <div class="im" style="background-image:url(../../stock/beauty-salon/painted-nails.jpg);"></div><div class="tx">Our styles</div><div class="two"><div class="im b" style="background-image:url(../../stock/beauty-salon/dark-nails.jpg);"></div><div class="im" style="background-image:url(../../stock/beauty-salon/manicure.jpg);"></div></div><div class="two"><div class="im" style="background-image:url(../../stock/beauty-salon/polish-wall.jpg);"></div><div class="im b" style="background-image:url(../../stock/beauty-salon/nail-tool.jpg);"></div></div>
+      <div class="tx">About us</div><div class="im b" style="background-image:url(../../stock/beauty-salon/pink-room.jpg);"></div><div class="tx">Where to find us</div><div class="im b" style="background-image:url(../../stock/beauty-salon/salon-arches.jpg);height:700px"></div>
+      <div class="foot">Zinhle’s Nail Studio<span>WhatsApp us</span></div></div></div>
+    <div class="ringy"></div>
+    <div class="big pop" style="--d:7.0s">WhatsApp us</div>
+  </section>
+  <section class="p pap" style="--s:7.65s">
+    <div class="tag" style="color:#B3261E"><i></i>Clue 2</div>
+    <h2><span class="slam" style="--d:7.87s">Your number does nothing.</span></h2>
+    <div class="con rise" style="--d:7.95s"><div class="nm">Zinhle’s Nail Studio</div><p>Call or WhatsApp us</p><div class="no">082 000 0000</div><div class="ok pop" style="--d:11.2s">Tap to WhatsApp</div></div>
+    <div class="tap" style="--d:8.95s"></div><div class="tap" style="--d:9.35s"></div><div class="tap" style="--d:9.75s"></div>
+    <div class="bub pop" style="--d:9.98s;left:80px;top:1250px;background:var(--bad);border-bottom-left-radius:12px">Tap, tap… nothing.</div>
+    <div class="bub pop" style="--d:11.5s;right:80px;top:1425px;background:#17703C;color:#fff;border-bottom-right-radius:12px;font-size:58px;padding:32px 44px">Hi, are you open Saturday?</div>
+  </section>
+  <section class="p red" style="--s:12.35s">
+    <div class="tag"><i></i>Clue 3</div>
+    <h2><span class="slam" style="--d:12.57s">No prices? They leave.</span></h2>
+    <div class="pl rise" style="--d:12.6s"><div class="nm">Zinhle’s Nail Studio: prices</div>
+      <div class="pr">Acrylic set<div class="v"><em style="--d:14.75s">Ask us</em><strong class="pop" style="--d:14.75s">from R350</strong></div></div>
+      <div class="pr">Gel overlay<div class="v"><em style="--d:14.9s">Ask us</em><strong class="pop" style="--d:14.9s">from R250</strong></div></div>
+      <div class="pr">Pedicure<div class="v"><em style="--d:15.05s">Ask us</em><strong class="pop" style="--d:15.05s">from R220</strong></div></div></div>
+    <div class="bub pop" style="--d:13.6s;left:80px;top:1265px;background:#fff;border-bottom-left-radius:12px;font-size:64px">“How much? Ag,<br>I’ll try the next one.”</div>
+  </section>
+  <section class="p lil" style="--s:16.2s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:156px"><span class="slam" style="--d:16.42s">Case closed.</span><span class="slam" style="--d:17.2s">Need it fixed?</span></h2>
+    <div class="num rise" style="--d:16.6s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:16.8s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:16.95s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>

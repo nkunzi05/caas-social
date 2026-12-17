@@ -1,0 +1,45 @@
+{
+ "seconds": 19.98,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.85,
+   "text": "Nobody WhatsApps you from your website? Let's look for clues.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.422
+  },
+  {
+   "page_start": 3.85,
+   "page_end": 7.75,
+   "text": "Clue one: the button is hiding at the bottom. Move it up!",
+   "video_start": 3.85,
+   "voice_at": 3.97,
+   "voice_len": 3.37
+  },
+  {
+   "page_start": 7.75,
+   "page_end": 12.45,
+   "text": "Clue two: I tap your number... and nothing happens. Make it a button.",
+   "video_start": 7.75,
+   "voice_at": 7.87,
+   "voice_len": 4.258
+  },
+  {
+   "page_start": 12.45,
+   "page_end": 16.3,
+   "text": "Clue three: no prices! Show a starting price.",
+   "video_start": 12.45,
+   "voice_at": 12.57,
+   "voice_len": 3.448
+  },
+  {
+   "page_start": 16.3,
+   "page_end": 19.95,
+   "text": "Case closed. Need it fixed? WhatsApp me.",
+   "video_start": 16.318,
+   "voice_at": 16.438,
+   "voice_len": 3.239
+  }
+ ]
+}

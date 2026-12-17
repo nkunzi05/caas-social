@@ -967,6 +967,26 @@
       "ig_media_id": "18102598793423219",
       "ig_permalink": "https://www.instagram.com/reel/DhAHIOMhyn7/",
       "fb_video_id": "1512829717438818"
+    },
+    {
+      "format": "tip",
+      "slug": "no-whatsapps",
+      "question": "Why does nobody contact me from my website?",
+      "hook": "Nobody WhatsApps you from your site? Look for clues.",
+      "answer": [
+        "The button is missing or at the bottom",
+        "The phone number can't be tapped",
+        "No price, so they leave"
+      ],
+      "keyword": "SITE",
+      "status": "posted",
+      "tone": "detective",
+      "post": "posts/2026-12-17-tip-no-whatsapps",
+      "type": "reel",
+      "hook_colour": "ink",
+      "music": "amapiano",
+      "cover_ms": 2900,
+      "posted_on": "2026-12-17"
     }
   ],
   "formats": {
@@ -1090,20 +1110,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "no-whatsapps",
-      "question": "Why does nobody contact me from my website?",
-      "hook": "Nobody WhatsApps you from your site? Look here.",
-      "answer": [
-        "The button is missing or at the bottom",
-        "The phone number can't be tapped",
-        "No price, so they leave"
-      ],
-      "keyword": "SITE",
-      "status": "todo",
-      "tone": "detective"
-    },
     {
       "format": "tip",
       "slug": "facebook-page",
