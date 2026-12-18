@@ -1,0 +1,45 @@
+{
+ "seconds": 19.74,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 4.36,
+   "text": "Your Facebook page is your website? Ha! Nice try.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.944
+  },
+  {
+   "page_start": 4.36,
+   "page_end": 8.28,
+   "text": "New customers go to Google. And your page? Easy to miss.",
+   "video_start": 4.364,
+   "voice_at": 4.484,
+   "voice_len": 3.5
+  },
+  {
+   "page_start": 8.28,
+   "page_end": 12.2,
+   "text": "Your prices? Keep scrolling... there! Last year.",
+   "video_start": 8.285,
+   "voice_at": 8.405,
+   "voice_len": 3.5
+  },
+  {
+   "page_start": 12.2,
+   "page_end": 16.63,
+   "text": "Relax, keep the page. Just add a website with your prices.",
+   "video_start": 12.205,
+   "voice_at": 12.325,
+   "voice_len": 3.709
+  },
+  {
+   "page_start": 16.63,
+   "page_end": 19.73,
+   "text": "Want one? WhatsApp me!",
+   "video_start": 16.635,
+   "voice_at": 16.755,
+   "voice_len": 1.855
+  }
+ ]
+}

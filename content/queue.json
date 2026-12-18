@@ -990,6 +990,27 @@
       "ig_media_id": "18141567841638977",
       "ig_permalink": "https://www.instagram.com/reel/DhCr4uUhMQz/",
       "fb_video_id": "1529989599029241"
+    },
+    {
+      "format": "tip",
+      "slug": "facebook-page",
+      "question": "Do I need a website if I have a Facebook page?",
+      "hook": "Your Facebook page is not a website.",
+      "answer": [
+        "New customers search Google",
+        "Prices get buried under old posts",
+        "Keep the page, add a site"
+      ],
+      "keyword": "SITE",
+      "status": "posted",
+      "prebuilt": "posts/_examples/07-tip",
+      "hook_colour": "lime",
+      "music": "amapiano",
+      "cover_ms": 1800,
+      "tone": "teasing",
+      "post": "posts/2026-12-18-tip-facebook-page",
+      "type": "reel",
+      "posted_on": "2026-12-18"
     }
   ],
   "formats": {
@@ -1113,25 +1134,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "facebook-page",
-      "question": "Do I need a website if I have a Facebook page?",
-      "hook": "Your Facebook page is not a website.",
-      "answer": [
-        "New customers search Google",
-        "Prices get buried under old posts",
-        "Keep the page, add a site"
-      ],
-      "keyword": "SITE",
-      "status": "todo",
-      "prebuilt": "posts/_examples/07-tip",
-      "hook_colour": "lime",
-      "music": "amapiano",
-      "cover_ms": 1800,
-      "prebuilt_note": "Design and captions are finished, but the voice is the old flat take. Rewrite script.json in its `tone`, record it again (RUNBOOK 4b, clips named line-1.mp3 ...), time the visuals, re-render and mix before publishing.",
-      "tone": "teasing"
-    },
     {
       "format": "tip",
       "slug": "who-owns-domain",
