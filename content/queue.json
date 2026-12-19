@@ -1014,6 +1014,26 @@
       "ig_media_id": "18095972387241665",
       "ig_permalink": "https://www.instagram.com/reel/DhFQwCeOHhr/",
       "fb_video_id": "1424604749751141"
+    },
+    {
+      "format": "tip",
+      "slug": "who-owns-domain",
+      "question": "Do I own my website and domain?",
+      "hook": "Check who owns your domain. Today.",
+      "answer": [
+        "It should be registered in your name",
+        "If not, you could lose it when you change designer",
+        "How to ask"
+      ],
+      "keyword": "DOMAIN",
+      "status": "posted",
+      "tone": "urgent-friend",
+      "post": "posts/2026-12-19-tip-who-owns-domain",
+      "type": "reel",
+      "hook_colour": "red",
+      "music": "amapiano",
+      "cover_ms": 2900,
+      "posted_on": "2026-12-19"
     }
   ],
   "formats": {
@@ -1137,20 +1157,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "who-owns-domain",
-      "question": "Do I own my website and domain?",
-      "hook": "Check who owns your domain. Today.",
-      "answer": [
-        "It should be registered in your name",
-        "If not, you could lose it when you change designer",
-        "How to ask"
-      ],
-      "keyword": "DOMAIN",
-      "status": "todo",
-      "tone": "urgent-friend"
-    },
     {
       "format": "tip",
       "slug": "monthly-fees",

@@ -1,0 +1,45 @@
+{
+ "seconds": 18.8,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.2,
+   "text": "Stop! Who owns your website's name?",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.273
+  },
+  {
+   "page_start": 3.2,
+   "page_end": 6.8,
+   "text": "Sometimes, it's your web designer. Not you.",
+   "video_start": 3.2,
+   "voice_at": 3.32,
+   "voice_len": 3.135
+  },
+  {
+   "page_start": 6.8,
+   "page_end": 10.2,
+   "text": "Change designers, and you could lose it!",
+   "video_start": 6.8,
+   "voice_at": 6.92,
+   "voice_len": 2.508
+  },
+  {
+   "page_start": 10.2,
+   "page_end": 15.2,
+   "text": "So send this, now: whose name is my domain in? And get it in writing.",
+   "video_start": 10.2,
+   "voice_at": 10.32,
+   "voice_len": 3.866
+  },
+  {
+   "page_start": 15.2,
+   "page_end": 18.8,
+   "text": "With us, it's in your name. WhatsApp me!",
+   "video_start": 15.2,
+   "voice_at": 15.32,
+   "voice_len": 2.691
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: who owns your domain</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff}
+.pap{background:var(--paper);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:176px} h2{top:330px;font-size:132px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.1)}to{transform:none}}
+.box{display:inline-block;background:var(--ink);color:var(--bad);padding:.02em .16em .1em;border-radius:.14em;margin-top:.12em;rotate:-3deg}
+/* S1 address bar + owner */
+.bar{position:absolute;left:80px;right:80px;top:1215px;background:#fff;border-radius:44px;padding:36px 44px 40px;box-sizing:border-box;box-shadow:0 40px 80px rgba(70,10,0,.28);animation:drop .55s var(--ease-out) .1s both}
+@keyframes drop{from{transform:translateY(420px) rotate(5deg)}to{transform:none}}
+.url{display:flex;align-items:center;gap:22px;height:108px;border-radius:999px;background:#E9EBF0;padding:0 40px;font-size:48px;font-weight:700;letter-spacing:-.03em;color:#16181d}
+.url svg{width:40px;height:40px;fill:none;stroke:#555c68;stroke-width:2.6;flex:none}
+.own{display:flex;justify-content:space-between;align-items:center;margin-top:34px;font-size:42px;font-weight:600;color:#555c68}
+.own b{color:#16181d;font-weight:800;font-size:50px;letter-spacing:-.03em}
+/* S2 record */
+.rec{position:absolute;left:80px;right:80px;top:790px;background:#fff;color:#16181d;border-radius:44px;padding:48px 52px 30px;box-sizing:border-box}
+.rec .hd{font-size:34px;font-weight:700;color:#555c68;padding-bottom:30px}
+.rec .r{border-top:3px solid #E1E4EA;padding:28px 0 30px} .rec .r small{display:block;font-size:34px;font-weight:600;color:#555c68;margin-bottom:6px}
+.rec .r b{font-size:60px;letter-spacing:-.04em;line-height:1.1;font-weight:800}
+.hit{display:inline-block;padding:0 18px 8px;margin-left:-18px;border-radius:16px;animation:hit .3s var(--ease-out) var(--d) both}
+@keyframes hit{from{background:transparent}to{background:var(--bad)}}
+.stamp{position:absolute;right:84px;top:1390px;rotate:-7deg} .stamp b{background:var(--acc);color:var(--acc-ink);font-size:118px;letter-spacing:-.055em;line-height:1;padding:24px 44px 38px;border-radius:28px}
+/* S3 browser */
+.win{position:absolute;left:80px;right:80px;top:880px;height:700px;border-radius:44px;overflow:hidden;background:#fff;color:#16181d;box-shadow:0 40px 90px rgba(20,25,80,.28);animation:shake .4s linear 8.3s both}
+@keyframes shake{0%,100%{translate:0}20%{translate:-18px}40%{translate:16px}60%{translate:-10px}80%{translate:6px}}
+.win .top{padding:30px 34px;background:#DADDE3} .win .url{background:#fff;height:92px;font-size:42px}
+.live,.gone{position:absolute;left:0;right:0;top:152px;bottom:0;padding:54px 56px;box-sizing:border-box}
+.live{background:#2B1630;color:#fff} .live small{font-size:36px;font-weight:700;color:#FFC9A8} .live h3{margin:18px 0 0;font-size:104px;line-height:.94;letter-spacing:-.055em}
+.live .btn{background:var(--wa);color:#04210F;margin-top:46px;font-size:42px;height:104px}
+.gone{background:#F4F5F7;animation:cut .01s linear 8.32s both} @keyframes cut{from{opacity:0}to{opacity:1}}
+.gone svg{width:120px;height:120px;fill:none;stroke:#8A93A6;stroke-width:1.8;stroke-linecap:round} .gone h3{margin:26px 0 0;font-size:88px;line-height:.96;letter-spacing:-.05em} .gone p{margin:24px 0 0;font-size:40px;font-weight:600;color:#555c68;line-height:1.2}
+/* S4 chat */
+.chat{position:absolute;left:80px;right:80px;top:710px;height:780px;border-radius:44px;background:#F3F1EA;color:#16181d;overflow:hidden;box-shadow:0 40px 90px rgba(40,60,0,.28);animation:drop .55s var(--ease-out) 10.4s both}
+.chat .top{display:flex;align-items:center;gap:24px;padding:26px 40px;background:var(--ink);color:#fff;font-size:42px;font-weight:700;letter-spacing:-.02em}
+.chat .av{width:78px;height:78px;border-radius:50%;background:var(--lilac);color:var(--ink);display:grid;place-items:center;font-weight:800}
+.out{position:absolute;right:36px;top:170px;width:700px;background:#CFF5C4;border-radius:36px 36px 8px 36px;padding:32px 40px 36px;font-size:54px;line-height:1.12;font-weight:700;letter-spacing:-.03em;box-sizing:border-box}
+.in{position:absolute;left:36px;top:450px;width:780px;background:#fff;border-radius:36px 36px 36px 8px;padding:30px 36px 34px;font-size:48px;line-height:1.12;font-weight:700;letter-spacing:-.03em;box-sizing:border-box;box-shadow:0 12px 30px rgba(0,0,0,.08)}
+.doc{display:flex;align-items:center;gap:26px;background:#E9EBF0;border-radius:24px;padding:26px 30px;margin-top:24px;font-size:40px} .doc small{display:block;font-size:32px;color:#555c68;font-weight:600;letter-spacing:0;margin-bottom:6px}
+.doc .ok{width:84px;height:84px;border-radius:50%;background:#17703C;display:grid;place-items:center;flex:none} .doc .check{stroke:#fff;width:52px;height:52px}
+.tw{position:absolute;left:36px;top:450px}
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:800px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1200px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1420px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="18.8"><main class="reel">
+  <section class="p first red">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Check who owns your domain.</span><span class="zoom" style="animation-duration:.8s"><span class="box">Today.</span></span></h1>
+    <div class="bar"><div class="url"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>yourbusiness.co.za</div>
+      <div class="own"><span>Registered to</span><b id="who">???</b></div></div>
+  </section>
+  <section class="p ink" style="--s:3.2s">
+    <div class="tag" style="color:var(--bad)"><i></i>The problem</div>
+    <h2><span class="slam" style="--d:3.4s">It may not be in your name.</span></h2>
+    <div class="rec rise" style="--d:3.5s"><div class="hd">Domain record</div>
+      <div class="r"><small>Your website’s name</small><b>thandishair.co.za</b></div>
+      <div class="r"><small>Paid for by</small><b>Thandi’s Hair</b></div>
+      <div class="r"><small>Registered to</small><b><span class="hit" style="--d:4.55s">The web designer</span></b></div></div>
+    <div class="stamp"><b class="slam" style="--d:5.75s">Not you.</b></div>
+  </section>
+  <section class="p lil" style="--s:6.8s">
+    <div class="tag"><i></i>Why it matters</div>
+    <h2 style="font-size:124px"><span class="slam" style="--d:6.95s">Change designers?</span><span class="slam" style="--d:8.25s;margin-top:.08em">You could lose it.</span></h2>
+    <div class="win"><div class="top"><div class="url"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>thandishair.co.za</div></div>
+      <div class="live"><small>Thandi’s Hair</small><h3>Braids done in a morning</h3><div class="btn">WhatsApp Thandi</div></div>
+      <div class="gone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 16c2-2 5-2 7 0M9 9.5v.5M15 9.5v.5"/></svg><h3>This site can’t be found</h3><p>The name is still with the old designer.</p></div></div>
+  </section>
+  <section class="p lime" style="--s:10.2s">
+    <div class="tag"><i></i>The fix</div>
+    <h2><span class="slam" style="--d:10.4s">Send your designer this.</span></h2>
+    <div class="chat"><div class="top"><div class="av">W</div>Web designer</div>
+      <div class="out pop" style="--d:11.5s">Hi! Whose name is my domain in?</div>
+      <div class="tw"><div class="typing" style="--d:12.3s;--e:13.05s"><i></i><i></i><i></i></div></div>
+      <div class="in pop" style="--d:13.15s">Yours. Here it is in writing.
+        <div class="doc"><div class="ok"><svg class="check" style="--d:13.45s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><div><small>Registered to</small>Thandi’s Hair</div></div></div></div>
+  </section>
+  <section class="p pap" style="--s:15.2s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:160px"><span class="slam" style="--d:15.35s">We put it in your name.</span></h2>
+    <div class="num rise" style="--d:15.6s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:15.75s">Or comment DOMAIN and we’ll send you the message to copy.</div>
+    <div class="sig rise" style="--d:15.85s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script>
+<script>window.onSeekExtra=t=>{const n=['???','You?','Your designer?','An old friend?','Nobody knows?'];document.getElementById('who').textContent=n[Math.floor(t/.55)%5]}</script></body></html>
