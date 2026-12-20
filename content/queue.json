@@ -1033,7 +1033,29 @@
       "hook_colour": "red",
       "music": "amapiano",
       "cover_ms": 2900,
-      "posted_on": "2026-12-19", "ig_media_id": "18121801577186989", "ig_permalink": "https://www.instagram.com/reel/DhH2WudB2iB/", "fb_video_id": "1484088913247955"
+      "posted_on": "2026-12-19",
+      "ig_media_id": "18121801577186989",
+      "ig_permalink": "https://www.instagram.com/reel/DhH2WudB2iB/",
+      "fb_video_id": "1484088913247955"
+    },
+    {
+      "format": "tip",
+      "slug": "monthly-fees",
+      "question": "Do I pay every month for a website?",
+      "hook": "Paying for your website every month? Ask why.",
+      "answer": [
+        "What's once-off and what renews: domain and hosting",
+        "Ask for both in writing before you pay"
+      ],
+      "keyword": "PRICE",
+      "status": "posted",
+      "tone": "calm-expert",
+      "post": "posts/2026-12-20-tip-monthly-fees",
+      "type": "reel",
+      "hook_colour": "paper",
+      "music": "amapiano",
+      "cover_ms": 3000,
+      "posted_on": "2026-12-20"
     }
   ],
   "formats": {
@@ -1157,19 +1179,6 @@
     }
   ],
   "queue": [
-    {
-      "format": "tip",
-      "slug": "monthly-fees",
-      "question": "Do I pay every month for a website?",
-      "hook": "Paying for your website every month? Ask why.",
-      "answer": [
-        "What's once-off and what renews: domain and hosting",
-        "Ask for both in writing before you pay"
-      ],
-      "keyword": "PRICE",
-      "status": "todo",
-      "tone": "calm-expert"
-    },
     {
       "format": "tip",
       "slug": "not-on-google",

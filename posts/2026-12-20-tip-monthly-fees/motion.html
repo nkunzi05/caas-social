@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
 <style>
 html,body{margin:0}
-.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p{position:absolute;inset:0;isolation:isolate;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
 .p.first{animation:none}
 @keyframes up{from{transform:translateY(100%)}to{transform:none}}
 .red{background:var(--bad);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff}
@@ -11,27 +11,27 @@ html,body{margin:0}
 .tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
 .tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
 h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
-h1{top:330px;font-size:158px} h2{top:330px;font-size:136px}
+h1{top:320px;font-size:152px} h2{top:330px;font-size:136px}
 .slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
 @keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
 .zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
-@keyframes zoom{from{transform:scale(1.1)}to{transform:none}}
+@keyframes zoom{from{transform:scale(1.04)}to{transform:none}}
 /* S1 bank feed */
-.feed{position:absolute;left:80px;right:80px;top:1010px;height:590px;overflow:hidden;border-radius:44px;background:#fff;box-shadow:0 40px 80px rgba(60,50,20,.16)}
+.feed{position:absolute;left:80px;right:80px;top:985px;height:582px;overflow:hidden;border-radius:44px;background:#fff;box-shadow:0 40px 80px rgba(60,50,20,.16)}
 .feed .hd{position:relative;z-index:2;background:#fff;padding:32px 48px 26px;font-size:34px;font-weight:700;color:#555c68;border-bottom:3px solid #E1E4EA}
 .roll{animation:roll 2.7s cubic-bezier(.3,.2,.2,1) both}
 @keyframes roll{from{transform:translateY(-640px)}to{transform:translateY(0)}}
 .row{display:flex;align-items:center;justify-content:space-between;height:160px;padding:0 48px;border-bottom:3px solid #E1E4EA;box-sizing:border-box;font-size:52px;font-weight:800;letter-spacing:-.035em}
 .row small{display:block;font-size:32px;font-weight:600;letter-spacing:0;color:#555c68;margin-top:4px}
 .row b{background:var(--bad);border-radius:16px;padding:8px 22px 12px;font-size:38px}
-.why{position:absolute;right:70px;top:860px;rotate:-6deg;z-index:3} .why b{background:var(--ink);color:var(--acc);font-size:128px;letter-spacing:-.055em;line-height:1;padding:22px 46px 38px;border-radius:30px}
+.why{position:absolute;right:60px;top:1405px;rotate:-6deg;z-index:3} .why b{background:var(--ink);color:var(--acc);font-size:128px;letter-spacing:-.055em;line-height:1;padding:22px 46px 38px;border-radius:30px}
 /* S2 year grid */
 .cal{position:absolute;left:80px;right:80px;top:780px}
 .cal .hd{font-size:38px;font-weight:700;color:var(--soft);margin-bottom:28px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .m{position:relative;height:196px;border-radius:30px;background:#1B2439;padding:22px 24px;box-sizing:border-box;font-size:38px;font-weight:700;color:#fff;animation:rise .4s var(--ease-out) calc(3.6s + var(--i)*.03s) both}
-.m em{position:absolute;left:24px;bottom:20px;font-style:normal;font-size:54px;font-weight:800;letter-spacing:-.04em;color:#AEB4C0;animation:slam .25s var(--ease-out) calc(5.1s + var(--i)*.06s) both}
-.m.on{background:var(--acc);color:var(--acc-ink)} .m.on em{color:var(--acc-ink);animation-delay:4.5s;font-size:60px}
+.m em{position:absolute;left:24px;bottom:20px;font-style:normal;font-size:54px;font-weight:800;letter-spacing:-.04em;color:#AEB4C0;animation:slam .25s var(--ease-out) calc(5.5s + var(--i)*.06s) both}
+.m.on{background:var(--acc);color:var(--acc-ink)} .m.on em{color:var(--acc-ink);animation-delay:5.1s;font-size:60px}
 /* S3 renew cards */
 .rn{position:absolute;left:80px;right:80px;height:330px;border-radius:44px;background:#fff;color:#16181d;display:flex;align-items:center;gap:40px;padding:0 48px;box-sizing:border-box;box-shadow:0 30px 70px rgba(20,25,80,.2)}
 .rn .ic{width:170px;height:170px;border-radius:50%;background:var(--ink);display:grid;place-items:center;flex:none}
@@ -40,7 +40,7 @@ h1{top:330px;font-size:158px} h2{top:330px;font-size:136px}
 .rn h3{margin:0;font-size:84px;letter-spacing:-.05em;line-height:1;font-weight:800} .rn p{margin:14px 0 0;font-size:40px;line-height:1.18;font-weight:600;color:#454c58;letter-spacing:-.015em}
 .norm{position:absolute;right:84px;top:1462px;rotate:-5deg} .norm b{background:var(--ink);color:#fff;font-size:92px;letter-spacing:-.05em;line-height:1;padding:20px 40px 32px;border-radius:26px}
 /* S4 quote */
-.q{position:absolute;left:80px;right:80px;top:690px;height:860px;background:#fff;color:#16181d;border-radius:28px;box-shadow:0 40px 90px rgba(40,60,0,.28);padding:46px 52px;box-sizing:border-box;animation:drop .6s var(--ease-out) 11.4s both}
+.q{position:absolute;left:80px;right:80px;top:700px;height:800px;background:#fff;color:#16181d;border-radius:28px;box-shadow:0 40px 90px rgba(40,60,0,.28);padding:46px 52px;box-sizing:border-box;animation:drop .6s var(--ease-out) 11.4s both}
 @keyframes drop{from{transform:translateY(900px) rotate(6deg)}to{transform:none}}
 .q .hd{font-size:38px;font-weight:700;color:#555c68;padding-bottom:26px;border-bottom:5px solid #16181d}
 .sec{margin-top:34px;padding:30px 36px 34px;border-radius:30px} .sec h3{margin:0 0 18px;font-size:72px;letter-spacing:-.05em;line-height:1;font-weight:800}
@@ -53,12 +53,12 @@ h1{top:330px;font-size:158px} h2{top:330px;font-size:136px}
 .or{position:absolute;left:80px;right:80px;top:1230px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
 .sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
 </style></head>
-<body data-seconds="19.2"><main class="reel">
+<body data-seconds="19"><main class="reel">
   <section class="p first pap">
     <div class="tag"><b>CAAS Studios</b></div>
     <h1><span class="zoom">Paying for your website every month?</span></h1>
     <div class="feed"><div class="hd">Your bank app</div><div class="roll" id="roll"></div></div>
-    <div class="why"><b class="slam" style="--d:2.1s">Ask why.</b></div>
+    <div class="why"><b class="slam" style="--d:2.2s">Ask why.</b></div>
   </section>
   <section class="p ink" style="--s:3.4s">
     <div class="tag" style="color:var(--acc)"><i></i>Building the site</div>
@@ -70,14 +70,14 @@ h1{top:330px;font-size:158px} h2{top:330px;font-size:136px}
     <h2><span class="slam" style="--d:7.05s">These two come back.</span></h2>
     <div class="rn from-l" style="top:700px;--d:7.15s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v4.5h-4.5"/></svg></div><div><h3>Domain</h3><p>Your website’s name, like yourbusiness.co.za</p></div></div>
     <div class="rn from-r" style="top:1070px;--d:7.75s"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 3v4.5h-4.5"/></svg></div><div><h3>Hosting</h3><p>The space on the internet where your site lives</p></div></div>
-    <div class="norm"><b class="slam" style="--d:9s">That’s normal.</b></div>
+    <div class="norm"><b class="slam" style="--d:9.35s">That’s normal.</b></div>
   </section>
   <section class="p lime" style="--s:11.2s">
     <div class="tag"><i></i>Before you pay anyone</div>
     <h2><span class="slam" style="--d:11.4s">Ask for two lists.</span></h2>
     <div class="q"><div class="hd">Website quote</div>
-      <div class="sec a rise" style="--d:13.2s"><h3>Once-off</h3><div><svg class="check" style="--d:13.4s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Design and build</div></div>
-      <div class="sec b rise" style="--d:14.2s"><h3>Renews</h3><div><svg class="check" style="--d:14.4s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Domain</div><div><svg class="check" style="--d:14.55s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Hosting</div><p>How much, and how often?</p></div>
+      <div class="sec a rise" style="--d:12.4s"><h3>Once-off</h3><div class="from-l" style="--d:13.95s"><svg class="check" style="--d:14.05s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Design and build</div></div>
+      <div class="sec b rise" style="--d:12.55s"><h3>Renews</h3><div class="from-l" style="--d:14.9s"><svg class="check" style="--d:15s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Domain</div><div class="from-l" style="--d:15.05s"><svg class="check" style="--d:15.15s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Hosting</div><p class="rise" style="--d:15.3s">How much, and how often?</p></div>
     </div>
   </section>
   <section class="p red" style="--s:16s">

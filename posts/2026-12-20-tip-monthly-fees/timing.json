@@ -1,0 +1,45 @@
+{
+ "seconds": 20.01,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.4,
+   "text": "Paying for your website every month? Ask why.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.978
+  },
+  {
+   "page_start": 3.4,
+   "page_end": 6.9,
+   "text": "Building it? With us, you pay for that once.",
+   "video_start": 3.4,
+   "voice_at": 3.52,
+   "voice_len": 2.952
+  },
+  {
+   "page_start": 6.9,
+   "page_end": 11.2,
+   "text": "Your domain and hosting do renew. That's normal. Breathe.",
+   "video_start": 6.9,
+   "voice_at": 7.02,
+   "voice_len": 4.31
+  },
+  {
+   "page_start": 11.2,
+   "page_end": 16.0,
+   "text": "So before you pay, ask for two lists: what's once-off, and what renews.",
+   "video_start": 11.63,
+   "voice_at": 11.75,
+   "voice_len": 4.963
+  },
+  {
+   "page_start": 16.0,
+   "page_end": 19.0,
+   "text": "Want ours in writing? WhatsApp me.",
+   "video_start": 17.013,
+   "voice_at": 17.133,
+   "voice_len": 2.194
+  }
+ ]
+}
