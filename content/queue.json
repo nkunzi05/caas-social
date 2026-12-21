@@ -1059,6 +1059,25 @@
       "ig_media_id": "17949467052085609",
       "ig_permalink": "https://www.instagram.com/reel/DhKaNZFPXlh/",
       "fb_video_id": "1858863765315355"
+    },
+    {
+      "format": "tip",
+      "slug": "not-on-google",
+      "question": "Why can't I find my business on Google?",
+      "hook": "Google your business name right now.",
+      "answer": [
+        "No Business Profile, no site, or Google hasn't indexed it yet",
+        "Start with a free Google Business Profile"
+      ],
+      "keyword": "GOOGLE",
+      "status": "posted",
+      "tone": "storyteller",
+      "post": "posts/2026-12-21-tip-not-on-google",
+      "type": "reel",
+      "hook_colour": "lilac",
+      "music": "amapiano",
+      "cover_ms": 2500,
+      "posted_on": "2026-12-21"
     }
   ],
   "formats": {
@@ -1184,16 +1203,17 @@
   "queue": [
     {
       "format": "tip",
-      "slug": "not-on-google",
-      "question": "Why can't I find my business on Google?",
-      "hook": "Google your business name right now.",
+      "slug": "show-prices",
+      "question": "Should I put prices on my website?",
+      "hook": "Hiding your prices costs you calls.",
       "answer": [
-        "No Business Profile, no site, or Google hasn't indexed it yet",
-        "Start with a free Google Business Profile"
+        "People assume it's expensive or move on",
+        "Use 'from R…'",
+        "You get fewer time-wasters"
       ],
-      "keyword": "GOOGLE",
+      "keyword": "SITE",
       "status": "todo",
-      "tone": "storyteller"
+      "tone": "straight-talker"
     },
     {
       "format": "tip",
@@ -1223,20 +1243,6 @@
       "keyword": "SITE",
       "status": "todo",
       "tone": "disbelief"
-    },
-    {
-      "format": "tip",
-      "slug": "show-prices",
-      "question": "Should I put prices on my website?",
-      "hook": "Hiding your prices costs you calls.",
-      "answer": [
-        "People assume it's expensive or move on",
-        "Use 'from R…'",
-        "You get fewer time-wasters"
-      ],
-      "keyword": "SITE",
-      "status": "todo",
-      "tone": "straight-talker"
     },
     {
       "format": "tip",

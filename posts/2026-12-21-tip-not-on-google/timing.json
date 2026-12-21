@@ -1,0 +1,45 @@
+{
+ "seconds": 19.94,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.12,
+   "text": "Go on, Google your business name right now.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.691
+  },
+  {
+   "page_start": 3.12,
+   "page_end": 8.17,
+   "text": "Bongani fixes fridges. He searched, and found... his competitor!",
+   "video_start": 3.12,
+   "voice_at": 3.24,
+   "voice_len": 4.624
+  },
+  {
+   "page_start": 8.17,
+   "page_end": 12.28,
+   "text": "No profile? No website? Or Google hasn't found it yet.",
+   "video_start": 8.17,
+   "voice_at": 8.29,
+   "voice_len": 3.683
+  },
+  {
+   "page_start": 12.28,
+   "page_end": 16.94,
+   "text": "Start with a free Business Profile: hours, photos, phone number.",
+   "video_start": 12.28,
+   "voice_at": 12.4,
+   "voice_len": 4.232
+  },
+  {
+   "page_start": 16.94,
+   "page_end": 19.94,
+   "text": "Want help getting found? WhatsApp me.",
+   "video_start": 16.94,
+   "voice_at": 17.06,
+   "voice_len": 2.194
+  }
+ ]
+}

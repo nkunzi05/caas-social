@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: can't find my business on Google</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;isolation:isolate;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:325px;font-size:162px} h2{top:325px;font-size:128px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .5s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.06)}to{transform:none}}
+/* S1 phone */
+.ph{position:absolute;left:130px;right:130px;top:1030px;height:1100px;background:#05070D;border-radius:96px;padding:22px;box-sizing:border-box;box-shadow:0 50px 100px rgba(25,30,90,.35);animation:phin .7s var(--ease-out) both}
+@keyframes phin{from{transform:translateY(130px) rotate(3deg)}to{transform:none}}
+.sc{position:relative;height:100%;border-radius:76px;background:#fff;color:#16181d;padding:100px 44px 0;box-sizing:border-box;overflow:hidden}
+.sc::before{content:"";position:absolute;top:28px;left:50%;width:170px;height:42px;margin-left:-85px;border-radius:30px;background:#05070D}
+.fld{display:flex;align-items:center;gap:22px;height:122px;border-radius:999px;background:#fff;border:5px solid #16181d;padding:0 36px;font-size:50px;font-weight:700;letter-spacing:-.035em;white-space:nowrap;box-sizing:border-box}
+.fld svg{width:46px;height:46px;fill:none;stroke:#16181d;stroke-width:3;stroke-linecap:round;flex:none} .fld .caret{color:#4B5FE0}
+.sk{margin-top:38px} .sk div{height:42px;border-radius:14px;background:#DDE1E9;margin-bottom:20px;animation:pulse .7s ease-in-out infinite alternate} .sk div:nth-child(3n+2){width:72%}
+@keyframes pulse{from{opacity:1}to{opacity:.4}}
+.there{position:absolute;left:80px;right:80px;top:1390px;text-align:center;rotate:-4deg} .there b{display:inline-block;background:var(--ink);color:var(--lilac);font-size:122px;letter-spacing:-.055em;line-height:1;padding:24px 48px 40px;border-radius:32px;transform-origin:50% 50%}
+/* S2 map */
+.map{position:absolute;left:80px;right:80px;top:850px;height:730px;border-radius:44px;overflow:hidden;background:#D9E4CF;box-shadow:0 40px 90px rgba(60,50,20,.18);color:#16181d}
+.map>svg.rd{position:absolute;inset:0;width:100%;height:100%;animation:pan 5s linear 3.12s both} @keyframes pan{from{transform:scale(1.14)}to{transform:none}}
+.map .fld{position:absolute;left:32px;right:32px;top:32px;height:108px;border:0;font-size:46px;box-shadow:0 12px 30px rgba(0,0,0,.14)}
+.pin{position:absolute} .pin svg{display:block;width:100%}
+.dropp{animation:dropp .5s var(--ease-spring) var(--d) both} @keyframes dropp{from{opacity:0;transform:translateY(-260px)}30%{opacity:1}to{opacity:1;transform:none}}
+.lab{position:absolute;border-radius:28px;padding:22px 30px 26px;font-size:46px;font-weight:800;letter-spacing:-.035em;line-height:1.05;white-space:nowrap} .lab small{display:block;font-size:32px;font-weight:700;letter-spacing:-.01em;margin-top:8px}
+/* S3 reasons */
+.rs{position:absolute;left:80px;right:80px;height:272px;border-radius:44px;color:var(--ink);display:flex;align-items:center;gap:40px;padding:0 44px;box-sizing:border-box}
+.rs svg{width:180px;height:180px;flex:none} .rs h3{margin:0;font-size:72px;line-height:.96;letter-spacing:-.05em;font-weight:800;text-wrap:balance} .rs p{margin:14px 0 0;font-size:38px;font-weight:600;letter-spacing:-.015em}
+/* S4 profile */
+.pf{position:absolute;left:80px;right:80px;top:732px;height:850px;background:#fff;color:#16181d;border-radius:44px;overflow:hidden;box-shadow:0 40px 90px rgba(40,60,0,.28);animation:drop .55s var(--ease-out) 12.48s both}
+@keyframes drop{from{transform:translateY(900px) rotate(5deg)}to{transform:none}}
+.pf .hd{display:flex;align-items:center;gap:30px;padding:40px 44px 34px} .pf .av{width:140px;height:140px;border-radius:36px;background:#24425F;flex:none;display:grid;place-items:center} .pf .av svg{width:120px;height:120px}
+.pf .hd h3{margin:0;font-size:64px;letter-spacing:-.05em;line-height:.98;font-weight:800} .pf .hd p{margin:10px 0 0;font-size:36px;font-weight:600;color:#555c68}
+.ln{position:relative;height:120px;margin:0 44px 24px} .ln.ph3{height:226px} .ln.cl{height:128px}
+.em{position:absolute;inset:0;border:4px dashed #A9AFBB;border-radius:28px;display:flex;align-items:center;padding:0 34px;font-size:42px;font-weight:700;color:#555c68;letter-spacing:-.02em;box-sizing:border-box}
+.fl{position:absolute;inset:0;border-radius:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 34px;font-size:46px;font-weight:800;letter-spacing:-.035em;background:#E8F7C2} .fl .check{stroke:#16181d;width:56px;height:56px;stroke-width:3.4}
+.fl.g{padding:0;background:#fff;gap:18px;border-radius:0;animation:cut .01s linear 15.13s both} @keyframes cut{from{opacity:0}to{opacity:1}} .fl.g div{flex:1;height:100%;border-radius:28px;display:grid;place-items:center;overflow:hidden} .fl.g svg{width:190px;height:190px}
+.fl.c{background:var(--ink);color:#fff;justify-content:center;border-radius:999px;font-size:50px} .fl.c svg{width:52px;height:52px;fill:var(--acc)}
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:830px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1230px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="19.94"><main class="reel">
+  <section class="p first lil">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Google your business name right now.</span></h1>
+    <div class="ph"><div class="sc"><div class="fld"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span data-type="your business name" data-at="-.35" data-cps="11"></span></div>
+      <div class="sk"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div>
+    <div class="there"><b class="slam" style="--d:1.95s">Are you there?</b></div>
+  </section>
+  <section class="p pap" style="--s:3.12s">
+    <div class="tag"><i></i>Example</div>
+    <h2 style="font-size:122px"><span class="slam" style="--d:3.32s">Bongani fixes fridges.</span><span class="slam" style="--d:5.87s;margin-top:.1em;color:#B3261E">Google shows his competitor.</span></h2>
+    <div class="map"><svg class="rd" viewBox="0 0 920 730" preserveAspectRatio="none"><path d="M-20 560C200 500 260 640 480 600S800 520 960 580V760H-20z" fill="#A9CBE8"/><rect x="600" y="180" width="230" height="150" rx="26" fill="#B9D3A4"/><g fill="none" stroke="#fff" stroke-linecap="round"><path d="M-20 300L960 210" stroke-width="34"/><path d="M250-20L330 760" stroke-width="30"/><path d="M560-20L520 560" stroke-width="22"/><path d="M-20 480L960 420" stroke-width="20"/><path d="M800-20L880 560" stroke-width="20"/></g></svg>
+      <div class="fld"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span data-type="bongani fridge repairs" data-at="4.12" data-cps="20"></span></div>
+      <div class="pin rise" style="left:80px;top:300px;width:120px;--d:5.87s"><svg viewBox="0 0 100 130"><path d="M50 4C24 4 6 23 6 48c0 32 44 78 44 78s44-46 44-78C94 23 76 4 50 4z" fill="none" stroke="#5B6472" stroke-width="6" stroke-dasharray="14 11"/><circle cx="50" cy="48" r="17" fill="#7A828F"/></svg></div>
+      <div class="lab rise" style="left:36px;top:480px;border:5px dashed #5B6472;background:#EEF2EA;--d:5.97s">Bongani<small>Not listed</small></div>
+      <div class="pin dropp" style="left:600px;top:190px;width:190px;--d:6.57s"><svg viewBox="0 0 100 130"><path d="M50 4C24 4 6 23 6 48c0 32 44 78 44 78s44-46 44-78C94 23 76 4 50 4z" fill="#D93A2B" /><circle cx="50" cy="48" r="17" fill="#fff"/></svg></div>
+      <div class="lab pop" style="left:440px;top:480px;background:#16181d;color:#fff;--d:6.87s">Cold Front Fridges<small style="color:var(--acc)">Open now</small></div></div>
+  </section>
+  <section class="p ink" style="--s:8.17s">
+    <div class="tag" style="color:var(--acc)"><i></i>Why you’re missing</div>
+    <h2><span class="slam" style="--d:8.22s">It’s usually one of these.</span></h2>
+    <div class="rs from-l" style="top:640px;background:var(--paper);--d:8.29s"><svg viewBox="0 0 100 100"><path d="M50 8C30 8 17 22 17 41c0 24 33 51 33 51s33-27 33-51C83 22 70 8 50 8z" fill="none" stroke="#070B14" stroke-width="6" stroke-dasharray="11 9"/><path d="M39 30l22 22M61 30L39 52" stroke="#B3261E" stroke-width="8" stroke-linecap="round"/></svg><div><h3>No Business Profile</h3><p>So you’re not on the map</p></div></div>
+    <div class="rs from-r" style="top:942px;background:var(--lilac);--d:9.27s"><svg viewBox="0 0 100 100"><rect x="8" y="16" width="84" height="68" rx="10" fill="#fff" stroke="#070B14" stroke-width="6"/><path d="M8 34h84" stroke="#070B14" stroke-width="6"/><path d="M40 49l20 20M60 49L40 69" stroke="#B3261E" stroke-width="8" stroke-linecap="round"/></svg><div><h3>No website</h3><p>So there’s little to find</p></div></div>
+    <div class="rs from-l" style="top:1244px;background:var(--bad);--d:10.47s"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#070B14" stroke-width="6"/><g stroke="#070B14" stroke-width="7" stroke-linecap="round"><path d="M50 50V26"/><path d="M50 50h18" style="transform-origin:50px 50px;animation:hand 1.6s linear 10.57s both"/></g></svg><style>@keyframes hand{to{transform:rotate(360deg)}}</style><div><h3>Google hasn’t found it yet</h3><p>New sites can take days or weeks</p></div></div>
+  </section>
+  <section class="p lime" style="--s:12.28s">
+    <div class="tag"><i></i>The first fix</div>
+    <h2><span class="slam" style="--d:12.43s">Start with a free Business Profile.</span></h2>
+    <div class="pf"><div class="hd"><div class="av"><svg viewBox="0 0 120 120"><rect x="34" y="10" width="52" height="96" rx="9" fill="#F3F1EA"/><path d="M34 46h52" stroke="#070B14" stroke-width="4"/><path d="M44 24v12M44 56v18" stroke="#070B14" stroke-width="5" stroke-linecap="round"/><path d="M42 106v6M78 106v6" stroke="#F3F1EA" stroke-width="6"/></svg></div><div><h3>Bongani’s Fridge Repairs</h3><p>Fridge repairs in Cape Town</p></div></div>
+      <div class="ln"><div class="em">Add your hours</div><div class="fl pop" style="--d:14.48s">Mon to Sat, 7:00 to 18:00<svg class="check" style="--d:14.68s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+      <div class="ln ph3"><div class="em">Add photos</div><div class="fl g"><div class="pop" style="background:#24425F;--d:15.13s"><svg viewBox="0 0 120 120"><rect x="34" y="10" width="52" height="96" rx="9" fill="#F3F1EA"/><path d="M34 46h52" stroke="#070B14" stroke-width="4"/><path d="M44 24v12M44 56v18" stroke="#070B14" stroke-width="5" stroke-linecap="round"/><path d="M42 106v6M78 106v6" stroke="#F3F1EA" stroke-width="6"/></svg></div><div class="pop" style="background:#E8A33D;--d:15.25s"><svg viewBox="0 0 120 120"><path d="M14 74V48h52v34H14zM66 56h22l16 16v10H66z" fill="#fff"/><circle cx="34" cy="84" r="11" fill="#070B14"/><circle cx="84" cy="84" r="11" fill="#070B14"/></svg></div><div class="pop" style="background:#5B7B4F;--d:15.37s"><svg viewBox="0 0 120 120"><path d="M84 22a22 22 0 0 0-28 28L26 80a10 10 0 0 0 14 14l30-30a22 22 0 0 0 28-28L84 50 70 36z" fill="#F3F1EA"/></svg></div></div></div>
+      <div class="ln cl"><div class="em" style="border-radius:999px">Add your phone number</div><div class="fl c pop" style="--d:15.88s"><svg viewBox="0 0 24 24"><path d="M6.6 2.8l3 5-2 2.2c1 2.6 3.800 5.400 6.400 6.400l2.200-2 5 3c-.4 2.400-2.200 4-4.400 4C9.500 21.400 2.600 14.500 2.600 7.200c0-2.200 1.600-4 4-4.400z"/></svg>Call Bongani</div></div></div>
+  </section>
+  <section class="p lil" style="--s:16.94s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:160px"><span class="slam" style="--d:17.06s">Want help getting found?</span></h2>
+    <div class="num rise" style="--d:17.29s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:17.44s">Or comment GOOGLE and we’ll send you the setup steps.</div>
+    <div class="sig rise" style="--d:17.54s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
