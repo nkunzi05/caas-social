@@ -1,0 +1,45 @@
+{
+ "seconds": 18.56,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.0,
+   "text": "Hiding your prices? That's costing you calls.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.795
+  },
+  {
+   "page_start": 3.0,
+   "page_end": 6.8,
+   "text": "No price? People assume it's expensive and move on.",
+   "video_start": 3.215,
+   "voice_at": 3.335,
+   "voice_len": 3.265
+  },
+  {
+   "page_start": 6.8,
+   "page_end": 11.0,
+   "text": "You don't need exact quotes. Just put \"from\" and your starting price.",
+   "video_start": 7.015,
+   "voice_at": 7.135,
+   "voice_len": 4.023
+  },
+  {
+   "page_start": 11.0,
+   "page_end": 14.8,
+   "text": "Then the people who message you already know. Fewer time-wasters.",
+   "video_start": 11.458,
+   "voice_at": 11.578,
+   "voice_len": 3.683
+  },
+  {
+   "page_start": 14.8,
+   "page_end": 17.8,
+   "text": "Want prices on your site? WhatsApp me.",
+   "video_start": 15.561,
+   "voice_at": 15.681,
+   "voice_len": 2.22
+  }
+ ]
+}
