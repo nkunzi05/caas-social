@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: should I put prices on my website?</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.lime{background:var(--acc);color:var(--acc-ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)} .lil{background:var(--lilac);color:var(--ink)} .red{background:var(--bad);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:320px;font-size:172px} h2{top:330px;font-size:126px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .6s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.1)}to{transform:none}}
+.hl{display:inline-block;color:var(--acc)}
+.hl.on{animation:hl .35s var(--ease-out) var(--d) both}
+@keyframes hl{from{color:#fff}to{color:var(--acc)}}
+
+/* S1: price list that hides every price */
+.menu{position:absolute;left:80px;right:80px;top:1080px;background:#fff;color:#16181d;border-radius:40px;padding:40px 44px 20px;box-shadow:0 40px 90px rgba(0,0,0,.5);animation:drop .6s var(--ease-out) .1s both}
+@keyframes drop{from{transform:translateY(480px) rotate(4deg)}to{transform:none}}
+.menu .nm{font-size:34px;font-weight:800;letter-spacing:-.02em;color:#555c68}
+.menu h3{margin:6px 0 18px;font-size:58px;letter-spacing:-.04em}
+.it{display:flex;justify-content:space-between;align-items:center;font-size:40px;font-weight:600;padding:20px 0;border-top:2px solid #E4E6EB}
+.poa{font-size:32px;font-weight:700;color:#B3261E;background:#FFE3DF;border-radius:999px;padding:10px 24px}
+.poa.wob{animation:wob .5s var(--ease-spring) var(--d) both}
+@keyframes wob{0%{transform:scale(.6);opacity:0}100%{transform:none;opacity:1}}
+
+/* S2: shopper skips to the next salon */
+.tab{position:absolute;left:80px;right:80px;height:250px;border-radius:36px;padding:34px 44px;box-sizing:border-box;background:#fff;color:#16181d;box-shadow:0 30px 70px rgba(20,20,40,.18)}
+.tab small{display:block;font-size:30px;color:#555c68;font-weight:600} .tab b{display:block;margin-top:8px;font-size:52px;letter-spacing:-.035em}
+.tab .pr{position:absolute;right:44px;bottom:36px;font-size:40px;font-weight:800}
+.tab.a{top:700px;animation:skip .55s var(--ease-in) var(--d) both} .tab.a .pr{color:#B3261E}
+@keyframes skip{0%{transform:none;opacity:1}100%{transform:translateX(-1150px) rotate(-6deg);opacity:1}}
+.tab.b{top:1000px;animation:rise .6s var(--ease-out) 3.6s both,lift .5s var(--ease-out) 5.55s forwards}
+@keyframes lift{to{transform:translateY(-300px)}} .tab.b .pr{color:#17703C}
+.think{position:absolute;left:80px;right:80px;top:1030px;font-size:54px;font-weight:800;letter-spacing:-.035em;line-height:1.1}
+.think span{display:inline-block;background:var(--ink);color:#fff;border-radius:28px;padding:22px 34px}
+.next{position:absolute;left:80px;top:1330px}
+
+/* S3: "from R…" price list */
+.list{position:absolute;left:80px;right:80px;top:760px;background:var(--ink);color:#fff;border-radius:44px;padding:48px 52px 30px}
+.list .nm{font-size:34px;font-weight:800;color:var(--acc);letter-spacing:-.02em}
+.list .it{border-top:2px solid var(--line);font-size:44px;padding:28px 0}
+.from{font-weight:800;color:var(--acc);white-space:nowrap}
+.from em{font-style:normal;font-size:32px;color:var(--soft);font-weight:600;margin-right:10px}
+.note{position:absolute;left:80px;right:80px;top:1440px;font-size:44px;font-weight:700;letter-spacing:-.025em;line-height:1.15}
+
+/* S4: WhatsApp chat */
+.chat{position:absolute;left:80px;right:80px;top:640px;height:930px;border-radius:44px;background:#ECE5DD;overflow:hidden;color:#16181d}
+.chat .hd{display:flex;align-items:center;gap:22px;background:#075E54;color:#fff;padding:28px 36px;font-size:38px;font-weight:700}
+.chat .av{width:76px;height:76px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-weight:800}
+.bub{position:absolute;left:36px;max-width:700px;background:#fff;border-radius:30px 30px 30px 8px;padding:24px 32px;font-size:40px;font-weight:600;line-height:1.2;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.bub small{display:block;font-size:30px;color:#667;margin-top:6px;font-weight:500}
+.bub.old{top:170px;color:#8a8f99} .bub.old s{text-decoration-thickness:5px;text-decoration-color:#B3261E}
+.bub.me{left:auto;right:36px;background:#DCF8C6;border-radius:30px 30px 8px 30px}
+.bub.old::after{content:"";position:absolute;left:28px;right:28px;top:50%;height:6px;background:#B3261E;border-radius:6px;transform-origin:left;transform:scaleX(0);animation:sx .35s var(--ease-out) 12.2s both}
+.unused{position:absolute;left:36px;top:205px;height:6px;width:330px;background:#B3261E;border-radius:6px;transform-origin:left;transform:scaleX(0);animation:sx .35s var(--ease-out) var(--d) both}
+@keyframes sx{to{transform:scaleX(1)}}
+.stamp{position:absolute;right:70px;top:1410px;rotate:-6deg;background:var(--ink);color:var(--lilac);font-size:52px;font-weight:800;letter-spacing:-.03em;padding:22px 36px;border-radius:26px}
+
+/* S5 CTA */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="18"><main class="reel">
+  <section class="p first ink">
+    <div class="tag" style="color:var(--acc)"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Hiding your prices <span class="hl">costs you calls.</span></span></h1>
+    <div class="menu">
+      <div class="nm">Thandi’s Hair Studio</div><h3>Our services</h3>
+      <div class="it"><span>Braids</span><span class="poa wob" style="--d:.45s">Ask for price</span></div>
+      <div class="it"><span>Colour</span><span class="poa wob" style="--d:.7s">Contact us</span></div>
+      <div class="it"><span>Wash &amp; blow-dry</span><span class="poa wob" style="--d:.95s">Call for quote</span></div>
+    </div>
+  </section>
+
+  <section class="p pap" style="--s:3s">
+    <div class="tag" style="color:#B3261E"><i></i>What people think</div>
+    <h2><span class="slam" style="--d:3.25s">No price? Must be expensive.</span></h2>
+    <div class="tab a" style="--d:5.2s"><small>salon-one.co.za</small><b>Braids</b><span class="pr">Contact us</span></div>
+    <div class="tab b"><small>salon-two.co.za</small><b>Braids</b><span class="pr">from R450</span></div>
+    <div class="think rise" style="--d:5.6s"><span>“Next one.”</span></div>
+  </section>
+
+  <section class="p lime" style="--s:6.8s">
+    <div class="tag"><i></i>The fix</div>
+    <h2><span class="slam" style="--d:7.05s">Just say “from R…”</span></h2>
+    <div class="list rise" style="--d:7.4s">
+      <div class="nm">Thandi’s Hair Studio</div>
+      <div class="it"><span>Braids</span><span class="from pop" style="--d:8.5s"><em>from</em><span data-count="450" data-at="8.5" data-dur=".9" data-prefix="R"></span></span></div>
+      <div class="it"><span>Colour</span><span class="from pop" style="--d:9.1s"><em>from</em><span data-count="650" data-at="9.1" data-dur=".9" data-prefix="R"></span></span></div>
+      <div class="it"><span>Wash &amp; blow-dry</span><span class="from pop" style="--d:9.7s"><em>from</em><span data-count="180" data-at="9.7" data-dur=".9" data-prefix="R"></span></span></div>
+    </div>
+    <div class="note rise" style="--d:10.1s">No exact quote needed. A starting price is enough.</div>
+  </section>
+
+  <section class="p lil" style="--s:11s">
+    <div class="tag"><i></i>The result</div>
+    <h2><span class="slam" style="--d:11.25s">Fewer time-wasters.</span></h2>
+    <div class="chat">
+      <div class="hd"><div class="av">T</div>Thandi’s Hair Studio</div>
+      <div class="bub old pop" style="--d:11.5s">How much? How much?? 😩</div>
+            <div class="bub pop" style="top:330px;--d:12.6s">Hi! Saw braids are from R450. Can I book Saturday?<small>09:14</small></div>
+      <div class="bub me pop" style="top:600px;--d:13.6s">Yes! 10:00 is open 👍</div>
+    </div>
+    <div class="stamp pop" style="--d:14.1s">Ready to book</div>
+  </section>
+
+  <section class="p pap" style="--s:14.8s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:132px"><span class="slam" style="--d:14.95s">Want prices on your site?</span></h2>
+    <div class="num rise" style="--d:15.2s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:15.45s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:15.6s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
