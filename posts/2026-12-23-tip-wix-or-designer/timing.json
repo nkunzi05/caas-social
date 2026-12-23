@@ -1,0 +1,45 @@
+{
+ "seconds": 21.87,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.0,
+   "text": "It's match day! Build it yourself, or pay someone?",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.37
+  },
+  {
+   "page_start": 3.0,
+   "page_end": 6.8,
+   "text": "DIY wins if you've got free evenings and need one simple page.",
+   "video_start": 3.79,
+   "voice_at": 3.91,
+   "voice_len": 4.049
+  },
+  {
+   "page_start": 6.8,
+   "page_end": 10.8,
+   "text": "But count the evenings. Thursday, eleven at night, still fixing it!",
+   "video_start": 8.259,
+   "voice_at": 8.379,
+   "voice_len": 4.859
+  },
+  {
+   "page_start": 10.8,
+   "page_end": 14.6,
+   "text": "Final whistle: pay when new customers matter more than your evenings.",
+   "video_start": 13.538,
+   "voice_at": 13.658,
+   "voice_len": 4.389
+  },
+  {
+   "page_start": 14.6,
+   "page_end": 17.6,
+   "text": "Want it done for you? WhatsApp me, or comment site.",
+   "video_start": 18.346,
+   "voice_at": 18.466,
+   "voice_len": 3.109
+  }
+ ]
+}
