@@ -1103,6 +1103,22 @@
    "facebook_video_id": "1899844918046182",
    "published_via": "composio",
    "voice": "Prosper (my voice)"
+  },
+  {
+   "format": "tip",
+   "slug": "wix-or-designer",
+   "question": "Can't I just build it myself on Wix?",
+   "hook": "Build it yourself or pay someone?",
+   "answer": [
+    "DIY suits you if you have time and a simple need",
+    "Pay when leads matter more than the evenings it costs you"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "hype",
+   "post": "posts/2026-12-23-tip-wix-or-designer",
+   "type": "reel",
+   "hook_colour": "lime"
   }
  ],
  "formats": {
@@ -1226,19 +1242,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "wix-or-designer",
-   "question": "Can't I just build it myself on Wix?",
-   "hook": "Build it yourself or pay someone?",
-   "answer": [
-    "DIY suits you if you have time and a simple need",
-    "Pay when leads matter more than the evenings it costs you"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "hype"
-  },
   {
    "format": "tip",
    "slug": "what-to-prepare",
