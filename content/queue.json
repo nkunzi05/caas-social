@@ -1144,7 +1144,12 @@
    "post": "posts/2026-12-24-tip-what-to-prepare",
    "type": "reel",
    "hook_colour": "red",
-   "date": "2026-12-24"
+   "posted_at": "2026-12-24T10:00:40+02:00",
+   "instagram_permalink": "https://www.instagram.com/reel/DhUuU04tfnA/",
+   "instagram_media_id": "18046658189839135",
+   "facebook_video_id": "1883685466390546",
+   "published_via": "composio",
+   "voice": "Prosper (my voice)"
   }
  ],
  "formats": {
