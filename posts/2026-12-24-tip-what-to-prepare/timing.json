@@ -1,0 +1,45 @@
+{
+ "seconds": 19.81,
+ "scenes": [
+  {
+   "page_start": 0.0,
+   "page_end": 3.74,
+   "text": "Still waiting for your website? Send these five things.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.318
+  },
+  {
+   "page_start": 3.738,
+   "page_end": 8.21,
+   "text": "One, your logo. Two, real photos of your work.",
+   "video_start": 3.74,
+   "voice_at": 3.86,
+   "voice_len": 4.049
+  },
+  {
+   "page_start": 8.207,
+   "page_end": 12.94,
+   "text": "Three, services and prices. Four, where you work.",
+   "video_start": 8.212,
+   "voice_at": 8.332,
+   "voice_len": 4.31
+  },
+  {
+   "page_start": 12.937,
+   "page_end": 16.67,
+   "text": "Five, your WhatsApp number. That's it!",
+   "video_start": 12.945,
+   "voice_at": 13.065,
+   "voice_len": 3.318
+  },
+  {
+   "page_start": 16.674,
+   "page_end": 19.8,
+   "text": "Got them? WhatsApp me, or comment site.",
+   "video_start": 16.683,
+   "voice_at": 16.803,
+   "voice_len": 2.691
+  }
+ ]
+}

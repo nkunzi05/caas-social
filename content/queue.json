@@ -1125,6 +1125,26 @@
    "facebook_video_id": "1734364675147485",
    "published_via": "composio",
    "voice": "Prosper (my voice)"
+  },
+  {
+   "format": "tip",
+   "slug": "what-to-prepare",
+   "question": "What do you need from me to start?",
+   "hook": "5 things to send your web designer",
+   "answer": [
+    "Logo",
+    "Photos of real work",
+    "Services and prices",
+    "Area you cover",
+    "WhatsApp number"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "disbelief",
+   "post": "posts/2026-12-24-tip-what-to-prepare",
+   "type": "reel",
+   "hook_colour": "red",
+   "date": "2026-12-24"
   }
  ],
  "formats": {
@@ -1248,22 +1268,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "what-to-prepare",
-   "question": "What do you need from me to start?",
-   "hook": "5 things to send your web designer",
-   "answer": [
-    "Logo",
-    "Photos of real work",
-    "Services and prices",
-    "Area you cover",
-    "WhatsApp number"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "disbelief"
-  },
   {
    "format": "tip",
    "slug": "photos",

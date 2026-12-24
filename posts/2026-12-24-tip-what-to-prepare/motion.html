@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: 5 things to send your web designer</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:168px} h2{top:330px;font-size:124px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .6s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+.five{display:inline-block;background:var(--ink);color:var(--bad);padding:0 .14em .06em;margin-left:-.06em;border-radius:.14em;rotate:-4deg}
+
+/* S1 chat */
+.chat{position:absolute;left:80px;right:80px;top:1060px;background:#ECE5DD;border-radius:40px;overflow:hidden;box-shadow:0 40px 80px rgba(60,0,0,.28);animation:drop .6s var(--ease-out) .1s both}
+@keyframes drop{from{transform:translateY(440px) rotate(4deg)}to{transform:none}}
+.chat .hd{display:flex;align-items:center;gap:24px;background:#1F2C34;color:#fff;padding:28px 36px}
+.chat .av{width:84px;height:84px;border-radius:50%;background:var(--lilac);color:var(--ink);display:grid;place-items:center;font-size:40px;font-weight:800}
+.chat .hd b{display:block;font-size:40px;letter-spacing:-.02em} .chat .hd small{font-size:30px;color:#B9C3C8}
+.chat .body{padding:34px 36px 40px}
+.bub{background:#fff;color:#16181d;border-radius:8px 32px 32px 32px;padding:26px 32px;font-size:42px;font-weight:600;line-height:1.15;letter-spacing:-.02em}
+.bub small{display:block;margin-top:10px;font-size:30px;color:#667781;font-weight:500;text-align:right}
+.bub + .bub{margin-top:18px}
+.seen{margin-top:26px;font-size:36px;font-weight:800;color:#B3261E;letter-spacing:-.01em}
+
+/* S2 */
+.file{position:absolute;left:80px;right:80px;top:640px;height:190px;border-radius:36px;background:var(--ink-3);display:flex;align-items:center;gap:34px;padding:0 40px;box-sizing:border-box}
+.logo{width:120px;height:120px;border-radius:30px;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-size:52px;font-weight:800;letter-spacing:-.06em}
+.file b{display:block;font-size:46px;letter-spacing:-.02em} .file small{font-size:32px;color:var(--soft)}
+.file .check{margin-left:auto;width:70px;height:70px}
+.grid{position:absolute;left:80px;right:80px;top:890px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.tile{position:relative;height:320px;border-radius:32px;overflow:hidden}
+.tile span{position:absolute;left:24px;bottom:22px;background:rgba(7,11,20,.82);color:#fff;font-size:32px;font-weight:700;padding:10px 20px;border-radius:999px}
+.tile svg{position:absolute;left:50%;top:42%;width:130px;height:130px;margin:-65px 0 0 -65px;fill:none;stroke:rgba(255,255,255,.9);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.t1{background:linear-gradient(135deg,#6B7A8F,#3E4A5C)} .t2{background:linear-gradient(135deg,#4FA3C7,#2F6E9A)}
+.t3{background:linear-gradient(135deg,#D9894A,#9C5428)} .t4{background:linear-gradient(135deg,#7BAF6A,#3F7A3A)}
+
+/* S3 */
+.list{position:absolute;left:80px;right:80px;top:720px;background:#fff;border-radius:40px;padding:40px 44px 20px;box-shadow:0 30px 70px rgba(7,11,20,.12)}
+.list .nm{font-size:34px;font-weight:800;color:#6B7280;letter-spacing:-.01em;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;font-size:42px;font-weight:700;letter-spacing:-.02em;padding:26px 0;border-top:2px solid #E6E3DA}
+.row em{font-style:normal;color:#17703C}
+.area{position:absolute;left:80px;right:80px;top:1215px;height:350px;border-radius:40px;background:var(--ink);color:#fff;padding:36px 44px;box-sizing:border-box;overflow:hidden}
+.area .map{position:absolute;inset:0;opacity:.22;background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:110px 110px;transform:rotate(-8deg) scale(1.3)}
+.area b{position:relative;display:flex;align-items:center;gap:16px;font-size:40px;letter-spacing:-.02em}
+.area b svg{width:46px;height:46px;fill:var(--bad)}
+.chips{position:relative;display:flex;flex-wrap:wrap;gap:20px;margin-top:34px}
+.chips span{display:inline-block;background:var(--acc);color:var(--acc-ink);font-size:38px;font-weight:800;padding:18px 32px;border-radius:999px;letter-spacing:-.02em}
+
+/* S4 checklist */
+.cl{position:absolute;left:80px;right:80px;top:740px;background:var(--ink);color:#fff;border-radius:44px;padding:20px 48px}
+.it{display:flex;align-items:center;gap:30px;font-size:46px;font-weight:700;letter-spacing:-.025em;height:124px;border-bottom:2px solid var(--line)}
+.it:last-child{border-bottom:0}
+.it .n{width:64px;font-size:34px;color:var(--muted);font-weight:800}
+.it .check{margin-left:auto;width:66px;height:66px}
+.it.last{color:var(--acc)}
+.done{position:absolute;left:80px;top:1470px;background:var(--ink);color:var(--acc);font-size:56px;font-weight:800;letter-spacing:-.03em;padding:26px 46px;border-radius:999px;rotate:-3deg}
+
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="19.8"><main class="reel">
+  <section class="p first red">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom"><span class="five">5</span> things to send your web designer</span></h1>
+    <div class="chat">
+      <div class="hd"><div class="av">W</div><div><b>Your web designer</b><small>online</small></div></div>
+      <div class="body">
+        <div class="bub">Hi! Can you send your logo and photos?<small>3 weeks ago</small></div>
+        <div class="bub pop" style="--d:1.0s">Hello? Still need them 😅<small>Today</small></div>
+        <div class="seen pop" style="--d:1.9s">Seen ✓✓ · no reply</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="p ink" style="--s:3.74s">
+    <div class="tag" style="color:var(--acc)"><i></i>1 and 2</div>
+    <h2><span class="slam" style="--d:3.95s">Your logo.</span><span class="slam" style="--d:5.65s">Real photos.</span></h2>
+    <div class="file card-in" style="--d:4.15s"><div class="logo">TP</div><div><b>logo.png</b><small>Thandi’s Plumbing</small></div>
+      <svg class="check" style="--d:4.7s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <div class="grid">
+      <div class="tile t1 pop" style="--d:5.85s"><svg viewBox="0 0 24 24"><path d="M4 18h16M7 18V9l5-4 5 4v9M10 18v-5h4v5"/></svg><span>Before</span></div>
+      <div class="tile t2 pop" style="--d:6.05s"><svg viewBox="0 0 24 24"><path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z"/></svg><span>After</span></div>
+      <div class="tile t3 pop" style="--d:6.6s"><svg viewBox="0 0 24 24"><path d="M14 6l4 4-9 9H5v-4z M12 8l4 4"/></svg><span>On the job</span></div>
+      <div class="tile t4 pop" style="--d:6.8s"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 19c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14c3 0 5 2 5 5"/></svg><span>Your team</span></div>
+    </div>
+  </section>
+
+  <section class="p pap" style="--s:8.21s">
+    <div class="tag" style="color:#B3261E"><i></i>3 and 4</div>
+    <h2><span class="slam" style="--d:8.42s">Services,</span><span class="slam" style="--d:9.0s">prices,</span><span class="slam" style="--d:10.9s">your area.</span></h2>
+    <div class="list card-in" style="--d:8.6s"><div class="nm">Thandi’s Plumbing · services</div>
+      <div class="row from-r" style="--d:9.1s"><span>Blocked drain</span><em>from R650</em></div>
+      <div class="row from-r" style="--d:9.3s"><span>Leak repair</span><em>from R550</em></div>
+      <div class="row from-r" style="--d:9.5s"><span>Geyser install</span><em>quote</em></div>
+    </div>
+    <div class="area rise" style="--d:10.85s"><div class="map"></div>
+      <b><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Areas we cover</b>
+      <div class="chips"><span class="pop" style="--d:11.4s">Bellville</span><span class="pop" style="--d:11.55s">Parow</span><span class="pop" style="--d:11.7s">Durbanville</span><span class="pop" style="--d:11.85s">Goodwood</span></div>
+    </div>
+  </section>
+
+  <section class="p lil" style="--s:12.94s">
+    <div class="tag"><i></i>Number 5</div>
+    <h2><span class="slam" style="--d:13.12s">Your WhatsApp number.</span></h2>
+    <div class="cl rise" style="--d:13.2s">
+      <div class="it"><span class="n">1</span>Logo<svg class="check" style="--d:13.4s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="it"><span class="n">2</span>Real photos<svg class="check" style="--d:13.5s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="it"><span class="n">3</span>Services and prices<svg class="check" style="--d:13.6s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="it"><span class="n">4</span>Area you cover<svg class="check" style="--d:13.7s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="it last"><span class="n">5</span>WhatsApp number<svg class="check" style="--d:14.6s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    </div>
+    <div class="done pop" style="--d:15.35s">That’s it! ✓</div>
+  </section>
+
+  <section class="p lime" style="--s:16.67s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:150px"><span class="slam" style="--d:16.85s">Got these ready?</span></h2>
+    <div class="num rise" style="--d:17.1s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:17.35s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:17.5s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
