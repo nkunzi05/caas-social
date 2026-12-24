@@ -1,7 +1,27 @@
 [
- {"page_start": 0, "page_end": 3.0, "text": "Still waiting for your website? Send these five things."},
- {"page_start": 3.0, "page_end": 6.8, "text": "One, your logo. Two, photos of your real work, not stock photos."},
- {"page_start": 6.8, "page_end": 10.6, "text": "Three, your services and prices. Four, the areas you cover."},
- {"page_start": 10.6, "page_end": 14.0, "text": "Five, your WhatsApp number. Then the build can actually start!"},
- {"page_start": 14.0, "page_end": 17.0, "text": "Got them? WhatsApp me, or comment site."}
+ {
+  "page_start": 0,
+  "page_end": 3.0,
+  "text": "Still waiting for your website? Send these five things."
+ },
+ {
+  "page_start": 3.0,
+  "page_end": 6.8,
+  "text": "One, your logo. Two, real photos of your work."
+ },
+ {
+  "page_start": 6.8,
+  "page_end": 10.6,
+  "text": "Three, services and prices. Four, where you work."
+ },
+ {
+  "page_start": 10.6,
+  "page_end": 14.0,
+  "text": "Five, your WhatsApp number. That's it!"
+ },
+ {
+  "page_start": 14.0,
+  "page_end": 17.0,
+  "text": "Got them? WhatsApp me, or comment site."
+ }
 ]
