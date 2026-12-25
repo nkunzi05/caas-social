@@ -1,7 +1,27 @@
 [
- {"page_start": 0, "page_end": 3.2, "text": "That smiling guy on your website? A stranger. Stock photo."},
- {"page_start": 3.2, "page_end": 6.6, "text": "He's on other websites too. And customers can spot it."},
- {"page_start": 6.6, "page_end": 10.4, "text": "So what works? Your own phone photos. Real work builds trust."},
- {"page_start": 10.4, "page_end": 14.2, "text": "Use daylight, wipe the lens, and show a before and after."},
- {"page_start": 14.2, "page_end": 17.2, "text": "Case closed. Need a website? WhatsApp me, or comment site."}
+ {
+  "page_start": 0,
+  "page_end": 3.2,
+  "text": "That smiling guy? Stock photo. A stranger."
+ },
+ {
+  "page_start": 3.2,
+  "page_end": 6.6,
+  "text": "He's on other websites too. And customers can spot it."
+ },
+ {
+  "page_start": 6.6,
+  "page_end": 10.4,
+  "text": "The answer? Your own phone. Real work builds trust."
+ },
+ {
+  "page_start": 10.4,
+  "page_end": 14.2,
+  "text": "Use daylight, wipe the lens, and show a before and after."
+ },
+ {
+  "page_start": 14.2,
+  "page_end": 17.2,
+  "text": "Case closed. WhatsApp me, or comment site."
+ }
 ]
