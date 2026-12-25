@@ -1150,6 +1150,24 @@
    "facebook_video_id": "1883685466390546",
    "published_via": "composio",
    "voice": "Prosper (my voice)"
+  },
+  {
+   "format": "tip",
+   "slug": "photos",
+   "question": "Can I use photos from my phone?",
+   "hook": "Stop using stock photos of strangers.",
+   "answer": [
+    "Your own work builds trust",
+    "Daylight, clean lens, before and after"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "detective",
+   "post": "posts/2026-12-25-tip-photos",
+   "type": "reel",
+   "hook_colour": "paper",
+   "voice": true,
+   "date": "2026-12-25"
   }
  ],
  "formats": {
@@ -1273,19 +1291,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "photos",
-   "question": "Can I use photos from my phone?",
-   "hook": "Stop using stock photos of strangers.",
-   "answer": [
-    "Your own work builds trust",
-    "Daylight, clean lens, before and after"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "detective"
-  },
   {
    "format": "tip",
    "slug": "how-many-pages",

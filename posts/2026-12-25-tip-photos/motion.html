@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: use your own phone photos</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:330px;font-size:146px} h2{top:330px;font-size:122px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .6s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+.hl{display:inline-block;white-space:nowrap;background:var(--ink);color:var(--paper);padding:0 .12em .06em;margin-left:-.06em;border-radius:.14em;rotate:-3deg}
+@keyframes drop{from{transform:translateY(440px) rotate(4deg)}to{transform:none}}
+
+/* the stock-photo stranger (invented, drawn from shapes) */
+.guy{position:absolute;left:50%;bottom:0;width:300px;height:330px;margin-left:-150px}
+.guy .body{position:absolute;left:20px;right:20px;bottom:0;height:150px;border-radius:120px 120px 0 0;background:#2B3A55}
+.guy .body::after{content:"";position:absolute;left:50%;top:0;width:34px;height:110px;margin-left:-17px;background:#C23B3B;clip-path:polygon(20% 0,80% 0,100% 80%,50% 100%,0 80%)}
+.guy .shirt{position:absolute;left:50%;bottom:110px;width:90px;height:50px;margin-left:-45px;background:#fff;clip-path:polygon(0 0,100% 0,50% 100%)}
+.guy .head{position:absolute;left:50%;top:0;width:170px;height:190px;margin-left:-85px;border-radius:50%;background:#E3B58C}
+.guy .hair{position:absolute;left:50%;top:-6px;width:176px;height:80px;margin-left:-88px;border-radius:90px 90px 30px 30px;background:#5A3B22}
+.guy .eye{position:absolute;top:86px;width:16px;height:16px;border-radius:50%;background:#1A1A1A} .guy .e1{left:52px} .guy .e2{right:52px}
+.guy .smile{position:absolute;left:44px;right:44px;top:110px;height:44px;border-radius:0 0 80px 80px;background:#fff;border:6px solid #8A3B2B;border-top:0}
+
+/* S1 website card */
+.site{position:absolute;left:80px;right:80px;top:960px;height:600px;border-radius:40px;background:#fff;color:#16181d;overflow:hidden;box-shadow:0 40px 80px rgba(7,11,20,.18);animation:drop .6s var(--ease-out) .1s both}
+.bar{height:84px;background:#E9E7E0;display:flex;align-items:center;gap:14px;padding:0 30px}
+.bar i{width:20px;height:20px;border-radius:50%;background:#C9C6BC}
+.bar span{margin-left:16px;flex:1;height:52px;border-radius:999px;background:#fff;display:flex;align-items:center;padding:0 26px;font-size:30px;font-weight:600;color:#555c68}
+.hero{position:absolute;left:0;right:0;top:84px;bottom:0;background:linear-gradient(160deg,#BFD5E8,#E7EEF5)}
+.hero .guy{left:70%}
+.hero b{position:absolute;left:40px;top:50px;width:430px;font-size:56px;line-height:1;letter-spacing:-.04em}
+.hero small{position:absolute;left:40px;top:250px;width:400px;font-size:30px;color:#3C4350;line-height:1.25}
+.stamp{position:absolute;left:40px;top:330px;border:7px solid #C42A1C;color:#C42A1C;font-size:50px;font-weight:800;letter-spacing:.02em;padding:10px 24px;border-radius:16px;rotate:-12deg;background:rgba(255,255,255,.75);animation:stamp .4s var(--ease-spring) var(--d) both}
+@keyframes stamp{from{opacity:0;transform:scale(2.2)}to{opacity:1;transform:none}}
+.lens{position:absolute;left:0;top:0;width:190px;height:190px;border-radius:50%;border:14px solid var(--ink);box-sizing:border-box;background:rgba(255,255,255,.18);animation:lens 1.3s var(--ease-in-out) .35s both}
+.lens::after{content:"";position:absolute;right:-56px;bottom:-30px;width:80px;height:24px;border-radius:12px;background:var(--ink);rotate:40deg}
+@keyframes lens{from{opacity:0;transform:translate(120px,1500px)}20%{opacity:1}to{opacity:1;transform:translate(615px,1230px)}}
+
+/* S2 same guy on other sites */
+.minis{position:absolute;left:80px;right:80px;top:700px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px}
+.mini{height:450px;border-radius:32px;background:#fff;color:#16181d;overflow:hidden;position:relative}
+.mini .mb{height:60px;background:#E9E7E0;font-size:24px;font-weight:700;display:flex;align-items:center;padding:0 18px;color:#555c68}
+.mini .ph{position:absolute;left:0;right:0;top:60px;height:300px;overflow:hidden}
+.mini .guy{transform:scale(.72);transform-origin:50% 100%}
+.mini b{position:absolute;left:20px;right:20px;top:380px;font-size:34px;line-height:1.05;letter-spacing:-.03em}
+.ring{position:absolute;left:80px;right:80px;top:770px;height:300px;border:7px dashed var(--bad);border-radius:999px;animation:pop .5s var(--ease-spring) var(--d) both}
+.same{position:absolute;left:80px;top:1220px;background:var(--bad);color:var(--ink);font-size:52px;font-weight:800;letter-spacing:-.03em;padding:24px 42px;border-radius:999px;rotate:-2deg}
+.note{position:absolute;left:80px;right:80px;top:1370px;font-size:40px;font-weight:600;color:var(--soft);line-height:1.2}
+
+/* S3 phone camera */
+.cam{position:absolute;left:80px;right:80px;top:820px;height:780px;border-radius:44px;background:#0B0D12;overflow:hidden;box-shadow:0 40px 80px rgba(20,40,0,.3)}
+.view{position:absolute;left:28px;right:28px;top:28px;height:560px;border-radius:26px;overflow:hidden;background:#D9D4CA;
+  background-image:linear-gradient(#B9B2A5 4px,transparent 4px),linear-gradient(90deg,#B9B2A5 4px,transparent 4px);background-size:120px 120px;animation:zoom 2.4s var(--ease-out) 6.8s both}
+.view .sink{position:absolute;left:250px;top:300px;width:360px;height:120px;border-radius:0 0 140px 140px;background:#F7F7F4;box-shadow:0 10px 0 #CFCAC0}
+.view .tap{position:absolute;left:410px;top:230px;width:40px;height:80px;border-radius:12px 12px 0 0;background:#9AA3AE}
+.view .lbl{position:absolute;left:24px;top:24px;background:rgba(7,11,20,.75);color:#fff;font-size:30px;font-weight:700;padding:10px 22px;border-radius:999px}
+.grid3{position:absolute;inset:0;background-image:linear-gradient(90deg,transparent 33%,rgba(255,255,255,.5) 33%,rgba(255,255,255,.5) calc(33% + 2px),transparent calc(33% + 2px),transparent 66%,rgba(255,255,255,.5) 66%,rgba(255,255,255,.5) calc(66% + 2px),transparent calc(66% + 2px)),linear-gradient(transparent 33%,rgba(255,255,255,.5) 33%,rgba(255,255,255,.5) calc(33% + 2px),transparent calc(33% + 2px),transparent 66%,rgba(255,255,255,.5) 66%,rgba(255,255,255,.5) calc(66% + 2px),transparent calc(66% + 2px))}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;animation:flash .45s ease-out var(--d) both}
+@keyframes flash{0%{opacity:0}15%{opacity:.95}100%{opacity:0}}
+.shut{position:absolute;left:50%;bottom:44px;width:130px;height:130px;margin-left:-65px;border-radius:50%;background:#fff;box-shadow:0 0 0 10px #0B0D12,0 0 0 16px #fff}
+.mode{position:absolute;left:40px;bottom:84px;font-size:30px;font-weight:700;color:#FFD24A;letter-spacing:.04em}
+.thumb{position:absolute;right:44px;bottom:50px;width:120px;height:120px;border-radius:22px;background:#D9D4CA;border:5px solid #fff;
+  background-image:linear-gradient(#B9B2A5 3px,transparent 3px),linear-gradient(90deg,#B9B2A5 3px,transparent 3px);background-size:30px 30px}
+.real{position:absolute;left:80px;top:650px;background:var(--ink);color:var(--acc);font-size:46px;font-weight:800;letter-spacing:-.02em;padding:22px 40px;border-radius:999px;rotate:-2deg;z-index:3}
+
+/* S4 how-to */
+.chips{position:absolute;left:80px;right:80px;top:820px;display:flex;flex-wrap:wrap;gap:20px}
+.chip{display:flex;align-items:center;gap:16px;background:var(--ink);color:#fff;font-size:42px;font-weight:800;letter-spacing:-.02em;padding:20px 34px 20px 26px;border-radius:999px}
+.chip .check{width:50px;height:50px}
+.ba{position:absolute;left:80px;right:80px;top:1060px;height:520px;border-radius:40px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 30px 70px rgba(7,11,20,.2)}
+.ba > div{position:relative}
+.ba .bf{background:#8C8577;background-image:linear-gradient(#6E685C 4px,transparent 4px),linear-gradient(90deg,#6E685C 4px,transparent 4px);background-size:90px 90px}
+.ba .bf::after{content:"";position:absolute;left:90px;top:120px;width:200px;height:6px;background:#3E3A33;rotate:32deg;box-shadow:60px 90px 0 #3E3A33}
+.ba .af{background:#F3F1EA;background-image:linear-gradient(#D5D0C4 4px,transparent 4px),linear-gradient(90deg,#D5D0C4 4px,transparent 4px);background-size:90px 90px;clip-path:inset(0 100% 0 0);animation:reveal .7s var(--ease-out) var(--d) both}
+@keyframes reveal{to{clip-path:inset(0 0 0 0)}}
+.ba span{position:absolute;left:24px;bottom:24px;background:rgba(7,11,20,.85);color:#fff;font-size:34px;font-weight:800;padding:12px 26px;border-radius:999px}
+.sun{position:absolute;right:30px;top:30px;width:90px;height:90px;border-radius:50%;background:#FFD24A;box-shadow:0 0 0 14px rgba(255,210,74,.35)}
+
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:700}
+.closed{position:absolute;right:80px;top:250px;font-size:34px;font-weight:800;border:5px solid var(--ink);padding:6px 20px;border-radius:12px;rotate:4deg}
+</style></head>
+<body data-seconds="17.2"><main class="reel">
+  <section class="p first pap">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Stop using stock photos of <span class="hl">strangers.</span></span></h1>
+    <div class="site">
+      <div class="bar"><i></i><i></i><i></i><span>thabostiling.co.za</span></div>
+      <div class="hero">
+        <b>Thabo’s Tiling</b><small>Bathrooms and kitchens tiled right.</small>
+        <div class="guy"><div class="body"></div><div class="shirt"></div><div class="head"><div class="hair"></div><div class="eye e1"></div><div class="eye e2"></div><div class="smile"></div></div></div>
+        <div class="stamp" style="--d:1.75s">STOCK PHOTO</div>
+      </div>
+    </div>
+    <div class="lens"></div>
+  </section>
+  <section class="p ink" style="--s:3.2s">
+    <div class="tag" style="color:var(--bad)"><i></i>Clue 1</div>
+    <h2><span class="slam" style="--d:3.4s">Customers can spot it.</span></h2>
+    <div class="minis">
+      <div class="mini from-r" style="--d:3.6s"><div class="mb">bakery</div><div class="ph" style="background:#F2D9C4"><div class="guy"><div class="body"></div><div class="shirt"></div><div class="head"><div class="hair"></div><div class="eye e1"></div><div class="eye e2"></div><div class="smile"></div></div></div></div><b>Fresh Bakes</b></div>
+      <div class="mini from-r" style="--d:3.75s"><div class="mb">lawyer</div><div class="ph" style="background:#D3D9E8"><div class="guy"><div class="body"></div><div class="shirt"></div><div class="head"><div class="hair"></div><div class="eye e1"></div><div class="eye e2"></div><div class="smile"></div></div></div></div><b>Lerato Law</b></div>
+      <div class="mini from-r" style="--d:3.9s"><div class="mb">tiler</div><div class="ph" style="background:#BFD5E8"><div class="guy"><div class="body"></div><div class="shirt"></div><div class="head"><div class="hair"></div><div class="eye e1"></div><div class="eye e2"></div><div class="smile"></div></div></div></div><b>Thabo’s Tiling</b></div>
+    </div>
+    <div class="ring" style="--d:4.5s"></div>
+    <div class="same pop" style="--d:4.7s">Same guy. Every site.</div>
+    <div class="note rise" style="--d:5.4s">Looks fake. Hard to trust.</div>
+  </section>
+  <section class="p lime" style="--s:6.6s">
+    <div class="tag"><i></i>The answer</div>
+    <h2><span class="slam" style="--d:6.8s">Your phone is good enough.</span></h2>
+    <div class="cam rise" style="--d:6.75s">
+      <div class="view"><div class="sink"></div><div class="tap"></div><div class="grid3"></div><div class="lbl">Real job · your work</div><div class="flash" style="--d:8.25s"></div></div>
+      <div class="mode">PHOTO</div>
+      <div class="shut press" style="--d:8.2s"></div>
+      <div class="thumb pop" style="--d:8.45s"></div>
+    </div>
+    <div class="real pop" style="--d:8.85s">Real work builds trust ✓</div>
+  </section>
+  <section class="p lil" style="--s:10.4s">
+    <div class="tag"><i></i>How to</div>
+    <h2><span class="slam" style="--d:10.6s">Daylight. Clean lens.</span><span class="slam" style="--d:12.3s">Before and after.</span></h2>
+    <div class="chips">
+      <div class="chip pop" style="--d:10.75s"><svg class="check" style="--d:10.9s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Daylight</div>
+      <div class="chip pop" style="--d:11.35s"><svg class="check" style="--d:11.5s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Wipe the lens</div>
+      <div class="chip pop" style="--d:12.35s"><svg class="check" style="--d:12.5s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Before + after</div>
+    </div>
+    <div class="ba rise" style="--d:10.9s">
+      <div class="bf"><span>Before</span></div>
+      <div class="af" style="--d:12.65s"><div class="sun"></div><span>After</span></div>
+    </div>
+  </section>
+  <section class="p red" style="--s:14.2s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <div class="closed pop" style="--d:14.35s">CASE CLOSED</div>
+    <h2 style="font-size:150px"><span class="slam" style="--d:14.5s">Need a website?</span></h2>
+    <div class="num rise" style="--d:14.7s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:14.95s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:15.1s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>

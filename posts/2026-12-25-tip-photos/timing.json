@@ -1,0 +1,45 @@
+{
+ "seconds": 19.38,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.2,
+   "text": "That smiling guy? Stock photo. A stranger.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.474
+  },
+  {
+   "page_start": 3.2,
+   "page_end": 6.6,
+   "text": "He's on other websites too. And customers can spot it.",
+   "video_start": 3.894,
+   "voice_at": 4.014,
+   "voice_len": 3.553
+  },
+  {
+   "page_start": 6.6,
+   "page_end": 10.4,
+   "text": "The answer? Your own phone. Real work builds trust.",
+   "video_start": 7.867,
+   "voice_at": 7.987,
+   "voice_len": 3.736
+  },
+  {
+   "page_start": 10.4,
+   "page_end": 14.2,
+   "text": "Use daylight, wipe the lens, and show a before and after.",
+   "video_start": 12.022,
+   "voice_at": 12.142,
+   "voice_len": 3.37
+  },
+  {
+   "page_start": 14.2,
+   "page_end": 17.2,
+   "text": "Case closed. WhatsApp me, or comment site.",
+   "video_start": 15.822,
+   "voice_at": 15.942,
+   "voice_len": 3.135
+  }
+ ]
+}
