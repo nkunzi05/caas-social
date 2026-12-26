@@ -1,0 +1,25 @@
+# Scoreboard: every Reel, Instagram numbers
+Updated by each daily run (RUNBOOK step 1b). Numbers are Instagram insights read on the "read" date; Reels keep gaining for a few days, so refresh the last 7 rows each run.
+skip = reels_skip_rate (% who swiped away in the first ~3 s; lower is better). watch = average watch time in seconds. FB = Facebook Page video views.
+Account on 2026-12-26: 26 followers, follows 91.
+
+| date | post | hook | tone | reach | views | watch s | skip % | saves | shares | FB views | read |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 12-15 | tip-how-long | A website shouldn't take three months. | disbelief | 4 | 5 | 5.8 | 50 | 0 | 0 | 1 | 12-26 |
+| 12-16 | tip-cost | What does a website really cost? | straight-talker | 3 | 2 | 8.3 | 100 | 0 | 0 | 7 | 12-26 |
+| 12-17 | tip-no-whatsapps | Nobody WhatsApps you from your site? | detective | 5 | 9 | 10.4 | 20 | 0 | 0 | 5 | 12-26 |
+| 12-18 | tip-facebook-page | Your Facebook page is not a website. | teasing | 5 | 8 | 10.8 | 60 | 0 | 0 | 1 | 12-26 |
+| 12-19 | tip-who-owns-domain | Check who owns your domain. Today. | urgent-friend | 7 | 10 | 2.9 | 57 | 0 | 0 | 1 | 12-26 |
+| 12-20 | tip-monthly-fees | Paying for your website every month? Ask why. | calm-expert | 32 | 42 | 4.6 | 70 | 0 | 0 | 3 | 12-26 |
+| 12-21 | tip-not-on-google | Google your business name right now. | storyteller | 5 | 6 | 5.9 | 100 | 0 | 0 | 5 | 12-26 |
+| 12-22 | tip-show-prices | Hiding your prices costs you calls. | straight-talker | 9 | 12 | 3.8 | 100 | 0 | 0 | 1 | 12-26 |
+| 12-23 | tip-wix-or-designer | Build it yourself or pay someone? | hype | 6 | 7 | 3.0 | 83 | 0 | 0 | 0 | 12-26 |
+| 12-24 | tip-what-to-prepare | 5 things to send your web designer | disbelief | 11 | 13 | 1.6 | 91 | 0 | 0 | 5 | 12-26 |
+| 12-25 | tip-photos | Stop using stock photos of strangers. | detective | 12 | 15 | 3.2 | 77 | 0 | 0 | 5 | 12-26 |
+| 12-26 | tip-how-many-pages | You don't need 20 pages. | teasing | 3 | 4 | 4.5 | 100 | 0 | 0 | 1 | 12-26 (3 h old) |
+
+## Benchmarks (beat these)
+- Tip Reels 15–25 Dec (11 posts): median reach 6, median skip 77%, median watch 4.6 s, 0 saves, 0 shares.
+- Old website-scroll Reels (Oct–Dec): reach about 8–13, watch about 3.7 s, skip about 80%.
+- Best tip so far: monthly fees (reach 32). It was the only hook about money leaving the owner's pocket.
+- Posts Prosper made himself, outside this task: "Meet the designer 👋" photo with his face (20 Dec): reach 230, 7 likes, 2 shares. "Why do luxury brands have such expensive-looking…" Reel (21 Dec): reach 95, 2 shares, 1 save. Both beat every automated Reel by 3–40×.

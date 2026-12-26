@@ -1322,6 +1322,93 @@
  "queue": [
   {
    "format": "tip",
+   "slug": "leaving-2026",
+   "question": "Which website habits should I drop for the new year?",
+   "hook": "Website habits we're leaving in 2026",
+   "answer": [
+    "No prices on the site: leave it in 2026",
+    "Contact form nobody answers: swap for a WhatsApp button",
+    "Stock photos of strangers: use your own phone photos",
+    "Ending on a joke, then: need a website for 2027? WhatsApp me"
+   ],
+   "keyword": "SITE",
+   "status": "todo",
+   "tone": "teasing",
+   "note": "Trend format 'Things we're leaving in 2026' (Chatfuel, Dec 2026). Post 27-31 Dec only; after that move it to paused."
+  },
+  {
+   "format": "tip",
+   "slug": "missed-calls",
+   "question": "What happens to the calls I miss?",
+   "hook": "You were on a roof. They called someone else.",
+   "answer": [
+    "A site works while you do",
+    "WhatsApp button, prices and a quote form catch the lead"
+   ],
+   "keyword": "SITE",
+   "status": "todo",
+   "tone": "hype"
+  },
+  {
+   "format": "tip",
+   "slug": "looks-expensive",
+   "question": "Why do some small businesses look expensive online?",
+   "hook": "Same salon. Why does one look expensive?",
+   "answer": [
+    "Side by side: same invented salon, two homepages",
+    "Expensive look: one font, lots of space, real photos, two colours",
+    "Cheap look: five fonts, crowded, clip-art, flashing banner",
+    "You don't need a big budget, just fewer things"
+   ],
+   "keyword": "SITE",
+   "status": "todo",
+   "tone": "detective",
+   "note": "Prosper's own 'luxury brands look expensive' Reel reached 95 with shares; test the same curiosity for small businesses."
+  },
+  {
+   "format": "tip",
+   "slug": "free-website",
+   "question": "Can I get a free website?",
+   "hook": "The catch with a free website",
+   "answer": [
+    "Their ads and their name in your link",
+    "Limits on what you can change",
+    "Fine for testing, weak for trust"
+   ],
+   "keyword": "SITE",
+   "status": "todo",
+   "tone": "disbelief"
+  },
+  {
+   "format": "tip",
+   "slug": "number-one-google",
+   "question": "Can you get me number one on Google?",
+   "hook": "“We'll get you #1 on Google.” Run.",
+   "answer": [
+    "Nobody can honestly guarantee it",
+    "What helps: titles, sitemap, Search Console, Business Profile"
+   ],
+   "keyword": "GOOGLE",
+   "status": "todo",
+   "tone": "teasing"
+  },
+  {
+   "format": "tip",
+   "slug": "scam-check",
+   "question": "How do I know a web designer is legit?",
+   "hook": "Ask this before you pay a web designer",
+   "answer": [
+    "Can I see live sites?",
+    "Whose name is the domain in?",
+    "What costs extra?",
+    "How many changes?"
+   ],
+   "keyword": "SITE",
+   "status": "todo",
+   "tone": "disbelief"
+  },
+  {
+   "format": "tip",
    "slug": "outside-cape-town",
    "question": "Do you only work in Cape Town?",
    "hook": "You never have to meet your web designer.",
@@ -1374,21 +1461,6 @@
    "keyword": "BOOK",
    "status": "todo",
    "tone": "hype"
-  },
-  {
-   "format": "tip",
-   "slug": "scam-check",
-   "question": "How do I know a web designer is legit?",
-   "hook": "Ask this before you pay a web designer",
-   "answer": [
-    "Can I see live sites?",
-    "Whose name is the domain in?",
-    "What costs extra?",
-    "How many changes?"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "disbelief"
   },
   {
    "format": "tip",
@@ -1473,33 +1545,6 @@
   },
   {
    "format": "tip",
-   "slug": "missed-calls",
-   "question": "What happens to the calls I miss?",
-   "hook": "You were on a roof. They called someone else.",
-   "answer": [
-    "A site works while you do",
-    "WhatsApp button, prices and a quote form catch the lead"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "hype"
-  },
-  {
-   "format": "tip",
-   "slug": "free-website",
-   "question": "Can I get a free website?",
-   "hook": "The catch with a free website",
-   "answer": [
-    "Their ads and their name in your link",
-    "Limits on what you can change",
-    "Fine for testing, weak for trust"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "disbelief"
-  },
-  {
-   "format": "tip",
    "slug": "email-address",
    "question": "Do I need a business email?",
    "hook": "yourbusiness@gmail.com is costing you trust",
@@ -1523,19 +1568,6 @@
    "keyword": "SITE",
    "status": "todo",
    "tone": "detective"
-  },
-  {
-   "format": "tip",
-   "slug": "number-one-google",
-   "question": "Can you get me number one on Google?",
-   "hook": "“We'll get you #1 on Google.” Run.",
-   "answer": [
-    "Nobody can honestly guarantee it",
-    "What helps: titles, sitemap, Search Console, Business Profile"
-   ],
-   "keyword": "GOOGLE",
-   "status": "todo",
-   "tone": "teasing"
   }
  ]
 }

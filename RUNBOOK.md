@@ -10,6 +10,16 @@ Old website steps: `RUNBOOK-websites.md` (paused, don't follow).
 - `COMPOSIO_MANAGE_CONNECTIONS` action `list` for `instagram` and `facebook`: which are ACTIVE? The Instagram account must be prosper.builds.
 - **Never post twice to one network on one day.** Instagram: `INSTAGRAM_GET_IG_USER_MEDIA` (`ig_user_id: "me"`, `since` = today 00:00 SAST as Unix seconds), plus Metricool `getScheduledPosts` (7037975) for anything non-draft today. Facebook: check the Page's videos from today if connected. If today's post is already out everywhere, tell Prosper and stop.
 
+## 1b. Learn before you make (every run, added 2026-12-26)
+Prosper, 2026-12-26: "keep improving every post… improve the hooks… find inspiration on what is trending." Each Reel must be built from what the last ones taught us.
+1. `INSTAGRAM_GET_IG_USER_MEDIA` (`ig_user_id: "me"`, `limit: 15`, fields `id,caption,timestamp,like_count,comments_count,insights.metric(reach,views,ig_reels_avg_watch_time,reels_skip_rate,saved,shares)`). If the result is saved to the Composio sandbox, read it with `COMPOSIO_REMOTE_BASH_TOOL`. Also `FACEBOOK_GET_PAGE_VIDEOS` for views. Update the rows in `content/scoreboard.md` for the last 7 posts and add any missing post, including ones Prosper made himself.
+2. Read `content/learnings.md`. Three days after a post, fill in the result of its experiment, then add, change or strike a rule if the last 7 posts support it.
+3. Pick the topic from the queue (step 2), but you may take a later `todo` item if learnings.md says that kind of hook is working better. Say why in the commit message.
+4. Choose **one** experiment for this post (one change only, e.g. a money-loss hook, a shorter 12 s cut, a side-by-side first frame, a share prompt in the last scene) and add a row to the experiment log.
+5. Write 5 hooks, score them with the checklist in learnings.md, save them to `hooks.txt` in the post folder, and use the best one even if it differs from the queue's `hook`. Only a hook scoring 4 or 5.
+6. **Mondays:** do a web search for this week's Instagram Reel trends and formats, add the ones that work without a face or copyrighted audio to the Trends section, and refresh the benchmarks.
+Be honest about the numbers: never report growth that isn't there, and never call one post's result a trend.
+
 ## 2. Pick the topic
 First `"status": "todo"` in `content/queue.json` → `queue`. One item per run. Ignore the `paused` list. Never repeat a `posted` item.
 Post folder: `posts/<YYYY-MM-DD>-tip-<slug>`.
@@ -74,7 +84,7 @@ If Facebook isn't connected, post to Instagram and tell Prosper in one line that
 Save the media ids and permalinks on the queue item and push.
 
 ## 7. Report
-Send Prosper reel-cover.jpg and reel.mp4, and one short message: the topic, the tone, where it was posted, and the full group-post.txt text ready to paste.
-**Mondays:** add followers vs last week and, for the past week's Reels, reach, average watch time and skip rate (`INSTAGRAM_GET_IG_MEDIA_INSIGHTS`: reach, ig_reels_avg_watch_time in ms, reels_skip_rate), against the old website Reels: about 12 people reached, 3.7 s watched, 80% skipped. Name the best topic and move similar questions up the queue. Ask how many WhatsApp leads came in.
+Send Prosper reel-cover.jpg and reel.mp4, and one short message: the topic, the tone, where it was posted, today's experiment, one line on how yesterday's Reel is doing against the benchmark (reach, skip rate), and the full group-post.txt text ready to paste.
+**Mondays:** add followers vs last week and, for the past week's Reels, reach, average watch time and skip rate (`INSTAGRAM_GET_IG_MEDIA_INSIGHTS`: reach, ig_reels_avg_watch_time in ms, reels_skip_rate), against the old website Reels: about 12 people reached, 3.7 s watched, 80% skipped. Name the best topic and hook, move similar questions up the queue, and say in one line which rule in learnings.md changed this week. Ask how many WhatsApp leads came in.
 If fewer than 7 `todo` items are left, add 14 more questions owners ask (pricing, time, Google, ownership, WhatsApp, trust, DIY, social media), without repeating `done`.
 If something blocks you, don't publish a half-finished Reel: tell Prosper what failed and how to fix it.

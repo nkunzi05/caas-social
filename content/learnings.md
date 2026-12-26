@@ -1,0 +1,43 @@
+# What works: read this before writing every Reel
+Started 2026-12-26 after Prosper asked: "keep improving every post… improve the hooks… find inspiration on what is trending."
+Each run: read this, check the scoreboard, run ONE experiment, write down what happened. Add or strike rules only when the numbers support it, and say how strong the evidence is. With 26 followers and reach of about 10, one post proves little: judge on the last 7 posts, never on one.
+
+## The goal, in numbers
+Leads first (WhatsApp messages). On Instagram the signals that lead there are, in order:
+1. **Skip rate**: most Reels lose 77–100% of viewers in the first 3 s. Nothing else matters until this drops. Target: median under 60%.
+2. **Shares and saves (sends)**: Instagram uses sends to decide whether to show a Reel to non-followers (Mosseri via Buffer, Oct 2026). Every tip Reel so far has 0. Target: one share or save per post.
+3. **Reach**: median 6. Target: median 30 within two weeks, then 100.
+4. **Watch time**: median 4.6 s of about 19 s.
+
+## Rules from our own numbers (evidence in brackets)
+- **Money-out hooks beat advice hooks.** "Paying for your website every month? Ask why." reached 32, five times our median. Hooks about money the viewer is losing or wasting go first. (1 strong post. Test more.)
+- **Generic advice statements flop.** "You don't need 20 pages.", "Hiding your prices costs you calls." and "Google your business name right now." all had 100% skip. They sound like a lecture to someone scrolling. (Several posts. Fairly strong.)
+- **Curiosity about how things look works for this audience.** Prosper's own "Why do luxury brands have such expensive-looking…" reached 95 with shares and a save. Visual "why does A look better than B" questions get shared. (1 post. Strong signal.)
+- **A face and a person beat everything.** Prosper's "Meet the designer" photo reached 230. The automated Reels have no face because of the 15 Dec rule. Prosper needs to decide whether to change that; don't change it without him.
+- **Lists in the hook ("5 things…") lost people fastest** (1.6 s watch). Promise one thing, not five.
+- **Facebook Page videos get 0–7 views.** Don't plan around Facebook until the Page has followers; Instagram numbers decide.
+
+## Hook checklist (write 5 hooks, score them, use the best)
+Score each hook out of 5, one point per yes:
+1. Does the viewer see themselves in it in under 1 second (their trade, their town, their habit)?
+2. Does it name a loss: money, jobs, calls, customers going to someone else?
+3. Does it open a question the viewer has to stay to have answered?
+4. Is the first frame a picture that's strange or wrong at a glance (not just text on colour)?
+5. Would an owner send it to a friend ("this is you")?
+Only use a hook that scores 4 or 5. Write all 5 hooks and their scores to `hooks.txt` in the post folder.
+Patterns to try: identity callout ("Plumbers in Cape Town:"), cost reveal ("This mistake cost Thandi R4 000 in bookings"), red flag ("If your web guy says this, run"), side by side ("Same salon. Which one looks expensive?"), confession ("I lost a client because of my own website").
+Never invent a number about a real business or a real client. An invented example owner may have an invented situation, but no statistic.
+
+## Trends to borrow (refresh every Monday with a web search)
+Checked 2026-12-26 (Chatfuel Dec 22, Later Dec 25):
+- "Things we're leaving in 2026": title, 3–5 quick items one per cut, ending on a joke. Good for 27–31 Dec: "Website habits to leave in 2026".
+- "Appointment timestamps": one job from start to finish with time stamps. Version for us: "A website build, day 1 to day 7" (Starter is 7 working days).
+- Yearly recap / "the sun is the same": old vs new. Version for us: an invented shop's old site vs new site.
+- Unpolished beats polished on phones (Social Media Examiner, Sept 2026). Our motion style is polished; test one rougher, simpler Reel.
+- Trial Reels (shown only to non-followers) are the best way to test hooks, but most accounts need about 1,000 followers. Not available yet.
+- Never use trending copyrighted songs (RUNBOOK rule). Borrow the format, not the audio.
+
+## Experiment log (one change per post)
+| date | post | the one change | result after 3 days | keep? |
+|---|---|---|---|---|
+| 12-26 | how-many-pages | (baseline, before this loop) | | |
