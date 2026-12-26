@@ -1174,6 +1174,22 @@
    "facebook_permalink": "https://www.facebook.com/reel/1148442111523903/",
    "published_at": "2026-12-25T10:00 SAST",
    "route": "composio"
+  },
+  {
+   "format": "tip",
+   "slug": "how-many-pages",
+   "question": "How many pages do I need?",
+   "hook": "You don't need 20 pages.",
+   "answer": [
+    "Home, services, prices, about, contact is enough for most",
+    "Add pages per service or area later"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "teasing",
+   "post": "posts/2026-12-26-tip-how-many-pages",
+   "type": "reel",
+   "hook_colour": "lilac"
   }
  ],
  "formats": {
@@ -1297,19 +1313,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "how-many-pages",
-   "question": "How many pages do I need?",
-   "hook": "You don't need 20 pages.",
-   "answer": [
-    "Home, services, prices, about, contact is enough for most",
-    "Add pages per service or area later"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "teasing"
-  },
   {
    "format": "tip",
    "slug": "outside-cape-town",

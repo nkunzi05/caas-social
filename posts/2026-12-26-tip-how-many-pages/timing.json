@@ -1,0 +1,45 @@
+{
+ "seconds": 19.44,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 4.2,
+   "text": "Twenty pages? Relax. You don't need twenty pages.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.762
+  },
+  {
+   "page_start": 4.2,
+   "page_end": 7.9,
+   "text": "What you do, what it costs, and how to reach you.",
+   "video_start": 4.2,
+   "voice_at": 4.32,
+   "voice_len": 3.318
+  },
+  {
+   "page_start": 7.9,
+   "page_end": 12.5,
+   "text": "Home, services, prices, about, contact. Done!",
+   "video_start": 7.938,
+   "voice_at": 8.058,
+   "voice_len": 4.153
+  },
+  {
+   "page_start": 12.5,
+   "page_end": 15.5,
+   "text": "Busy? Add more pages later.",
+   "video_start": 12.538,
+   "voice_at": 12.658,
+   "voice_len": 2.377
+  },
+  {
+   "page_start": 15.5,
+   "page_end": 19.4,
+   "text": "Need a website? WhatsApp me, or comment site.",
+   "video_start": 15.538,
+   "voice_at": 15.658,
+   "voice_len": 3.474
+  }
+ ]
+}
