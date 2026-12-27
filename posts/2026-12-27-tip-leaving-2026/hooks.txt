@@ -1,0 +1,6 @@
+Hooks for leaving-2026 (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "Website habits we're leaving in 2026" (queue hook): 3/5 (self 1, loss 0, question 1, frame 0, share 1). List-style hook: lists lost people fastest.
+2. "2026 called. It wants its website back.": 3/5 (self 0, loss 0, question 1, frame 1, share 1)
+3. "Still hiding your prices? Leave it in 2026.": 3/5 (self 1, loss 0, question 0, frame 1, share 1)
+4. "Three habits costing you customers": 3/5 (self 1, loss 1, question 1, frame 0, share 0). Another list.
+5. "These lost you customers in 2026." + a box marked LEAVING IN 2026 with the habits dropping in: 5/5 (self 1: the habits are on the labels; loss 1; question 1: which ones?; frame 1; share 1) <- USED

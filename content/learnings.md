@@ -41,3 +41,4 @@ Checked 2026-12-26 (Chatfuel Dec 22, Later Dec 25):
 | date | post | the one change | result after 3 days | keep? |
 |---|---|---|---|---|
 | 12-26 | how-many-pages | (baseline, before this loop) | | |
+| 12-27 | leaving-2026 | loss hook ("These lost you customers in 2026.") on the trending "leaving in 2026" format, with the habits shown as labels in the first frame instead of a list promise | | |

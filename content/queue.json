@@ -1197,6 +1197,26 @@
    "fb_post_id": "1104044669462559_122164950225346335",
    "fb_permalink": "https://www.facebook.com/reel/4662372533994931/",
    "voice": "Prosper (my voice)"
+  },
+  {
+   "format": "tip",
+   "slug": "leaving-2026",
+   "question": "Which website habits should I drop for the new year?",
+   "hook": "These lost you customers in 2026.",
+   "answer": [
+    "No prices on the site: leave it in 2026",
+    "Contact form nobody answers: swap for a WhatsApp button",
+    "Stock photos of strangers: use your own phone photos",
+    "Ending on a joke, then: need a website for 2027? WhatsApp me"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "calm-expert",
+   "note": "Trend format 'Things we're leaving in 2026' (Chatfuel, Dec 2026). Post 27-31 Dec only; after that move it to paused.",
+   "post": "posts/2026-12-27-tip-leaving-2026",
+   "type": "reel",
+   "hook_colour": "ink",
+   "tone_note": "Queue said teasing, but 26 Dec was teasing; Prosper asked to vary the tone every Reel, so calm-expert (last used 20 Dec)."
   }
  ],
  "formats": {
@@ -1320,22 +1340,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "leaving-2026",
-   "question": "Which website habits should I drop for the new year?",
-   "hook": "Website habits we're leaving in 2026",
-   "answer": [
-    "No prices on the site: leave it in 2026",
-    "Contact form nobody answers: swap for a WhatsApp button",
-    "Stock photos of strangers: use your own phone photos",
-    "Ending on a joke, then: need a website for 2027? WhatsApp me"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "teasing",
-   "note": "Trend format 'Things we're leaving in 2026' (Chatfuel, Dec 2026). Post 27-31 Dec only; after that move it to paused."
-  },
   {
    "format": "tip",
    "slug": "missed-calls",

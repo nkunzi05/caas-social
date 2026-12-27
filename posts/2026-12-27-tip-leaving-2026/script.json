@@ -1,7 +1,27 @@
 [
- {"page_start": 0, "page_end": 3.6, "text": "These habits lost you customers in twenty twenty-six. Leave them there."},
- {"page_start": 3.6, "page_end": 7.2, "text": "No prices? Lots of people won't ask. They scroll on."},
- {"page_start": 7.2, "page_end": 10.6, "text": "A contact form nobody checks? Swap it for WhatsApp."},
- {"page_start": 10.6, "page_end": 14.2, "text": "Stock photos of strangers? Who's that guy? Use your own."},
- {"page_start": 14.2, "page_end": 17.6, "text": "Need a website for twenty twenty-seven? WhatsApp me."}
+ {
+  "page_start": 0,
+  "page_end": 4.0,
+  "text": "These habits lost you customers in twenty twenty-six. Leave them there."
+ },
+ {
+  "page_start": 4.0,
+  "page_end": 8.5,
+  "text": "No prices? Lots of people won't ask. They scroll on."
+ },
+ {
+  "page_start": 8.5,
+  "page_end": 11.9,
+  "text": "A contact form nobody checks? Swap it for WhatsApp."
+ },
+ {
+  "page_start": 11.9,
+  "page_end": 16.5,
+  "text": "Stock photos of strangers? Who's that guy? Use your own."
+ },
+ {
+  "page_start": 16.5,
+  "page_end": 19.9,
+  "text": "Need a website for twenty twenty-seven? WhatsApp me."
+ }
 ]

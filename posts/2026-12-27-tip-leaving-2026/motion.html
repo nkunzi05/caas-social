@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: website habits we're leaving in 2026</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;isolation:isolate;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.ink{background:var(--ink);color:#fff} .lime{background:var(--acc);color:var(--acc-ink)} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .red{background:var(--bad);color:var(--ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.93;text-wrap:balance}
+h1{top:320px;font-size:156px} h2{top:330px;font-size:122px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .6s var(--ease-out) both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+@keyframes drop{from{transform:translateY(440px) rotate(4deg)}to{transform:none}}
+.yr{color:var(--acc)}
+/* stamp that lands on each habit */
+.stamp{position:absolute;z-index:6;font-size:52px;font-weight:800;letter-spacing:-.02em;padding:16px 34px;border:7px solid currentColor;border-radius:22px;rotate:-9deg;
+  animation:stamp .32s var(--ease-out) var(--d) both}
+@keyframes stamp{from{opacity:0;transform:scale(2.2)}to{opacity:1;transform:none}}
+
+/* S1: a moving box marked 2026, habits falling in */
+.box{position:absolute;left:150px;right:150px;top:1180px;height:400px}
+.box .back{position:absolute;left:0;right:0;top:0;height:400px;background:#B9895A;border-radius:18px}
+.box .front{position:absolute;left:0;right:0;top:120px;height:280px;background:#C99A68;border-radius:0 0 18px 18px;z-index:3;display:grid;place-items:center}
+.box .front span{font-size:54px;font-weight:800;letter-spacing:-.03em;color:#3A2410;border:5px solid #3A2410;padding:10px 26px;border-radius:14px}
+.box .flap{position:absolute;top:-6px;width:50%;height:120px;background:#A87A4C;z-index:4;transform-origin:var(--o) 100%}
+.box .fl{left:0;--o:0%;border-radius:18px 0 0 0;animation:flapL .4s var(--ease-in-out) 3.0s both}
+.box .fr{right:0;--o:100%;border-radius:0 18px 0 0;animation:flapR .4s var(--ease-in-out) 3.1s both}
+@keyframes flapL{from{transform:rotate(-120deg)}to{transform:rotate(0)}}
+@keyframes flapR{from{transform:rotate(120deg)}to{transform:rotate(0)}}
+.tape{position:absolute;left:50%;top:-10px;width:150px;margin-left:-75px;height:136px;background:rgba(240,225,170,.9);z-index:5;transform:scaleY(0);transform-origin:top;animation:tape .25s var(--ease-out) 3.45s both}
+@keyframes tape{to{transform:none}}
+.item{position:absolute;z-index:2;left:var(--x);top:var(--y);background:#fff;color:#16181d;font-size:44px;font-weight:800;letter-spacing:-.03em;padding:22px 32px;border-radius:24px;
+  box-shadow:0 20px 40px rgba(0,0,0,.35);rotate:var(--r);animation:fall .7s var(--ease-out) var(--d) both}
+.item small{display:block;font-size:30px;font-weight:600;color:#555c68;letter-spacing:0}
+@keyframes fall{from{transform:translateY(-150px);opacity:0}30%{opacity:1}to{transform:none;opacity:1}}
+
+/* S2: price page, then the visitor scrolls on */
+.ph{position:absolute;left:170px;right:170px;top:720px;height:620px;border-radius:56px;background:#0B1200;padding:18px;box-sizing:border-box}
+.scr{position:relative;width:100%;height:100%;border-radius:42px;background:#fff;color:#16181d;overflow:hidden}
+.pg2{position:absolute;inset:0;padding:44px 40px;animation:swipe .45s var(--ease-in) 7.4s both}
+@keyframes swipe{to{transform:translateX(-110%) rotate(-6deg);opacity:.4}}
+.pg2 .nm{font-size:34px;font-weight:800;color:#2B6E4F} .pg2 h3{margin:16px 0 0;font-size:62px;line-height:1;letter-spacing:-.04em}
+.pr{margin-top:34px;border-top:2px solid #E4E6EB}
+.pr div{display:flex;justify-content:space-between;align-items:center;padding:24px 0;border-bottom:2px solid #E4E6EB;font-size:38px;font-weight:700}
+.pr em{font-style:normal;font-size:32px;color:#B3261E;font-weight:800;background:#FFE7E3;padding:6px 16px;border-radius:12px}
+.next{position:absolute;inset:0;padding:44px 40px;background:#F4F6FA;animation:from-r .45s var(--ease-out) 7.5s both}
+.next small{font-size:30px;color:#555c68;font-weight:700} .next b{display:block;margin-top:14px;font-size:58px;letter-spacing:-.04em;line-height:1}
+.next .pr div{font-size:38px} .next .pr span:last-child{color:#17703C}
+.think{position:absolute;right:110px;top:1400px;z-index:6;background:var(--ink);color:#fff;font-size:44px;font-weight:800;letter-spacing:-.02em;padding:24px 34px;border-radius:36px 36px 8px 36px}
+
+/* S3: contact form vs WhatsApp */
+.form{position:absolute;left:80px;right:80px;top:640px;background:#fff;color:#16181d;border-radius:40px;padding:44px;box-shadow:0 30px 60px rgba(7,11,20,.12)}
+.form label{display:block;font-size:30px;font-weight:700;color:#555c68;margin-bottom:10px}
+.form .f{height:84px;border-radius:18px;background:#F0F1F4;margin-bottom:24px;display:flex;align-items:center;padding:0 26px;font-size:34px;font-weight:600}
+.form .sent{display:flex;justify-content:space-between;align-items:center;font-size:34px;font-weight:800;color:#555c68}
+.form .sent em{font-style:normal;color:#B3261E}
+.waBtn{position:absolute;left:80px;right:80px;top:1360px;height:150px;border-radius:999px;background:var(--wa);color:#04210F;display:flex;align-items:center;justify-content:center;gap:24px;
+  font-size:56px;font-weight:800;letter-spacing:-.03em;box-shadow:0 30px 70px rgba(10,80,40,.35)}
+.waBtn i{width:70px;height:70px;border-radius:50%;background:#04210F;color:var(--wa);display:grid;place-items:center;font-style:normal;font-size:40px}
+
+/* S4: stock photo vs your own */
+.photo{position:absolute;left:80px;width:440px;top:720px;height:560px;border-radius:34px;overflow:hidden;box-shadow:0 30px 60px rgba(7,11,20,.25)}
+.stock{background:linear-gradient(160deg,#E9EEF5,#C9D3E0)}
+.stock .head{position:absolute;left:160px;top:110px;width:120px;height:120px;border-radius:50%;background:#E6B99A}
+.stock .suit{position:absolute;left:90px;top:250px;width:260px;height:320px;border-radius:120px 120px 0 0;background:#2E3B55}
+.stock .tie{position:absolute;left:208px;top:262px;width:24px;height:120px;background:#C8102E;clip-path:polygon(50% 0,100% 20%,70% 100%,30% 100%,0 20%)}
+.stock .grin{position:absolute;left:192px;top:180px;width:56px;height:20px;border-radius:0 0 30px 30px;background:#fff}
+.wm{position:absolute;inset:0;display:grid;place-items:center;font-size:64px;font-weight:800;color:rgba(255,255,255,.65);rotate:-30deg;letter-spacing:.08em}
+.cap{position:absolute;left:0;right:0;bottom:0;background:rgba(7,11,20,.8);color:#fff;font-size:30px;font-weight:700;padding:16px 24px}
+.own{left:560px;width:440px;background:linear-gradient(180deg,#9FC3E8 0 52%,#6E6A62 52%)}
+.van{position:absolute;left:46px;top:220px;width:330px;height:170px;background:#fff;border-radius:22px 70px 18px 18px}
+.van b{position:absolute;left:26px;top:40px;font-size:34px;color:#2B6E4F;letter-spacing:-.02em}
+.van i{position:absolute;bottom:-30px;width:64px;height:64px;border-radius:50%;background:#1D1F24;border:10px solid #888}
+.guy{position:absolute;left:300px;top:150px;width:80px;height:80px;border-radius:50%;background:#8D5A3B}
+.guy::after{content:"";position:absolute;left:-30px;top:84px;width:140px;height:200px;border-radius:60px 60px 0 0;background:#E07A2E}
+.who{position:absolute;left:110px;top:1300px;background:var(--ink);color:#fff;font-size:44px;font-weight:800;letter-spacing:-.02em;padding:22px 32px;border-radius:36px 36px 36px 8px}
+.yours{position:absolute;right:80px;top:1420px;background:#fff;color:var(--ink);font-size:40px;font-weight:800;letter-spacing:-.02em;padding:22px 32px;border-radius:36px 36px 8px 36px}
+
+/* S5 */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:54px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1440px;font-size:34px;font-weight:800}
+</style></head>
+<body data-seconds="19.9"><main class="reel">
+  <section class="p first ink">
+    <div class="tag" style="color:var(--acc)"><b>CAAS Studios</b> · Leaving in 2026</div>
+    <h1><span class="zoom">These lost you customers in <span class="yr">2026.</span></span></h1>
+    <div class="box">
+      <div class="back"></div>
+      <div class="item" style="--x:-40px;--y:-150px;--r:-6deg;--d:-.25s">No prices<small>“Call for a quote”</small></div>
+      <div class="item" style="--x:300px;--y:-60px;--r:5deg;--d:.45s">Contact form<small>nobody checks</small></div>
+      <div class="item" style="--x:90px;--y:30px;--r:-3deg;--d:.9s">Stock photos<small>of strangers</small></div>
+      <div class="flap fl"></div><div class="flap fr"></div><div class="tape"></div>
+      <div class="front"><span>LEAVING IN 2026</span></div>
+    </div>
+  </section>
+
+  <section class="p lime" style="--s:4.0s">
+    <div class="tag"><i></i>Habit 1</div>
+    <h2><span class="slam" style="--d:4.2s">No prices? Leave it in 2026.</span></h2>
+    <div class="ph rise" style="--d:4.15s"><div class="scr">
+      <div class="next"><small>Next result</small><b>Lungi’s Tiling</b>
+        <div class="pr"><div><span>Bathroom floor</span><span>from R4 500</span></div><div><span>Kitchen splash</span><span>from R1 800</span></div><div><span>Call-out</span><span>R350</span></div></div></div>
+      <div class="pg2"><div class="nm">Thabo’s Tiling</div><h3>Our prices</h3>
+        <div class="pr"><div><span>Bathroom floor</span><em>Call us</em></div><div><span>Kitchen splash</span><em>Call us</em></div><div><span>Call-out</span><em>Ask</em></div></div></div>
+    </div></div>
+    <div class="think pop" style="--d:6.0s">Hmm. I won’t ask.</div>
+  </section>
+
+  <section class="p pap" style="--s:8.5s">
+    <div class="tag" style="color:#B3261E"><i></i>Habit 2</div>
+    <h2><span class="slam" style="--d:8.7s">Contact form nobody checks?</span></h2>
+    <div class="form rise" style="--d:8.6s">
+      <label>Name</label><div class="f">Ayanda</div>
+      <label>Message</label><div class="f">Can you fix my gate this week?</div>
+      <div class="sent"><span>Sent 3 weeks ago</span><em>No reply</em></div>
+    </div>
+    <div class="stamp" style="left:520px;top:1080px;color:#B3261E;--d:9.9s">LEAVE IT</div>
+    <div class="waBtn pop" style="--d:10.55s"><i>✓</i>WhatsApp us</div>
+  </section>
+
+  <section class="p lil" style="--s:11.9s">
+    <div class="tag"><i></i>Habit 3</div>
+    <h2><span class="slam" style="--d:12.1s">Stock photos of strangers?</span></h2>
+    <div class="photo stock from-l" style="--d:12.1s"><div class="suit"></div><div class="tie"></div><div class="head"></div><div class="grin"></div><div class="wm">STOCK</div><div class="cap">“Our team”</div></div>
+    <div class="who pop" style="--d:13.8s">Who’s that guy? 🤨</div>
+    <div class="photo own from-r" style="--d:15.3s"><div class="guy"></div><div class="van"><b>Sizwe Gates</b><i style="left:40px"></i><i style="right:40px"></i></div><div class="cap">Your van. Your team.</div></div>
+    <div class="yours pop" style="--d:15.5s">Your own phone photos ✓</div>
+  </section>
+
+  <section class="p red" style="--s:16.5s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:136px"><span class="slam" style="--d:16.65s">Need a website for 2027?</span></h2>
+    <div class="num rise" style="--d:17.0s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:17.3s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:17.45s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>

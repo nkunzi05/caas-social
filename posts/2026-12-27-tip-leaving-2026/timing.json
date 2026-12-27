@@ -1,0 +1,45 @@
+{
+ "seconds": 19.92,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 4.0,
+   "text": "These habits lost you customers in twenty twenty-six. Leave them there.",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.605
+  },
+  {
+   "page_start": 4.0,
+   "page_end": 8.5,
+   "text": "No prices? Lots of people won't ask. They scroll on.",
+   "video_start": 4.025,
+   "voice_at": 4.145,
+   "voice_len": 4.075
+  },
+  {
+   "page_start": 8.5,
+   "page_end": 11.9,
+   "text": "A contact form nobody checks? Swap it for WhatsApp.",
+   "video_start": 8.525,
+   "voice_at": 8.645,
+   "voice_len": 2.978
+  },
+  {
+   "page_start": 11.9,
+   "page_end": 16.5,
+   "text": "Stock photos of strangers? Who's that guy? Use your own.",
+   "video_start": 11.925,
+   "voice_at": 12.045,
+   "voice_len": 4.153
+  },
+  {
+   "page_start": 16.5,
+   "page_end": 19.9,
+   "text": "Need a website for twenty twenty-seven? WhatsApp me.",
+   "video_start": 16.525,
+   "voice_at": 16.645,
+   "voice_len": 2.795
+  }
+ ]
+}
