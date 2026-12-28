@@ -1,0 +1,6 @@
+Hooks for missed-calls (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "3 missed calls. 1 lost job.": 3/5 (self 1, loss 1, question 0, frame 1, share 0)
+2. "Plumbers: who answers while you're on a job?": 3/5 (self 1, loss 0, question 1, frame 0, share 1)
+3. "Missed call. Customer gone.": 3/5 (self 1, loss 1, question 0, frame 1, share 0)
+4. "What happens to the calls you miss?" (queue question): 2/5 (self 1, loss 0, question 1, frame 0, share 0). Advice-question shape that flopped before.
+5. "You were on a roof. They called someone else." + a ringing phone on a roof stacking up missed calls: 5/5 (self 1: every tradesperson has been there; loss 1; question 1: so what do I do?; frame 1; share 1) <- USED
