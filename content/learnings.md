@@ -29,6 +29,13 @@ Patterns to try: identity callout ("Plumbers in Cape Town:"), cost reveal ("This
 Never invent a number about a real business or a real client. An invented example owner may have an invented situation, but no statistic.
 
 ## Trends to borrow (refresh every Monday with a web search)
+Checked 2026-12-28 (Later, updated Dec 25; Mean CEO, updated Dec 23). Nothing dated this week yet; new-year formats will take over from 1 Jan:
+- Scrapbook year-in-review (pages flip up, one item per page). Use with our own music, never the named song. Version for us: "A website's year, page by page" for an invented shop.
+- Very niche gift guide → "niche" works: speak to one trade at a time ("Roofers:", "Salons:"). Supports the identity-callout pattern.
+- "If you don't fail…" messy-middle montage: behind-the-scenes of a build. Needs Prosper's own screen clips; ask him before using.
+- "The sun is the same" (old vs new) is still listed; borrow the format only.
+- Mean CEO lists 15–30 s Reels among winning formats (no source given). Our 15–20 s range fits; not evidence on its own.
+
 Checked 2026-12-26 (Chatfuel Dec 22, Later Dec 25):
 - "Things we're leaving in 2026": title, 3–5 quick items one per cut, ending on a joke. Good for 27–31 Dec: "Website habits to leave in 2026".
 - "Appointment timestamps": one job from start to finish with time stamps. Version for us: "A website build, day 1 to day 7" (Starter is 7 working days).
@@ -42,3 +49,4 @@ Checked 2026-12-26 (Chatfuel Dec 22, Later Dec 25):
 |---|---|---|---|---|
 | 12-26 | how-many-pages | (baseline, before this loop) | | |
 | 12-27 | leaving-2026 | loss hook ("These lost you customers in 2026.") on the trending "leaving in 2026" format, with the habits shown as labels in the first frame instead of a list promise | | |
+| 12-28 | missed-calls | a "that's me" moment hook for tradespeople (a phone ringing on a roof, missed calls piling up) instead of a statement; also 4 scenes / 18.2 s instead of 5 / 19.9 s | | |

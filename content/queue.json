@@ -1222,6 +1222,22 @@
    "facebook_video_id": "1463261955969251",
    "posted_at": "2026-12-27T10:00:59+02:00",
    "voice": "Prosper (my voice) via ElevenLabs"
+  },
+  {
+   "format": "tip",
+   "slug": "missed-calls",
+   "question": "What happens to the calls I miss?",
+   "hook": "You were on a roof. They called someone else.",
+   "answer": [
+    "A site works while you do",
+    "WhatsApp button, prices and a quote form catch the lead"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "hype",
+   "post": "posts/2026-12-28-tip-missed-calls",
+   "type": "reel",
+   "hook_colour": "lime"
   }
  ],
  "formats": {
@@ -1345,19 +1361,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "missed-calls",
-   "question": "What happens to the calls I miss?",
-   "hook": "You were on a roof. They called someone else.",
-   "answer": [
-    "A site works while you do",
-    "WhatsApp button, prices and a quote form catch the lead"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "hype"
-  },
   {
    "format": "tip",
    "slug": "looks-expensive",
