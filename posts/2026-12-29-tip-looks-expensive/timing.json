@@ -1,0 +1,45 @@
+{
+ "seconds": 19.88,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.4,
+   "text": "Same salon. So which one would you book?",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.03
+  },
+  {
+   "page_start": 3.4,
+   "page_end": 7.7,
+   "text": "Look closer. B has one font, space, real photos, two colours.",
+   "video_start": 3.45,
+   "voice_at": 3.57,
+   "voice_len": 5.224
+  },
+  {
+   "page_start": 7.7,
+   "page_end": 11.0,
+   "text": "And A? Five fonts, clip-art and a flashing banner.",
+   "video_start": 9.095,
+   "voice_at": 9.215,
+   "voice_len": 3.709
+  },
+  {
+   "page_start": 11.0,
+   "page_end": 14.5,
+   "text": "The secret isn't more money. It's fewer things.",
+   "video_start": 13.224,
+   "voice_at": 13.344,
+   "voice_len": 3.135
+  },
+  {
+   "page_start": 14.5,
+   "page_end": 17.6,
+   "text": "Want yours to look like B? WhatsApp me.",
+   "video_start": 16.779,
+   "voice_at": 16.899,
+   "voice_len": 2.351
+  }
+ ]
+}

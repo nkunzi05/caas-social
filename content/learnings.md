@@ -49,4 +49,5 @@ Checked 2026-12-26 (Chatfuel Dec 22, Later Dec 25):
 |---|---|---|---|---|
 | 12-26 | how-many-pages | (baseline, before this loop) | | |
 | 12-27 | leaving-2026 | loss hook ("These lost you customers in 2026.") on the trending "leaving in 2026" format, with the habits shown as labels in the first frame instead of a list promise | | |
-| 12-28 | missed-calls | a "that's me" moment hook for tradespeople (a phone ringing on a roof, missed calls piling up) instead of a statement; also 4 scenes / 18.2 s instead of 5 / 19.9 s | | |
+| 12-28 | missed-calls | a "that's me" moment hook for tradespeople (a phone ringing on a roof, missed calls piling up) instead of a statement; also 4 scenes / 18.2 s instead of 5 / 19.9 s | after 1 day: reach 6, skip 80%, watch 5.7 s (best watch time since 12-21, skip no better). Final read 12-31 | |
+| 12-29 | looks-expensive | side-by-side first frame: two homepages of the same invented salon (A loud, B calm) under a "which one would you book?" choice hook, instead of one visual | | |

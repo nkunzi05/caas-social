@@ -1244,6 +1244,26 @@
    "facebook_permalink": "https://www.facebook.com/reel/2404821376940771/",
    "posted_at": "2026-12-28T10:01+02:00",
    "voice": "Prosper (my voice)"
+  },
+  {
+   "format": "tip",
+   "slug": "looks-expensive",
+   "question": "Why do some small businesses look expensive online?",
+   "hook": "Same salon. Which one would you book?",
+   "answer": [
+    "Side by side: same invented salon, two homepages",
+    "Expensive look: one font, lots of space, real photos, two colours",
+    "Cheap look: five fonts, crowded, clip-art, flashing banner",
+    "You don't need a big budget, just fewer things"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "detective",
+   "note": "Prosper's own 'luxury brands look expensive' Reel reached 95 with shares; test the same curiosity for small businesses.",
+   "post": "posts/2026-12-29-tip-looks-expensive",
+   "type": "reel",
+   "hook_colour": "red",
+   "voice": "Prosper (my voice)"
   }
  ],
  "formats": {
@@ -1367,22 +1387,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "looks-expensive",
-   "question": "Why do some small businesses look expensive online?",
-   "hook": "Same salon. Why does one look expensive?",
-   "answer": [
-    "Side by side: same invented salon, two homepages",
-    "Expensive look: one font, lots of space, real photos, two colours",
-    "Cheap look: five fonts, crowded, clip-art, flashing banner",
-    "You don't need a big budget, just fewer things"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "detective",
-   "note": "Prosper's own 'luxury brands look expensive' Reel reached 95 with shares; test the same curiosity for small businesses."
-  },
   {
    "format": "tip",
    "slug": "free-website",
