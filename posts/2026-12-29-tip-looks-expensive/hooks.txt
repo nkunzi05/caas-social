@@ -1,0 +1,7 @@
+Hooks for looks-expensive (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "Why do some small businesses look expensive online?" (queue question): 2/5 (self 0, loss 0, question 1, frame 0, share 1). Advice-question shape that flopped before.
+2. "Same salon. Why does one look expensive?" (queue hook) + two homepages side by side: 4/5 (self 1, loss 0, question 1, frame 1, share 1)
+3. "Your website might be making you look cheap.": 3/5 (self 1, loss 1, question 0, frame 0, share 1)
+4. "Same salon. Same prices. One looks cheap.": 4/5 (self 1, loss 0, question 1, frame 1, share 1)
+5. "Same salon. Which one would you book?" + a loud homepage (A) next to a calm one (B): 5/5 (self 1: owners picture their own site; loss 1: the viewer picks one, so the other loses the booking; question 1: why that one?; frame 1: two versions of one salon, one shouting; share 1: "which one are we?") <- USED
+Note: Prosper's own "Same necklace... why does A look fake?" used an A/B shape and reached 10 (90% skip), while "Why do luxury brands look expensive" reached 95. This hook asks the viewer to choose (a booking), not to spot a fake.
