@@ -1269,6 +1269,25 @@
    "facebook_video_id": "1831856827893957",
    "facebook_permalink": "https://www.facebook.com/reel/1831856827893957/",
    "posted_at": "2026-12-29T10:01+02:00"
+  },
+  {
+   "format": "tip",
+   "slug": "free-website",
+   "question": "Can I get a free website?",
+   "hook": "Your free website is advertising someone else.",
+   "answer": [
+    "Their ads and their name in your link",
+    "Limits on what you can change",
+    "Fine for testing, weak for trust"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "disbelief",
+   "post": "posts/2026-12-30-tip-free-website",
+   "type": "reel",
+   "hook_colour": "paper",
+   "voice": "Prosper (my voice)",
+   "experiment": "share prompt in the last scene (\"Know someone on a free site? Send this.\")"
   }
  ],
  "formats": {
@@ -1392,20 +1411,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "free-website",
-   "question": "Can I get a free website?",
-   "hook": "The catch with a free website",
-   "answer": [
-    "Their ads and their name in your link",
-    "Limits on what you can change",
-    "Fine for testing, weak for trust"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "disbelief"
-  },
   {
    "format": "tip",
    "slug": "number-one-google",

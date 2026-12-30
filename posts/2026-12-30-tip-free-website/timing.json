@@ -1,0 +1,45 @@
+{
+ "seconds": 20.01,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.2,
+   "text": "Wait. Your free website is advertising someone else?",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.709
+  },
+  {
+   "page_start": 3.2,
+   "page_end": 6.6,
+   "text": "Look at your link. Their name. Not yours.",
+   "video_start": 4.009,
+   "voice_at": 4.129,
+   "voice_len": 3.03
+  },
+  {
+   "page_start": 6.6,
+   "page_end": 9.8,
+   "text": "Want to remove their ads? Locked.",
+   "video_start": 7.409,
+   "voice_at": 7.529,
+   "voice_len": 2.847
+  },
+  {
+   "page_start": 9.8,
+   "page_end": 13.0,
+   "text": "Fine for testing. But customers ask: is this even real?",
+   "video_start": 10.609,
+   "voice_at": 10.729,
+   "voice_len": 4.153
+  },
+  {
+   "page_start": 13.0,
+   "page_end": 16.6,
+   "text": "Want your own name on it? WhatsApp me. Know someone on a free site? Send them this.",
+   "video_start": 15.063,
+   "voice_at": 15.183,
+   "voice_len": 4.65
+  }
+ ]
+}
