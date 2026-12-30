@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: the catch with a free website</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;isolation:isolate;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.92;text-wrap:balance}
+h1{top:290px;font-size:150px} h2{top:330px;font-size:120px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .7s var(--ease-out) -.1s both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+.hi{display:inline-block;white-space:nowrap;background:var(--bad);color:var(--ink);padding:0 .12em .08em;margin-left:-.04em;border-radius:.14em}
+
+/* ---- the phone with a "free" site (invented plumber, invented builder ZAPSITE) ---- */
+.phone{position:absolute;left:230px;top:1035px;width:620px;height:640px;border-radius:60px 60px 0 0;background:var(--ink);padding:16px 16px 0;box-sizing:border-box;
+  box-shadow:0 40px 80px rgba(7,11,20,.35);animation:phonein .8s var(--ease-out) -.3s both}
+@keyframes phonein{from{transform:translateY(300px) rotate(4deg)}to{transform:rotate(-2deg)}}
+.scr{position:relative;height:100%;border-radius:46px 46px 0 0;overflow:hidden;background:#fff;color:#14213D}
+.url{height:86px;display:flex;align-items:center;gap:10px;padding:0 24px;background:#ECEAE3;font-size:33px;font-weight:600;color:#3A3F4B;white-space:nowrap}
+.url u{text-decoration:none;color:#C2271A;background:rgba(255,107,91,.22);border-radius:8px;padding:0 4px}
+.adtop{height:84px;display:flex;align-items:center;justify-content:center;gap:12px;background:#7B2CFF;color:#fff;font-size:32px;font-weight:800;letter-spacing:-.01em;
+  animation:pulse .6s steps(1) -.3s 40}
+@keyframes pulse{50%{background:#FF2D87}}
+.site{padding:26px 30px}
+.site .nm{font:400 64px/1 'Anton',sans-serif;letter-spacing:.01em;color:#123C7A}
+.site .ph{height:170px;margin:20px -30px 0;background:url(../../stock/plumber/pipe-wall.jpg) center/cover}
+.site .cta{margin-top:22px;height:78px;border-radius:14px;background:#123C7A;color:#fff;display:grid;place-items:center;font-size:36px;font-weight:700}
+.adpop{position:absolute;left:18px;right:18px;bottom:84px;padding:20px 24px;border-radius:20px;background:#111;color:#fff;font-size:31px;font-weight:700;
+  display:flex;align-items:center;gap:14px;box-shadow:0 14px 30px rgba(0,0,0,.4);animation:adup .55s var(--ease-spring) var(--d) both}
+.adpop em{font-style:normal;background:#FFD43B;color:#111;font-size:30px;padding:2px 10px;border-radius:8px}
+@keyframes adup{from{transform:translateY(200px)}to{transform:none}}
+
+/* S2: link bars */
+.lab{position:absolute;left:80px;font-size:40px;font-weight:700;color:var(--muted)}
+.bar{position:absolute;left:80px;right:80px;height:130px;border-radius:30px;background:#fff;color:#1D2333;display:flex;align-items:center;gap:20px;padding:0 34px;
+  box-sizing:border-box;font-size:54px;font-weight:700;letter-spacing:-.03em;white-space:nowrap}
+.bar .lk{font-size:40px}
+.bar u{position:relative;text-decoration:none;color:#C2271A}
+.bar u::after{content:"";position:absolute;inset:-14px -16px;border:7px solid var(--bad);border-radius:26px;animation:hl .35s var(--ease-out) var(--d) both}
+.bar.ok{background:var(--acc);color:var(--acc-ink)}
+@keyframes hl{from{opacity:0;transform:scale(1.25)}to{opacity:1;transform:none}}
+.who{position:absolute;padding:16px 30px;border-radius:999px;background:var(--bad);color:var(--ink);font-size:40px;font-weight:800;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+
+/* S3: locked settings */
+.panel{position:absolute;left:80px;right:80px;top:720px;border-radius:40px;background:#fff;color:var(--ink);padding:24px 40px 40px;box-shadow:0 34px 70px rgba(20,20,60,.25)}
+.panel h3{margin:10px 0 8px;font-size:34px;color:#6B7180;font-weight:700}
+.row{display:flex;align-items:center;justify-content:space-between;padding:30px 0;border-bottom:3px solid #ECEEF3;font-size:48px;font-weight:700;letter-spacing:-.02em}
+.row .lock{width:78px;height:78px;border-radius:50%;background:var(--ink);display:grid;place-items:center;font-size:38px}
+.up{margin-top:34px;height:110px;border-radius:999px;background:#7B2CFF;color:#fff;display:grid;place-items:center;font-size:44px;font-weight:800}
+.shake{animation:shake .5s var(--ease-out) var(--d) both}
+@keyframes shake{0%{transform:none}20%{transform:translateX(-14px)}40%{transform:translateX(12px)}60%{transform:translateX(-8px)}80%{transform:translateX(5px)}100%{transform:none}}
+
+/* S4: chat (no app logo) */
+.chat{position:absolute;left:80px;right:80px;top:700px;height:820px;border-radius:44px;background:#ECE5DA;overflow:hidden;box-shadow:0 34px 70px rgba(60,0,0,.3)}
+.chat .hd{height:120px;background:#1F2C34;color:#fff;display:flex;align-items:center;gap:22px;padding:0 34px;font-size:40px;font-weight:700}
+.chat .hd i{width:74px;height:74px;border-radius:50%;background:#A9B8FF;color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:38px;font-weight:800}
+.chat .hd small{display:block;font-size:30px;font-weight:500;color:#AEB4C0}
+.bub{position:absolute;left:40px;max-width:700px;padding:24px 30px;border-radius:8px 32px 32px 32px;background:#fff;color:#111;font-size:46px;line-height:1.15;font-weight:600;
+  box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.bub small{display:block;text-align:right;font-size:30px;color:#8A8F99;margin-top:6px;font-weight:500}
+.dots{position:absolute;left:40px;padding:26px 34px;border-radius:8px 32px 32px 32px;background:#fff;display:flex;gap:14px}
+.dots span{width:20px;height:20px;border-radius:50%;background:#9AA0A6;animation:bob .9s ease-in-out infinite}
+.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.stamp{position:absolute;z-index:5;padding:18px 34px;border:8px solid var(--ink);border-radius:20px;color:var(--ink);background:var(--bad);font-size:48px;font-weight:800;white-space:nowrap;
+  letter-spacing:-.03em;transform:rotate(-6deg);animation:stamp .4s var(--ease-spring) var(--d) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-6deg) scale(1.6)}to{opacity:1;transform:rotate(-6deg)}}
+
+/* CTA */
+.num{position:absolute;left:80px;right:80px;top:820px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1200px;font-size:52px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.share{position:absolute;left:80px;top:1410px;display:flex;align-items:center;gap:18px;padding:22px 34px 22px 22px;border-radius:999px;background:#fff;color:var(--ink);
+  font-size:40px;font-weight:800;letter-spacing:-.02em;box-shadow:0 14px 30px rgba(11,18,0,.2)}
+.share i{width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--acc);display:grid;place-items:center;font-style:normal;font-size:36px}
+</style></head>
+<body data-seconds="16.6"><main class="reel">
+
+  <!-- S1 hook: a plumber's free site selling somebody else -->
+  <section class="p first pap">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Your free website is advertising <span class="hi">someone</span> <span class="hi">else.</span></span></h1>
+    <div class="phone"><div class="scr">
+      <div class="url">🔒 siphoplumbing.<u>zapsite</u>.page</div>
+      <div class="adtop">⚡ Made free with ZAPSITE</div>
+      <div class="site">
+        <div class="nm">SIPHO'S PLUMBING</div>
+        <div class="ph"></div>
+        <div class="cta">Call Sipho</div>
+      </div>
+      <div class="adpop" style="--d:.5s"><em>AD</em> Get a free site like this →</div>
+    </div></div>
+  </section>
+
+  <!-- S2 their name in your link -->
+  <section class="p ink" style="--s:3.2s">
+    <div class="tag" style="color:var(--acc)"><i></i>Catch 1</div>
+    <h2><span class="slam" style="--d:3.4s">Their name. In your link.</span></h2>
+    <div class="lab rise" style="top:730px;--d:3.6s">Free site</div>
+    <div class="bar card-in" style="top:800px;--d:3.7s"><span class="lk">🔒</span>siphoplumbing.<u style="--d:4.4s">zapsite</u>.page</div>
+    <div class="who pop" style="left:440px;top:975px;--d:4.7s">Who is that?</div>
+    <div class="lab rise" style="top:1160px;--d:5.3s">Your own site</div>
+    <div class="bar ok card-in" style="top:1230px;--d:5.4s"><span class="lk">🔒</span>siphoplumbing.co.za</div>
+  </section>
+
+  <!-- S3 locked -->
+  <section class="p lil" style="--s:6.6s">
+    <div class="tag"><i></i>Catch 2</div>
+    <h2><span class="slam" style="--d:6.8s">Want to change it? Locked.</span></h2>
+    <div class="panel card-in" style="--d:6.9s">
+      <h3>Site settings · Free plan</h3>
+      <div class="row rise" style="--d:7.2s">Remove their ads<span class="lock shake" style="--d:7.5s">🔒</span></div>
+      <div class="row rise" style="--d:7.6s">Your own name<span class="lock shake" style="--d:7.9s">🔒</span></div>
+      <div class="row rise" style="--d:8.0s">Booking form<span class="lock shake" style="--d:8.3s">🔒</span></div>
+      <div class="up pop" style="--d:8.7s">Upgrade to unlock</div>
+    </div>
+  </section>
+
+  <!-- S4 trust -->
+  <section class="p red" style="--s:9.8s">
+    <div class="tag"><i></i>Catch 3</div>
+    <h2><span class="slam" style="--d:10.0s">Fine for testing.</span><span class="slam" style="--d:10.5s">Weak for trust.</span></h2>
+    <div class="chat card-in" style="--d:10.2s">
+      <div class="hd"><i>T</i><span>Thabo<small>new customer</small></span></div>
+      <div class="bub rise" style="top:170px;--d:10.8s">Hi, I saw your website 🤔<small>10:02</small></div>
+      <div class="bub rise" style="top:350px;--d:11.4s">Is this a real company?<small>10:02</small></div>
+      <div class="dots rise" style="top:530px;--d:11.9s"><span></span><span></span><span></span></div>
+    </div>
+    <div class="stamp" style="left:430px;top:1410px;--d:12.2s">Calls someone else</div>
+  </section>
+
+  <!-- S5 CTA + share prompt (today's experiment) -->
+  <section class="p lime" style="--s:13.0s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2><span class="slam" style="--d:13.15s">Want your own name on it?</span></h2>
+    <div class="num rise" style="--d:13.4s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:13.65s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="share pop" style="--d:14.3s"><i>↗</i>Know someone on a free site? Send this.</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
