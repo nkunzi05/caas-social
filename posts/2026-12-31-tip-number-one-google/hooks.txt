@@ -1,0 +1,7 @@
+Hooks for number-one-google (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "“We'll get you #1 on Google.” Run." (queue hook): 4/5 (self 1: owners get these messages; loss 0; question 1: why run?; frame 1 if shown as the message; share 1)
+2. "Can anyone get you #1 on Google?": 2/5 (self 0, loss 0, question 1, frame 0, share 1). Plain question, advice shape.
+3. "The #1 on Google promise is a lie.": 2/5 (self 0, loss 0, question 1, frame 0, share 1). Lecture shape that has flopped.
+4. "Paying someone for #1 on Google? Read this.": 4/5 (self 1, loss 1, question 1, frame 0, share 1)
+5. "Got this message? Don't pay." + an invented seller's WhatsApp promising guaranteed #1 on Google in 7 days, then a red-flag stamp: 5/5 (self 1: most owners have had this message; loss 1: money you'd waste; question 1: why not?; frame 1: a chat they recognise, not text on colour; share 1: "you got this too?") <- USED
+Note: money-out hooks are the only ones that have beaten the median (monthly fees). "Don't pay" keeps the money angle in a red-flag shape.

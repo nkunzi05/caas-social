@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: can you get me number one on Google?</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;isolation:isolate;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.92;text-wrap:balance}
+h1{top:310px;font-size:172px} h2{top:330px;font-size:120px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .7s var(--ease-out) -.1s both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+.no{display:inline-block;background:var(--ink);color:var(--lilac);padding:0 .14em .08em;margin-left:-.06em;border-radius:.14em;rotate:-2deg}
+
+/* S1: the sales message (invented sender) */
+.chat{position:absolute;left:80px;right:80px;top:905px;height:670px;border-radius:44px;background:#ECE5DA;overflow:hidden;box-shadow:0 40px 80px rgba(20,20,70,.3);
+  animation:chatin .8s var(--ease-out) -.35s both}
+@keyframes chatin{from{transform:translateY(340px) rotate(4deg)}to{transform:rotate(-1.5deg)}}
+.chat .hd{height:120px;background:#1F2C34;color:#fff;display:flex;align-items:center;gap:22px;padding:0 34px;font-size:40px;font-weight:700}
+.chat .hd i{width:74px;height:74px;border-radius:50%;background:#FFD43B;color:var(--ink);display:grid;place-items:center;font-style:normal;font-size:38px}
+.chat .hd small{display:block;font-size:30px;font-weight:500;color:#AEB4C0}
+.bub{position:absolute;left:36px;right:110px;padding:24px 30px;border-radius:8px 32px 32px 32px;background:#fff;color:#111;font-size:46px;line-height:1.16;font-weight:600;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.bub b{font-weight:800}
+.bub small{display:block;text-align:right;font-size:30px;color:#8A8F99;margin-top:6px;font-weight:500}
+.b1{top:160px;animation:rise .5s var(--ease-out) -.2s both}
+.b2{top:420px;animation:rise .5s var(--ease-out) var(--d) both}
+.flag{position:absolute;z-index:5;padding:16px 30px;border:7px solid var(--ink);border-radius:20px;background:var(--bad);color:var(--ink);font-size:50px;font-weight:800;
+  white-space:nowrap;letter-spacing:-.03em;transform:rotate(-7deg);animation:stamp .4s var(--ease-spring) var(--d) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-7deg) scale(1.7)}to{opacity:1;transform:rotate(-7deg)}}
+
+/* S2: search, results shuffle */
+.q{position:absolute;left:80px;right:80px;top:620px;height:120px;border-radius:999px;background:#fff;color:#16181d;display:flex;align-items:center;gap:26px;padding:0 44px;font-size:46px;font-weight:600}
+.q svg{width:48px;height:48px;fill:none;stroke:#555c68;stroke-width:2.6;stroke-linecap:round}
+.res{position:absolute;left:80px;right:80px;height:140px;border-radius:30px;background:var(--ink-3);display:flex;align-items:center;gap:30px;padding:0 40px;box-sizing:border-box;
+  font-size:44px;font-weight:700;letter-spacing:-.02em;
+  animation:from-r .5s var(--ease-out) var(--d) both, shuf .7s var(--ease-in-out) var(--sh) both}
+.res .n{width:70px;height:70px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:36px;color:var(--soft)}
+.res.you{background:var(--lilac);color:var(--ink)} .res.you .n{background:var(--ink);color:var(--lilac)}
+@keyframes shuf{from{translate:0 0}to{translate:0 var(--dy,0)}}
+.dec{position:absolute;left:80px;right:80px;top:1440px;font-size:54px;font-weight:800;letter-spacing:-.03em;color:var(--acc)}
+.dec small{display:block;font-size:36px;color:var(--soft);font-weight:600;letter-spacing:0;margin-top:10px}
+
+/* S3: checklist */
+.list{position:absolute;left:80px;right:80px;top:640px;border-radius:44px;background:#fff;padding:20px 44px;box-shadow:0 34px 70px rgba(20,20,40,.14)}
+.it{display:flex;align-items:center;gap:30px;padding:30px 0;border-bottom:3px solid #ECEEF3}
+.it:last-child{border-bottom:0}
+.it .bx{flex:none;width:82px;height:82px;border-radius:24px;background:var(--ink);display:grid;place-items:center}
+.it .check{width:56px;height:56px}
+.it b{display:block;font-size:52px;letter-spacing:-.03em;line-height:1.05}
+.it small{display:block;font-size:34px;color:#5B6170;font-weight:600;margin-top:6px}
+
+/* S4: a clear search result, what every CAAS site gets */
+.snip{position:absolute;left:80px;right:80px;top:640px;border-radius:40px;background:#fff;color:#1D2333;padding:40px 44px;box-shadow:0 34px 70px rgba(60,0,0,.25)}
+.snip .u{font-size:32px;color:#3A3F4B;font-weight:600}
+.snip .t{margin-top:10px;font-size:52px;line-height:1.08;color:#1A3FA8;font-weight:700;letter-spacing:-.02em}
+.snip .ds{margin-top:14px;font-size:36px;line-height:1.3;color:#4A505C;font-weight:500}
+.pills{position:absolute;left:80px;right:80px;top:1130px;display:flex;flex-wrap:wrap;gap:22px}
+.pill{display:flex;align-items:center;gap:14px;height:96px;padding:0 34px 0 22px;border-radius:999px;background:var(--ink);color:#fff;font-size:42px;font-weight:800;letter-spacing:-.02em}
+.pill i{width:58px;height:58px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-style:normal;font-size:34px}
+.stamp{position:absolute;z-index:5;padding:18px 34px;border:8px solid var(--ink);border-radius:20px;color:var(--ink);background:var(--paper);font-size:48px;font-weight:800;white-space:nowrap;
+  letter-spacing:-.03em;transform:rotate(-5deg);animation:stamp2 .4s var(--ease-spring) var(--d) both}
+@keyframes stamp2{from{opacity:0;transform:rotate(-5deg) scale(1.6)}to{opacity:1;transform:rotate(-5deg)}}
+
+/* CTA */
+.num{position:absolute;left:80px;right:80px;top:860px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1250px;font-size:52px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1460px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="16.4"><main class="reel">
+  <!-- S1 hook: the "guaranteed #1" message -->
+  <section class="p first lil">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">Got this message?</span><span class="slam" style="--d:.55s"><span class="no">Don’t pay.</span></span></h1>
+    <div class="chat">
+      <div class="hd"><i>🚀</i><span>RankBoost SEO<small>not in your contacts</small></span></div>
+      <div class="bub b1">Hi boss 👋 We <b>GUARANTEE</b> your business <b>#1 on Google</b> in 7 days!! 🔥<small>09:14</small></div>
+      <div class="bub b2" style="--d:1.3s">Pay today, results tomorrow 💯<small>09:14</small></div>
+    </div>
+    <div class="flag" style="left:540px;top:1500px;--d:1.9s">🚩 Red flag</div>
+  </section>
+
+  <!-- S2 nobody can promise #1 -->
+  <section class="p ink" style="--s:3.0s">
+    <div class="tag" style="color:var(--bad)"><i></i>The truth</div>
+    <h2><span class="slam" style="--d:3.2s">Nobody can promise #1.</span></h2>
+    <div class="q"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span data-type="plumber near me" data-at="3.5" data-cps="20"></span></div>
+    <div class="res" style="top:800px;--d:4.0s;--sh:5.0s;--dy:310px"><span class="n">1</span>Ace Drains</div>
+    <div class="res" style="top:955px;--d:4.1s;--sh:5.0s;--dy:-155px"><span class="n">2</span>Kloof Plumbing</div>
+    <div class="res you" style="top:1110px;--d:4.2s;--sh:5.0s;--dy:155px"><span class="n">3</span>You</div>
+    <div class="res" style="top:1265px;--d:4.3s;--sh:5.0s;--dy:-310px"><span class="n">4</span>Bay Geysers</div>
+    <div class="dec rise" style="--d:5.5s">Google decides the order.<small>Not the guy in your inbox.</small></div>
+  </section>
+
+  <!-- S3 what actually helps -->
+  <section class="p pap" style="--s:6.2s">
+    <div class="tag" style="color:#B3261E"><i></i>What actually helps</div>
+    <h2><span class="slam" style="--d:6.4s">Do the basics properly.</span></h2>
+    <div class="list card-in" style="--d:6.6s">
+      <div class="it"><span class="bx"><svg class="check" style="--d:7.0s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Clear page titles</b><small>say what you do and where</small></span></div>
+      <div class="it"><span class="bx"><svg class="check" style="--d:7.6s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>A sitemap</b><small>a list of your pages for Google</small></span></div>
+      <div class="it"><span class="bx"><svg class="check" style="--d:8.2s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Search Console</b><small>see how Google reads your site</small></span></div>
+      <div class="it"><span class="bx"><svg class="check" style="--d:8.8s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span><b>Business Profile</b><small>your pin on Google Maps</small></span></div>
+    </div>
+  </section>
+
+  <!-- S4 every CAAS site gets these -->
+  <section class="p red" style="--s:9.8s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2><span class="slam" style="--d:10.0s">Every site I build gets these.</span></h2>
+    <div class="snip card-in" style="--d:10.2s">
+      <div class="u">mandlaplumbing.co.za</div>
+      <div class="t">Mandla Plumbing | Blocked drains &amp; geysers, Cape Town</div>
+      <div class="ds">Same-day call-outs in the southern suburbs. WhatsApp us for a quote.</div>
+    </div>
+    <div class="pills stack" style="--d:10.6s">
+      <div class="pill"><i>✓</i>Titles</div>
+      <div class="pill"><i>✓</i>Descriptions</div>
+      <div class="pill"><i>✓</i>Sitemap</div>
+      <div class="pill"><i>✓</i>Search Console</div>
+    </div>
+    <div class="stamp" style="left:300px;top:1440px;--d:11.6s">No fake #1 promises</div>
+  </section>
+
+  <!-- S5 CTA -->
+  <section class="p lime" style="--s:12.8s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:136px"><span class="slam" style="--d:12.95s">Want Google to find you?</span></h2>
+    <div class="num rise" style="--d:13.2s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:13.45s">Or comment GOOGLE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:13.6s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>
