@@ -1,44 +1,44 @@
 {
- "seconds": 23.89,
+ "seconds": 20.54,
  "scenes": [
   {
    "page_start": 0,
    "page_end": 3.0,
-   "text": "Ooh, number one on Google, guaranteed? Don't pay.",
+   "text": "Number one on Google, guaranteed? Don't pay.",
    "video_start": 0.0,
    "voice_at": 0.12,
-   "voice_len": 4.362
+   "voice_len": 3.422
   },
   {
    "page_start": 3.0,
    "page_end": 6.2,
-   "text": "Nobody can promise that. Google decides, not the guy in your inbox.",
-   "video_start": 4.782,
-   "voice_at": 4.902,
-   "voice_len": 4.362
+   "text": "Nobody can promise that. Only Google decides.",
+   "video_start": 3.842,
+   "voice_at": 3.962,
+   "voice_len": 3.788
   },
   {
    "page_start": 6.2,
    "page_end": 9.8,
-   "text": "What helps? Page titles, a sitemap, Search Console, and your Business Profile.",
-   "video_start": 9.565,
-   "voice_at": 9.685,
-   "voice_len": 5.277
+   "text": "What helps? Titles, a sitemap, Search Console, your Business Profile.",
+   "video_start": 8.05,
+   "voice_at": 8.17,
+   "voice_len": 4.937
   },
   {
    "page_start": 9.8,
    "page_end": 12.8,
-   "text": "Every site I build gets titles, a sitemap and Search Console.",
-   "video_start": 15.262,
-   "voice_at": 15.382,
-   "voice_len": 4.075
+   "text": "Every site I build gets those first three.",
+   "video_start": 13.407,
+   "voice_at": 13.527,
+   "voice_len": 2.482
   },
   {
    "page_start": 12.8,
    "page_end": 16.4,
    "text": "Want Google to find you? WhatsApp me, or comment Google.",
-   "video_start": 19.757,
-   "voice_at": 19.877,
+   "video_start": 16.407,
+   "voice_at": 16.527,
    "voice_len": 3.709
   }
  ]
