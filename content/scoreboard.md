@@ -14,13 +14,14 @@ Account on 2026-12-26: 26 followers, follows 91. On 2026-12-28: 26 followers, fo
 | 12-21 | tip-not-on-google | Google your business name right now. | storyteller | 5 | 6 | 5.9 | 100 | 0 | 0 | 5 | 12-28 |
 | 12-22 | tip-show-prices | Hiding your prices costs you calls. | straight-talker | 9 | 12 | 3.8 | 100 | 0 | 0 | 1 | 12-29 |
 | 12-23 | tip-wix-or-designer | Build it yourself or pay someone? | hype | 6 | 7 | 3.0 | 83 | 0 | 0 | 0 | 12-30 |
-| 12-24 | tip-what-to-prepare | 5 things to send your web designer | disbelief | 12 | 14 | 1.6 | 92 | 0 | 0 | 6 | 12-30 |
-| 12-25 | tip-photos | Stop using stock photos of strangers. | detective | 12 | 16 | 3.0 | 79 | 0 | 0 | 5 | 12-30 |
-| 12-26 | tip-how-many-pages | You don't need 20 pages. | teasing | 5 | 6 | 3.7 | 83 | 0 | 0 | 1 | 12-30 |
-| 12-27 | tip-leaving-2026 | These lost you customers in 2026. | calm-expert | 9 | 13 | 4.3 | 82 | 0 | 0 | 9 | 12-30 |
-| 12-28 | tip-missed-calls | You were on a roof. They called someone else. | hype | 6 | 10 | 4.9 | 83 | 0 | 0 | 1 | 12-30 |
-| 12-29 | tip-looks-expensive | Same salon. Which one would you book? | detective | 2 | 4 | 10.6 | 50 | 0 | 0 | 0 | 12-30 |
-| 12-30 | tip-free-website | Your free website is advertising someone else. | disbelief | | | | | | | | |
+| 12-24 | tip-what-to-prepare | 5 things to send your web designer | disbelief | 12 | 14 | 1.6 | 92 | 0 | 0 | 6 | 12-31 |
+| 12-25 | tip-photos | Stop using stock photos of strangers. | detective | 13 | 18 | 3.3 | 80 | 0 | 0 | 5 | 12-31 |
+| 12-26 | tip-how-many-pages | You don't need 20 pages. | teasing | 5 | 6 | 3.7 | 83 | 0 | 0 | 1 | 12-31 |
+| 12-27 | tip-leaving-2026 | These lost you customers in 2026. | calm-expert | 9 | 13 | 4.3 | 82 | 0 | 0 | 9 | 12-31 |
+| 12-28 | tip-missed-calls | You were on a roof. They called someone else. | hype | 7 | 11 | 4.3 | 86 | 0 | 0 | 1 | 12-31 |
+| 12-29 | tip-looks-expensive | Same salon. Which one would you book? | detective | 3 | 5 | 7.6 | 67 | 0 | 0 | 0 | 12-31 |
+| 12-30 | tip-free-website | Your free website is advertising someone else. | disbelief | 3 | 4 | 18.7 | 67 | 0 | 0 | 6 | 12-31 |
+| 12-31 | tip-number-one-google | Got this message? Don't pay. | teasing | | | | | | | | |
 
 ## Benchmarks (beat these)
 - Tip Reels 15–25 Dec (11 posts): median reach 6, median skip 77%, median watch 4.6 s, 0 saves, 0 shares.

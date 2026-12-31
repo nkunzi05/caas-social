@@ -1,5 +1,5 @@
 {
- "seconds": 20.54,
+ "seconds": 19.75,
  "scenes": [
   {
    "page_start": 0,
@@ -15,30 +15,30 @@
    "text": "Nobody can promise that. Only Google decides.",
    "video_start": 3.842,
    "voice_at": 3.962,
-   "voice_len": 3.788
+   "voice_len": 3.004
   },
   {
    "page_start": 6.2,
-   "page_end": 9.8,
+   "page_end": 10.9,
    "text": "What helps? Titles, a sitemap, Search Console, your Business Profile.",
-   "video_start": 8.05,
-   "voice_at": 8.17,
+   "video_start": 7.266,
+   "voice_at": 7.386,
    "voice_len": 4.937
   },
   {
-   "page_start": 9.8,
-   "page_end": 12.8,
+   "page_start": 10.9,
+   "page_end": 13.9,
    "text": "Every site I build gets those first three.",
-   "video_start": 13.407,
-   "voice_at": 13.527,
+   "video_start": 12.623,
+   "voice_at": 12.743,
    "voice_len": 2.482
   },
   {
-   "page_start": 12.8,
-   "page_end": 16.4,
+   "page_start": 13.9,
+   "page_end": 17.5,
    "text": "Want Google to find you? WhatsApp me, or comment Google.",
-   "video_start": 16.407,
-   "voice_at": 16.527,
+   "video_start": 15.623,
+   "voice_at": 15.743,
    "voice_len": 3.709
   }
  ]

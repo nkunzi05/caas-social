@@ -1292,6 +1292,22 @@
    "instagram_permalink": "https://www.instagram.com/reel/DhkLHcJNflw/",
    "facebook_video_id": "1584624780380938",
    "published": "2026-12-30T10:00 SAST"
+  },
+  {
+   "format": "tip",
+   "slug": "number-one-google",
+   "question": "Can you get me number one on Google?",
+   "hook": "Got this message? Don't pay.",
+   "answer": [
+    "Nobody can honestly guarantee it",
+    "What helps: titles, sitemap, Search Console, Business Profile"
+   ],
+   "keyword": "GOOGLE",
+   "status": "posted",
+   "tone": "teasing",
+   "post": "posts/2026-12-31-tip-number-one-google",
+   "type": "reel",
+   "hook_colour": "lilac"
   }
  ],
  "formats": {
@@ -1415,19 +1431,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "number-one-google",
-   "question": "Can you get me number one on Google?",
-   "hook": "“We'll get you #1 on Google.” Run.",
-   "answer": [
-    "Nobody can honestly guarantee it",
-    "What helps: titles, sitemap, Search Console, Business Profile"
-   ],
-   "keyword": "GOOGLE",
-   "status": "todo",
-   "tone": "teasing"
-  },
   {
    "format": "tip",
    "slug": "scam-check",
