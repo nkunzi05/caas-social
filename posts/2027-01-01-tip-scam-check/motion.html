@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>CAAS Studios tip reel: how do I know a web designer is legit?</title>
+<link rel="stylesheet" href="../../brand/fonts.css"><link rel="stylesheet" href="../../brand/motion.css">
+<style>
+html,body{margin:0}
+.p{position:absolute;inset:0;overflow:hidden;isolation:isolate;animation:up .42s var(--ease-in-out) var(--s) both}
+.p.first{animation:none}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+.red{background:var(--bad);color:var(--ink)} .ink{background:var(--ink);color:#fff} .pap{background:var(--paper);color:var(--ink)}
+.lil{background:var(--lilac);color:var(--ink)} .lime{background:var(--acc);color:var(--acc-ink)}
+.tag{position:absolute;left:80px;top:250px;font-size:34px;font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:16px}
+.tag b{font-weight:800} .tag i{width:18px;height:18px;border-radius:50%;background:currentColor}
+.tag .n{font-style:normal;width:auto;height:auto;background:none;padding:6px 18px;border-radius:999px;border:4px solid currentColor;font-size:30px;font-weight:800}
+h1,h2{position:absolute;left:80px;right:80px;margin:0;font-weight:800;letter-spacing:-.055em;line-height:.92;text-wrap:balance}
+h1{top:310px;font-size:158px} h2{top:330px;font-size:118px}
+.slam{display:block;animation:slam .38s var(--ease-out) var(--d) both}
+@keyframes slam{from{opacity:0;transform:scale(1.35);transform-origin:0 60%}to{opacity:1;transform:none;transform-origin:0 60%}}
+.zoom{display:block;animation:zoom .7s var(--ease-out) -.1s both;transform-origin:0 50%}
+@keyframes zoom{from{transform:scale(1.12)}to{transform:none}}
+.box{display:inline-block;background:var(--ink);color:var(--bad);padding:0 .14em .08em;margin-left:-.06em;border-radius:.14em;rotate:-2deg}
+
+/* S1: banking app, deposit about to go (invented bank, no logos) */
+.bank{position:absolute;left:110px;right:110px;top:880px;height:700px;border-radius:48px;background:#fff;color:#151A26;overflow:hidden;box-shadow:0 40px 90px rgba(80,10,0,.35);
+  animation:bankin .8s var(--ease-out) -.35s both}
+@keyframes bankin{from{transform:translateY(340px) rotate(-4deg)}to{transform:rotate(1.5deg)}}
+.bank .top{height:104px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;font-size:32px;font-weight:700;color:#5B6170;border-bottom:3px solid #EEF0F4}
+.bank .lbl{padding:34px 44px 0;font-size:32px;color:#6A7080;font-weight:600}
+.bank .to{padding:8px 44px 0;display:flex;align-items:center;gap:22px;font-size:48px;font-weight:800;letter-spacing:-.02em}
+.bank .to i{width:78px;height:78px;border-radius:50%;background:#FFD43B;display:grid;place-items:center;font-style:normal;font-size:40px}
+.bank .to small{display:block;font-size:30px;color:#8A8F99;font-weight:600;letter-spacing:0}
+.bank .amt{padding:30px 44px 0;font-size:118px;font-weight:800;letter-spacing:-.05em;line-height:1}
+.bank .ref{padding:10px 44px 0;font-size:32px;color:#6A7080;font-weight:600}
+.pay{position:absolute;left:44px;right:44px;bottom:44px;height:124px;border-radius:999px;background:#151A26;color:#fff;display:grid;place-items:center;font-size:48px;font-weight:800;
+  animation:pulse 1.1s var(--ease-in-out) 0s 3 both}
+@keyframes pulse{50%{transform:scale(1.04)}}
+.thumb{position:absolute;z-index:6;left:640px;top:1610px;font-size:150px;line-height:1;animation:thumb 1.6s var(--ease-in-out) 0s both}
+@keyframes thumb{from{transform:translate(120px,140px) rotate(-10deg)}to{transform:translate(-20px,-160px) rotate(-18deg)}}
+.stampA{position:absolute;z-index:7;padding:18px 34px;border:8px solid var(--ink);border-radius:22px;background:var(--acc);color:var(--ink);font-size:62px;font-weight:800;
+  white-space:nowrap;letter-spacing:-.03em;transform:rotate(-7deg);animation:stamp .4s var(--ease-spring) var(--d) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-7deg) scale(1.7)}to{opacity:1;transform:rotate(-7deg)}}
+
+/* S2: a live site in a browser vs screenshots */
+.br{position:absolute;left:80px;right:80px;top:640px;height:640px;border-radius:40px;background:#fff;color:#151A26;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.br .bar{height:110px;background:#EEF0F4;display:flex;align-items:center;gap:24px;padding:0 34px}
+.br .dots{display:flex;gap:12px} .br .dots i{width:20px;height:20px;border-radius:50%;background:#C9CDD6}
+.br .url{flex:1;height:70px;border-radius:999px;background:#fff;display:flex;align-items:center;padding:0 30px;font-size:36px;font-weight:600;color:#3A3F4B}
+.site{position:absolute;left:0;right:0;top:110px;bottom:0;padding:44px;animation:card-in .6s var(--ease-out) var(--d) both}
+.site .hero{height:230px;border-radius:28px;background:linear-gradient(135deg,#F6C38B,#E78A5C);display:flex;align-items:flex-end;padding:30px;font-size:56px;font-weight:800;color:#fff;letter-spacing:-.03em}
+.site .row{display:flex;gap:20px;margin-top:26px}
+.site .row span{flex:1;height:120px;border-radius:22px;background:#F2EEE8}
+.site .wa{position:absolute;right:44px;bottom:40px;height:90px;padding:0 34px;border-radius:999px;background:var(--wa);color:#05290F;display:flex;align-items:center;font-size:36px;font-weight:800}
+.live{position:absolute;z-index:4;left:660px;top:590px;height:92px;padding:0 34px;border-radius:999px;background:var(--acc);color:var(--ink);display:flex;align-items:center;gap:14px;font-size:44px;font-weight:800;
+  animation:pop .5s var(--ease-spring) var(--d) both}
+.live i{width:22px;height:22px;border-radius:50%;background:#0B7A2E}
+.vs{position:absolute;left:80px;right:80px;top:1350px;display:flex;gap:24px}
+.vs div{flex:1;height:130px;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:16px;font-size:42px;font-weight:800;letter-spacing:-.02em}
+.vs .bad{background:var(--ink-3);color:var(--muted)} .vs .bad s{text-decoration-thickness:5px;text-decoration-color:var(--bad)}
+.vs .good{background:var(--acc);color:var(--ink)}
+
+/* S3: domain record, name swap */
+.dom{position:absolute;left:80px;right:80px;top:700px;border-radius:44px;background:#fff;padding:44px 48px;box-shadow:0 34px 70px rgba(20,20,40,.16)}
+.dom .d{font-size:52px;font-weight:800;letter-spacing:-.03em}
+.dom .k{margin-top:36px;font-size:32px;color:#6A7080;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.who{position:relative;margin-top:12px;height:120px}
+.who>div{position:absolute;left:0;right:0;top:0;height:120px;border-radius:26px;display:flex;align-items:center;gap:22px;padding:0 30px;font-size:50px;font-weight:800;letter-spacing:-.02em}
+.who .w1{background:#FDE3DF;color:#8C1D12;animation:gone .35s var(--ease-in) var(--g) both}
+.who .w1 s{text-decoration-thickness:6px}
+.who .w2{background:var(--acc);color:var(--ink);animation:pop .5s var(--ease-spring) var(--d) both}
+@keyframes gone{to{opacity:0;transform:translateX(-60px)}}
+.strike{position:absolute;left:24px;top:57px;height:8px;width:0;border-radius:8px;background:#C42B1C;animation:strike .4s var(--ease-out) var(--d) both}
+@keyframes strike{to{width:560px}}
+.note{position:absolute;left:80px;right:80px;top:1260px;font-size:46px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+.note small{display:block;margin-top:12px;font-size:34px;color:#5B6170;font-weight:600;letter-spacing:0}
+
+/* S4: a written quote */
+.quote{position:absolute;left:80px;right:80px;top:640px;border-radius:40px;background:#fff;color:#151A26;padding:40px 48px 30px;box-shadow:0 34px 70px rgba(20,20,70,.22)}
+.quote .qh{display:flex;justify-content:space-between;font-size:34px;font-weight:700;color:#6A7080;padding-bottom:20px;border-bottom:4px dashed #E3E6EC}
+.ql{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 0;border-bottom:3px solid #EEF0F4;font-size:44px;font-weight:700;letter-spacing:-.02em}
+.ql:last-child{border-bottom:0}
+.ql em{font-style:normal;font-size:38px;font-weight:800;padding:10px 22px;border-radius:16px;background:#EEF0F4;white-space:nowrap}
+.ql.hi em{background:var(--acc);color:var(--ink)}
+.ql .check{width:52px;height:52px;stroke:#0B7A2E;flex:none}
+.sign{position:absolute;z-index:5;padding:16px 32px;border:8px solid var(--ink);border-radius:20px;background:var(--paper);color:var(--ink);font-size:50px;font-weight:800;white-space:nowrap;
+  letter-spacing:-.03em;transform:rotate(-5deg);animation:stamp2 .4s var(--ease-spring) var(--d) both}
+@keyframes stamp2{from{opacity:0;transform:rotate(-5deg) scale(1.6)}to{opacity:1;transform:rotate(-5deg)}}
+
+/* CTA */
+.pr{position:absolute;left:80px;right:80px;top:640px;display:flex;flex-wrap:wrap;gap:18px}
+.pill{display:flex;align-items:center;gap:14px;height:84px;padding:0 30px 0 18px;border-radius:999px;background:var(--ink);color:#fff;font-size:36px;font-weight:800;letter-spacing:-.02em}
+.pill i{width:52px;height:52px;border-radius:50%;background:var(--acc);color:var(--acc-ink);display:grid;place-items:center;font-style:normal;font-size:30px}
+.num{position:absolute;left:80px;right:80px;top:880px;background:var(--ink);color:#fff;border-radius:48px;padding:52px 56px 58px}
+.num small{font-size:40px;font-weight:700;color:var(--wa)} .num b{display:block;margin-top:12px;font-size:124px;letter-spacing:-.055em;line-height:1;white-space:nowrap}
+.or{position:absolute;left:80px;right:80px;top:1270px;font-size:52px;line-height:1.15;font-weight:700;letter-spacing:-.03em}
+.sig{position:absolute;left:80px;top:1480px;font-size:34px;font-weight:700}
+</style></head>
+<body data-seconds="16.4"><main class="reel">
+  <!-- S1 hook: a deposit about to go -->
+  <section class="p first red">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h1><span class="zoom">About to pay a web designer?</span></h1>
+    <div class="bank">
+      <div class="top"><span>‹ Pay someone</span><span>Step 3 of 3</span></div>
+      <div class="lbl">Paying</div>
+      <div class="to"><i>⚡</i><span>QuickWeb Dez<small>new recipient</small></span></div>
+      <div class="amt">R3 000</div>
+      <div class="ref">Reference: website deposit</div>
+      <div class="pay">Pay now</div>
+    </div>
+    <div class="thumb">👆</div>
+    <div class="stampA" style="left:420px;top:790px;--d:1.9s">✋ Ask first</div>
+  </section>
+
+  <!-- S2 ask 1: live sites -->
+  <section class="p ink" style="--s:3.0s">
+    <div class="tag" style="color:var(--acc)"><i class="n">Ask 1</i></div>
+    <h2><span class="slam" style="--d:3.2s">Can I see live sites?</span></h2>
+    <div class="br card-in" style="--d:3.35s">
+      <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url"><span data-type="lindasbakery.co.za" data-at="3.7" data-cps="22"></span></span></div>
+      <div class="site" style="--d:4.65s">
+        <div class="hero">Linda’s Bakery</div>
+        <div class="row"><span></span><span></span><span></span></div>
+        <div class="wa">WhatsApp us</div>
+      </div>
+    </div>
+    <div class="live" style="--d:5.0s"><i></i>Live</div>
+    <div class="vs stack" style="--d:5.3s">
+      <div class="bad">📸 <s>Screenshots</s></div>
+      <div class="good">🔗 Real links</div>
+    </div>
+  </section>
+
+  <!-- S3 ask 2: whose name is the domain in -->
+  <section class="p pap" style="--s:6.2s">
+    <div class="tag" style="color:#B3261E"><i class="n">Ask 2</i></div>
+    <h2><span class="slam" style="--d:6.4s">Whose name is the domain in?</span></h2>
+    <div class="dom card-in" style="--d:6.6s">
+      <div class="d">lindasbakery.co.za</div>
+      <div class="k">Registered to</div>
+      <div class="who">
+        <div class="w1" style="--g:8.4s">QuickWeb Dez<span class="strike" style="--d:7.9s"></span></div>
+        <div class="w2" style="--d:8.45s">✓ Linda Mokoena (you)</div>
+      </div>
+    </div>
+    <div class="note rise" style="--d:8.7s">It should be your name.<small>Then the address stays yours, whoever builds the site.</small></div>
+  </section>
+
+  <!-- S4 asks 3 and 4: extras and changes in writing -->
+  <section class="p lil" style="--s:9.4s">
+    <div class="tag"><i class="n">Ask 3 + 4</i></div>
+    <h2><span class="slam" style="--d:9.6s">Get it in writing.</span></h2>
+    <div class="quote card-in" style="--d:9.8s">
+      <div class="qh"><span>Quote #014</span><span>Linda’s Bakery</span></div>
+      <div class="ql"><span>5-page website</span><svg class="check" style="--d:10.4s" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <div class="ql hi rise" style="--d:10.8s"><span>What costs extra?</span><em>Listed</em></div>
+      <div class="ql hi rise" style="--d:11.6s"><span>Rounds of changes</span><em>2</em></div>
+      <div class="ql rise" style="--d:12.0s"><span>Domain in</span><em>Your name</em></div>
+    </div>
+    <div class="sign" style="left:470px;top:1460px;--d:12.2s">No surprises ✍️</div>
+  </section>
+
+  <!-- S5 CTA -->
+  <section class="p lime" style="--s:12.8s">
+    <div class="tag"><b>CAAS Studios</b></div>
+    <h2 style="font-size:132px"><span class="slam" style="--d:12.95s">Ask me all four.</span></h2>
+    <div class="pr stack" style="--d:13.3s">
+      <div class="pill"><i>✓</i>Live sites</div>
+      <div class="pill"><i>✓</i>Domain in your name</div>
+      <div class="pill"><i>✓</i>Changes in writing</div>
+    </div>
+    <div class="num rise" style="--d:13.6s"><small>WhatsApp Prosper</small><b>079 670 9827</b></div>
+    <div class="or rise" style="--d:14.6s">Or comment SITE and we’ll send you examples and prices.</div>
+    <div class="sig rise" style="--d:14.8s">@prosper.builds</div>
+  </section>
+</main><script src="../../brand/motion.js"></script></body></html>

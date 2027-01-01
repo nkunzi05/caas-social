@@ -1,0 +1,7 @@
+Hooks for scam-check (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "Ask this before you pay a web designer" (queue hook): 3/5 (self 1, loss 0: no loss named, question 1, frame 0: text only, share 1). Advice shape.
+2. "4 questions to ask your web designer": 2/5 (self 1, loss 0, question 0, frame 0, share 1). A list promise: lists lost people fastest (1.6 s on 12-24).
+3. "Don't pay that deposit yet.": 4/5 (self 1, loss 1, question 1, frame 0, share 1). Too close to yesterday's "Don't pay." opener.
+4. "Is your web guy legit? Check in 10 seconds.": 3/5 (self 1, loss 0, question 1, frame 0, share 1). Accuses a designer they may already like.
+5. "About to pay a web designer? Ask first." over a banking screen: a R3 000 deposit to an invented "QuickWeb Dez", a thumb hovering over Pay, then an "Ask first" stamp: 5/5 (self 1: everyone about to hire someone; loss 1: the deposit on screen; question 1: ask what?; frame 1: a payment about to go, not text on colour; share 1: "send this before you pay that guy") <- USED
+Note: keeps the money-out angle (the only hook type above the median) and changes the first frame from yesterday's chat to a payment screen.
