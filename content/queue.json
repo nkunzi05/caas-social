@@ -1314,6 +1314,25 @@
    "facebook_permalink": "https://www.facebook.com/reel/1727937882282769/",
    "posted_at": "2026-12-31T10:01 SAST",
    "voice": true
+  },
+  {
+   "format": "tip",
+   "slug": "scam-check",
+   "question": "How do I know a web designer is legit?",
+   "hook": "About to pay a web designer? Ask first.",
+   "answer": [
+    "Can I see live sites?",
+    "Whose name is the domain in?",
+    "What costs extra?",
+    "How many changes?"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "disbelief",
+   "post": "posts/2027-01-01-tip-scam-check",
+   "type": "reel",
+   "hook_colour": "red",
+   "voice": true
   }
  ],
  "formats": {
@@ -1437,21 +1456,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "scam-check",
-   "question": "How do I know a web designer is legit?",
-   "hook": "Ask this before you pay a web designer",
-   "answer": [
-    "Can I see live sites?",
-    "Whose name is the domain in?",
-    "What costs extra?",
-    "How many changes?"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "disbelief"
-  },
   {
    "format": "tip",
    "slug": "outside-cape-town",

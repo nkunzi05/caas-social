@@ -1,0 +1,45 @@
+{
+ "seconds": 19.35,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.0,
+   "text": "You're sending a deposit to someone whose work you've never seen?",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 3.396
+  },
+  {
+   "page_start": 3.0,
+   "page_end": 6.2,
+   "text": "Ask first: can I see live sites you've built?",
+   "video_start": 3.816,
+   "voice_at": 3.936,
+   "voice_len": 2.952
+  },
+  {
+   "page_start": 6.2,
+   "page_end": 9.4,
+   "text": "Whose name is the domain in? It should be yours.",
+   "video_start": 7.188,
+   "voice_at": 7.308,
+   "voice_len": 2.717
+  },
+  {
+   "page_start": 9.4,
+   "page_end": 12.8,
+   "text": "What costs extra? How many changes? Get it in writing.",
+   "video_start": 10.388,
+   "voice_at": 10.508,
+   "voice_len": 4.023
+  },
+  {
+   "page_start": 12.8,
+   "page_end": 16.4,
+   "text": "Ask me all four. WhatsApp me, or comment site.",
+   "video_start": 14.831,
+   "voice_at": 14.951,
+   "voice_len": 4.101
+  }
+ ]
+}
