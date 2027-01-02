@@ -17,12 +17,13 @@ Account on 2026-12-26: 26 followers, follows 91. On 2026-12-28: 26 followers, fo
 | 12-24 | tip-what-to-prepare | 5 things to send your web designer | disbelief | 12 | 14 | 1.6 | 92 | 0 | 0 | 6 | 12-31 |
 | 12-25 | tip-photos | Stop using stock photos of strangers. | detective | 13 | 18 | 3.3 | 80 | 0 | 0 | 5 | 12-31 |
 | 12-26 | tip-how-many-pages | You don't need 20 pages. | teasing | 5 | 6 | 3.7 | 83 | 0 | 0 | 1 | 12-31 |
-| 12-27 | tip-leaving-2026 | These lost you customers in 2026. | calm-expert | 9 | 13 | 4.3 | 82 | 0 | 0 | 9 | 12-31 |
-| 12-28 | tip-missed-calls | You were on a roof. They called someone else. | hype | 7 | 11 | 4.3 | 86 | 0 | 0 | 1 | 12-31 |
-| 12-29 | tip-looks-expensive | Same salon. Which one would you book? | detective | 3 | 5 | 7.6 | 67 | 0 | 0 | 0 | 12-31 |
-| 12-30 | tip-free-website | Your free website is advertising someone else. | disbelief | 3 | 4 | 18.7 | 67 | 0 | 0 | 7 | 01-01 |
-| 12-31 | tip-number-one-google | Got this message? Don't pay. | teasing | 5 | 7 | 1.7 | 100 | 0 | 0 | 3 | 01-01 |
-| 01-01 | tip-scam-check | About to pay a web designer? Ask first. | disbelief | | | | | | | | |
+| 12-27 | tip-leaving-2026 | These lost you customers in 2026. | calm-expert | 9 | 13 | 4.3 | 82 | 0 | 0 | 9 | 01-02 |
+| 12-28 | tip-missed-calls | You were on a roof. They called someone else. | hype | 7 | 11 | 4.3 | 86 | 0 | 0 | 1 | 01-02 |
+| 12-29 | tip-looks-expensive | Same salon. Which one would you book? | detective | 3 | 5 | 7.6 | 67 | 0 | 0 | 0 | 01-02 |
+| 12-30 | tip-free-website | Your free website is advertising someone else. | disbelief | 3 | 4 | 18.7 | 67 | 0 | 0 | 7 | 01-02 |
+| 12-31 | tip-number-one-google | Got this message? Don't pay. | teasing | 5 | 7 | 1.7 | 100 | 0 | 0 | 3 | 01-02 |
+| 01-01 | tip-scam-check | About to pay a web designer? Ask first. | disbelief | 1 | 3 | 6.9 | 100 | 0 | 0 | 4 | 01-02 |
+| 01-02 | tip-outside-cape-town | Not in Cape Town? Doesn't matter. | urgent-friend | | | | | | | | |
 
 ## Benchmarks (beat these)
 - Tip Reels 15–25 Dec (11 posts): median reach 6, median skip 77%, median watch 4.6 s, 0 saves, 0 shares.

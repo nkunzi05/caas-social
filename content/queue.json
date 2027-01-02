@@ -1338,6 +1338,24 @@
    "facebook_video_id": "1204904115325177",
    "facebook_permalink": "https://www.facebook.com/reel/1204904115325177/",
    "posted_at": "2027-01-01T10:00 SAST"
+  },
+  {
+   "format": "tip",
+   "slug": "outside-cape-town",
+   "question": "Do you only work in Cape Town?",
+   "hook": "Not in Cape Town? Doesn't matter.",
+   "answer": [
+    "Everything over WhatsApp and calls",
+    "Clients anywhere in South Africa",
+    "Private link to check progress"
+   ],
+   "keyword": "SITE",
+   "status": "posted",
+   "tone": "urgent-friend",
+   "post": "posts/2027-01-02-tip-outside-cape-town",
+   "type": "reel",
+   "hook_colour": "ink",
+   "voice": true
   }
  ],
  "formats": {
@@ -1461,20 +1479,6 @@
   }
  ],
  "queue": [
-  {
-   "format": "tip",
-   "slug": "outside-cape-town",
-   "question": "Do you only work in Cape Town?",
-   "hook": "You never have to meet your web designer.",
-   "answer": [
-    "Everything over WhatsApp and calls",
-    "Clients anywhere in South Africa",
-    "Private link to check progress"
-   ],
-   "keyword": "SITE",
-   "status": "todo",
-   "tone": "urgent-friend"
-  },
   {
    "format": "tip",
    "slug": "old-website",

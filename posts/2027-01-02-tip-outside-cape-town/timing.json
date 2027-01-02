@@ -1,0 +1,37 @@
+{
+ "seconds": 18.32,
+ "scenes": [
+  {
+   "page_start": 0,
+   "page_end": 3.2,
+   "text": "Not in Cape Town? Listen, it doesn't matter!",
+   "video_start": 0.0,
+   "voice_at": 0.12,
+   "voice_len": 2.821
+  },
+  {
+   "page_start": 3.2,
+   "page_end": 6.8,
+   "text": "I build websites all over South Africa, and it all happens on WhatsApp and calls.",
+   "video_start": 3.241,
+   "voice_at": 3.361,
+   "voice_len": 4.65
+  },
+  {
+   "page_start": 6.8,
+   "page_end": 10.2,
+   "text": "Send your logo, photos and details, and a Starter site is live in seven working days.",
+   "video_start": 8.311,
+   "voice_at": 8.431,
+   "voice_len": 5.146
+  },
+  {
+   "page_start": 10.2,
+   "page_end": 13.6,
+   "text": "Durban, Joburg, wherever you are. WhatsApp me, or comment site.",
+   "video_start": 13.877,
+   "voice_at": 13.997,
+   "voice_len": 4.023
+  }
+ ]
+}
