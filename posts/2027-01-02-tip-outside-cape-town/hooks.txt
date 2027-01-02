@@ -1,0 +1,7 @@
+Hooks for outside-cape-town (score = checklist in content/learnings.md: sees self / names a loss / opens a question / strange first frame / would send to a friend)
+1. "You never have to meet your web designer." (queue hook): 2/5 (self 0: no trade or town, loss 0, question 1, frame 0: text only, share 1). Sounds like a statement, and generic statements have flopped.
+2. "Joburg, Durban, PE: your website is one WhatsApp away.": 3/5 (self 1, loss 0, question 0, frame 1, share 1). Gives the answer away, so nothing to stay for.
+3. "No web designer in your town? You're losing calls.": 3/5 (self 1, loss 1, question 0, frame 0, share 1). Lecture shape, and no proof of the loss on screen.
+4. "Durban plumber. Cape Town designer. How?": 3/5 (self 1 for one trade only, loss 0, question 1, frame 0, share 1). Too narrow.
+5. "Not in Cape Town? Doesn't matter." over a map of South Africa where towns light up one by one (Durban, Joburg, PE, Polokwane, Bloem) and connect to Cape Town with WhatsApp bubbles: 4/5 (self 1: their own town on screen; loss 0; question 1: why not?; frame 1: a moving map, not text on colour; share 1: "send to a friend in Durban who needs a site") <- USED
+Note: experiment is the town-name identity callout (learnings: "Plumbers in Cape Town:" pattern, niche works). Viewer's town is named in the first frame.
